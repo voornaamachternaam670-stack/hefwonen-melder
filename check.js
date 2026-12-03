@@ -509,7 +509,102 @@ function money(v, l) {
   return `€ ${v.toLocaleString('nl-NL')}`;
 }
 
-const SOURCES = [hefwonen, ikwilhuren, zuidwestwonen, corpowonen, ayvensBE, ayvensPL];
+// ---------- bron 7: Debels (schadeauto's, Waregem) -> autochat, alleen "Can drive (by road)" ----------
+
+const DEBELS_BASE = 'https://www.debels.com';
+const DEBELS_MAX_PAGES = 40; // veiligheidsgrens; nu ~16 pagina's van 24 auto's
+const DEBELS_DRIVE_OK = /Can drive \(by road\)/i; // niet "Can drive (only loading)" en niet "Can't drive"
+
+function parseDebelsPage(html) {
+  const out = [];
+  for (const c of html.split("<div class='col-sm-12 col-md-12 col-lg-2").slice(1)) {
+    // Modelnamen kunnen een apostrof bevatten (CEE'D), die het href-attribuut breekt; daarom tot '> lezen en coderen.
+    const link = c.match(/href='(\/damage-salvage-cars\/EN\/[^>]+?)'>/);
+    // Vast voertuignummer uit het fotopad; het lange nummer in de link verandert mee met elke update.
+    const id = c.match(/\/pictures\/[^/]+\/(\d+)\//);
+    if (!link || !id) continue;
+    const img = c.match(/src="([^"]+)"/);
+    const big = c.match(/carInfoBig[^>]*>([^<]+)</);
+    const small = [...(c.match(/carInfoSmall[\s\S]*?<\/div>/) || [''])[0].matchAll(/<span>([^<]*)<\/span>/g)].map((m) => decode(m[1]).replace(/Co&sup2;|Co²/, 'g CO₂'));
+    const priceBlock = decode(((c.match(/carInfoPrice[^>]*>([\s\S]*?)<\/div>\s*<\/div>/) || [])[1] || '').replace(/<[^>]+>/g, ' '));
+    const amount = priceBlock.match(/€\s*([\d.]+)/);
+    out.push({
+      id: id[1],
+      title: [decode(big ? big[1] : ''), small[0]].filter(Boolean).join(' · '),
+      price: amount ? Number(amount[1].replace(/\./g, '')) : null,
+      priceText: amount ? `€ ${amount[1]}` + (/Incl\. VAT/i.test(priceBlock) ? ' incl. btw' : '') : null,
+      privateCar: /Private car/i.test(priceBlock),
+      fuel: small[1] || null,
+      km: small[2] || null,
+      photo: img ? img[1].replace(/^(https?:\/\/[^/]+)\/\//, '$1/') : null,
+      url: DEBELS_BASE + link[1].replace(/'/g, '%27').replace(/ /g, '%20'),
+    });
+  }
+  return out;
+}
+
+const debels = {
+  id: 'debels',
+  name: 'Debels',
+  app: 'Automelder',
+  chat: AUTO_CHAT_ID,
+  icon: '🚗',
+  unit: "auto's",
+  page: DEBELS_BASE + '/',
+  owns: (key) => key.startsWith('deb:'),
+
+  async fetch(state) {
+    const src = (state.sources.debels = state.sources.debels || {});
+    const drive = (src.drive = src.drive || {}); // id -> rijstatus van de detailpagina, 1x per auto opgehaald
+
+    const cars = new Map();
+    for (let p = 0; p < DEBELS_MAX_PAGES; p++) {
+      if (p) await sleep(300);
+      const rows = parseDebelsPage(await getText(`${DEBELS_BASE}/?page=${p}`));
+      if (rows.length === 0) break;
+      for (const r of rows) cars.set(r.id, r);
+    }
+    if (cars.size === 0) throw new Error('Debels: geen auto\'s gevonden; waarschijnlijk is de site veranderd');
+
+    let looked = 0, missing = 0;
+    for (const car of cars.values()) {
+      if (car.id in drive) continue;
+      await sleep(250);
+      const html = await getText(car.url);
+      const line = html.match(/<div class="col-12 text-center fs-normal p-3">([^<]*)<\/div>/);
+      looked++;
+      // Eén afwijkende pagina overslaan (volgende run opnieuw); alleen als niets lukt is de site veranderd.
+      if (!line) { missing++; console.warn(`Debels: geen rijstatus op ${car.url}`); continue; }
+      drive[car.id] = decode(line[1]).replace(/,\s*$/, '');
+    }
+    if (looked >= 5 && missing === looked) throw new Error('Debels: rijstatus niet gevonden op detailpagina\'s; waarschijnlijk is de site veranderd');
+    // Cache opschonen: auto's die niet meer op de site staan.
+    for (const id of Object.keys(drive)) if (!cars.has(id)) delete drive[id];
+
+    const listings = [];
+    for (const car of cars.values()) {
+      if (!DEBELS_DRIVE_OK.test(drive[car.id])) continue;
+      listings.push({
+        key: 'deb:' + car.id,
+        title: car.title,
+        price: car.price,
+        statusCode: 'available',
+        statusLabel: null,
+        lines: [
+          car.priceText ? car.priceText + (car.privateCar ? ' (particuliere auto)' : '') : null,
+          [car.fuel, car.km].filter(Boolean).join(' · '),
+          drive[car.id],
+        ],
+        photo: car.photo,
+        url: car.url,
+      });
+    }
+    console.log(`Debels: ${cars.size} auto's, ${looked} detailpagina's bekeken, ${listings.length} rijdend (by road)`);
+    return { listings, complete: true };
+  },
+};
+
+const SOURCES = [hefwonen, ikwilhuren, zuidwestwonen, corpowonen, ayvensBE, ayvensPL, debels];
 
 // ---------- Telegram ----------
 
