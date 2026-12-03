@@ -1,6 +1,6 @@
 // Huurmelder: haalt het huuraanbod van Hef Wonen en ikwilhuren.nu op,
-// vergelijkt met state.json en stuurt Telegram-meldingen bij nieuwe
-// advertenties, prijswijzigingen en woningen die weer beschikbaar komen.
+// vergelijkt met state.json en stuurt alleen Telegram-meldingen bij nieuwe
+// advertenties (prijs en status worden wel bijgehouden, maar niet gemeld).
 // Plus een dagelijkse "ik leef nog".
 //
 // Gebruik:  node check.js           (echt draaien, stuurt berichten)
@@ -515,14 +515,30 @@ const SOURCES = [hefwonen, ikwilhuren, zuidwestwonen, corpowonen, ayvensBE, ayve
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
+// Telegram staat in een groep ongeveer 20 berichten per minuut toe; daarom wat ruimte tussen berichten
+// en bij "Too Many Requests" (429) netjes wachten zo lang als Telegram aangeeft.
+const SEND_GAP_MS = 3500;
+let lastSendAt = 0;
+
 async function tg(method, body) {
   const token = process.env.TELEGRAM_TOKEN;
-  const res = await fetch(`https://api.telegram.org/bot${token}/${method}`, body instanceof FormData
-    ? { method: 'POST', body }
-    : { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
-  const json = await res.json().catch(() => ({}));
-  if (!json.ok) throw new Error(`Telegram ${method}: ${json.description || res.status}`);
-  return json;
+  for (let attempt = 1; ; attempt++) {
+    const wait = lastSendAt + SEND_GAP_MS - Date.now();
+    if (wait > 0) await sleep(wait);
+    lastSendAt = Date.now();
+    const res = await fetch(`https://api.telegram.org/bot${token}/${method}`, body instanceof FormData
+      ? { method: 'POST', body }
+      : { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+    const json = await res.json().catch(() => ({}));
+    if (json.ok) return json;
+    const retryAfter = json.parameters && json.parameters.retry_after;
+    if (res.status === 429 && retryAfter && attempt < 4) {
+      console.warn(`Telegram: te veel berichten, ${retryAfter}s wachten`);
+      await sleep((retryAfter + 1) * 1000);
+      continue;
+    }
+    throw new Error(`Telegram ${method}: ${json.description || res.status}`);
+  }
 }
 
 async function send(text, photo, chat) {
@@ -736,23 +752,15 @@ async function processSource(source, state, nl, now) {
   for (const l of result.listings) {
     seenNow.add(l.key);
     const old = state.listings[l.key];
-    let headline = null;
-
-    if (!old) {
-      headline = `${source.icon || '🏠'} Nieuw bij ${source.name}`;
-    } else if (old.price != null && l.price != null && old.price !== l.price) {
-      // Ook als hij weg was: bijv. een koopwoning die onder de maximumprijs zakt.
-      const diff = l.price - old.price;
-      headline = `💶 Prijs${diff < 0 ? 'verlaging' : 'verhoging'} bij ${source.name}: ${money(old.price, l)} → ${money(l.price, l)}`;
-    } else if (old.gone) {
-      headline = `🔁 Weer online bij ${source.name}`;
-    } else if (old.statusCode && old.statusCode !== 'available' && l.statusCode === 'available') {
-      headline = `✅ Weer beschikbaar bij ${source.name} (was: ${old.statusLabel || old.statusCode})`;
-    }
-
-    if (headline && !firstRun) {
-      await send(describe(l, headline), l.photo, chat);
-      sent++;
+    // Alleen echt nieuwe advertenties melden; prijs- en statuswijzigingen worden wel bijgehouden, maar niet gemeld.
+    if (!old && !firstRun) {
+      try {
+        await send(describe(l, `${source.icon || '🏠'} Nieuw bij ${source.name}`), l.photo, chat);
+        sent++;
+      } catch (e) {
+        // Niet crashen: anders wordt de stand niet opgeslagen en komt alles de volgende run opnieuw.
+        console.error(`${source.name}: melding voor ${l.key} mislukt:`, e.message);
+      }
     }
 
     state.listings[l.key] = {
@@ -809,7 +817,13 @@ async function main() {
       results[s.id] = { ok: true, skipped: true };
       continue;
     }
-    results[s.id] = await processSource(s, state, nl, now);
+    try {
+      results[s.id] = await processSource(s, state, nl, now);
+    } catch (e) {
+      console.error(`${s.name}: onverwachte fout:`, e.message);
+      results[s.id] = { ok: false };
+    }
+    saveState(state); // na elke bron, zodat een latere fout niets terugdraait
   }
   const active = SOURCES.filter((s) => !results[s.id].skipped);
   const apps = [...new Set(active.map((s) => s.app || 'Huurmelder'))];

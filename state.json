@@ -120,7 +120,8 @@
       "statusCode": "unavailable",
       "statusLabel": "Onder optie",
       "firstSeen": "2026-10-20T15:16:26.631Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "rent:13191201": {
       "title": "Vuurplaat 274",
@@ -169,7 +170,8 @@
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-10-20T15:16:26.631Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "park:13182266": {
       "title": "Garagebox Boomkor 69",
@@ -186,13 +188,14 @@
       "statusCode": "verhuurd-onder-voorbehoud",
       "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-10-20T17:59:06.397Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "ikw:810871f4811a87435558af662b303e9c": {
       "title": "Appartement 's-gravelandseweg 565 C",
       "price": 1765,
-      "statusCode": "verhuurd-onder-voorbehoud",
-      "statusLabel": "Verhuurd onder voorbehoud",
+      "statusCode": "available",
+      "statusLabel": "Te huur",
       "firstSeen": "2026-10-20T17:59:06.397Z",
       "gone": false
     },
@@ -202,7 +205,8 @@
       "statusCode": "verhuurd-onder-voorbehoud",
       "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-10-20T17:59:06.397Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "ikw:bed12122813c7857c1ca15df76fd429d": {
       "title": "Appartement Hoornsingel 1 F",
@@ -210,7 +214,8 @@
       "statusCode": "verhuurd-onder-voorbehoud",
       "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-10-20T17:59:06.397Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "ikw:4807fb72036be67d0b2664ab6d76aa57": {
       "title": "Eengezinswoning Paul Desmondsingel 112",
@@ -223,16 +228,16 @@
     "ikw:4952ed76a2b1063daefb7e844eb471dd": {
       "title": "Appartement Jufferstraat 13 F",
       "price": 1574,
-      "statusCode": "available",
-      "statusLabel": "Te huur",
+      "statusCode": "verhuurd-onder-voorbehoud",
+      "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-10-20T17:59:06.397Z",
       "gone": false
     },
     "ikw:b41fca8114f46439ef0005a312956154": {
       "title": "Appartement Louis Pregerkade 476",
       "price": 1675,
-      "statusCode": "available",
-      "statusLabel": "Te huur",
+      "statusCode": "verhuurd-onder-voorbehoud",
+      "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-10-20T17:59:06.397Z",
       "gone": false
     },
@@ -247,16 +252,16 @@
     "ikw:a45bd0b8a3c01a40761df93c6a6711b3": {
       "title": "Appartement 's-gravelandseweg 1047",
       "price": 1221,
-      "statusCode": "verhuurd-onder-voorbehoud",
-      "statusLabel": "Verhuurd onder voorbehoud",
+      "statusCode": "available",
+      "statusLabel": "Te huur",
       "firstSeen": "2026-10-20T17:59:06.397Z",
       "gone": false
     },
     "ikw:2220d5926230ce9e9063ba0894512bfa": {
       "title": "Appartement Van Oldenbarneveltplaats 16 D",
       "price": 1850,
-      "statusCode": "available",
-      "statusLabel": "Te huur",
+      "statusCode": "verhuurd-onder-voorbehoud",
+      "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-10-20T17:59:06.397Z",
       "gone": false
     },
@@ -279,16 +284,16 @@
     "ikw:3adf83556b01f27e1252bbba156e6789": {
       "title": "Appartement Laan Op Zuid 1583",
       "price": 1233,
-      "statusCode": "available",
-      "statusLabel": "Te huur",
+      "statusCode": "verhuurd-onder-voorbehoud",
+      "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-10-20T17:59:06.397Z",
       "gone": false
     },
     "ikw:520fe40183026e7f80ee0de10a390e3c": {
       "title": "Appartement Laan Op Zuid 1497",
       "price": 1822,
-      "statusCode": "gereserveerd",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "verhuurd-onder-voorbehoud",
+      "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-10-20T17:59:06.397Z",
       "gone": false
     },
@@ -324,13 +329,14 @@
       "statusCode": "verhuurd-onder-voorbehoud",
       "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-10-20T17:59:06.397Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "ikw:7e513308efe718863679cc0d7fb859df": {
       "title": "Eengezinswoning Parkstraat 71",
       "price": 1644,
-      "statusCode": "verhuurd-onder-voorbehoud",
-      "statusLabel": "Verhuurd onder voorbehoud",
+      "statusCode": "verhuurd",
+      "statusLabel": "Verhuurd",
       "firstSeen": "2026-10-20T17:59:06.397Z",
       "gone": false
     },
@@ -372,7 +378,8 @@
       "statusCode": "verhuurd",
       "statusLabel": "Verhuurd",
       "firstSeen": "2026-10-20T17:59:06.397Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "ikw:5cf657d0817bb339f80973178c6612e5": {
       "title": "Appartement Van Oldenbarneveltplaats 16 B",
@@ -386,8 +393,8 @@
     "ikw:2294e1e117647009be143059cdb6639e": {
       "title": "Appartement Van Oldenbarneveltplaats 32 H",
       "price": 2150,
-      "statusCode": "available",
-      "statusLabel": "Te huur",
+      "statusCode": "verhuurd-onder-voorbehoud",
+      "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-10-20T17:59:06.397Z",
       "gone": false
     },
@@ -413,7 +420,8 @@
       "statusCode": "verhuurd-onder-voorbehoud",
       "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-10-20T17:59:06.397Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "ikw:620988105277f448d06338b70d07e6f4": {
       "title": "Eengezinswoning Oosterscheldestraat 82",
@@ -426,16 +434,16 @@
     "ikw:cdacb9f98dd0da490a8a4f6dae1c7b24": {
       "title": "Eengezinswoning Hillelaan 153",
       "price": 1440,
-      "statusCode": "available",
-      "statusLabel": "Te huur",
+      "statusCode": "verhuurd",
+      "statusLabel": "Verhuurd",
       "firstSeen": "2026-10-20T17:59:06.397Z",
       "gone": false
     },
     "ikw:9fab783820967ca9906d13f154268826": {
       "title": "Appartement Samuel Soesmanstraat 128",
       "price": 1811,
-      "statusCode": "available",
-      "statusLabel": "Te huur",
+      "statusCode": "verhuurd-onder-voorbehoud",
+      "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-10-20T17:59:06.397Z",
       "gone": false
     },
@@ -451,8 +459,8 @@
     "ikw:27b6aae34d391c1b175b67260c79fb41": {
       "title": "Appartement 's-gravelandseweg 919",
       "price": 1415,
-      "statusCode": "verhuurd-onder-voorbehoud",
-      "statusLabel": "Verhuurd onder voorbehoud",
+      "statusCode": "verhuurd",
+      "statusLabel": "Verhuurd",
       "firstSeen": "2026-10-20T17:59:06.397Z",
       "gone": false
     },
@@ -462,7 +470,8 @@
       "statusCode": "verhuurd-onder-voorbehoud",
       "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-10-20T17:59:06.397Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "ikw:6851161bc9a0e325d3b7e505a4e520c7": {
       "title": "Appartement Hoge Filterweg 562",
@@ -470,13 +479,14 @@
       "statusCode": "verhuurd-onder-voorbehoud",
       "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-10-20T17:59:06.397Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "ikw:8ebbc9d75b935405b4fb5c59253804f9": {
       "title": "Eengezinswoning Astanaplein 76",
       "price": 1425,
-      "statusCode": "available",
-      "statusLabel": "Te huur",
+      "statusCode": "verhuurd",
+      "statusLabel": "Verhuurd",
       "firstSeen": "2026-10-20T17:59:06.397Z",
       "gone": false
     },
@@ -503,7 +513,8 @@
       "statusCode": "verhuurd-onder-voorbehoud",
       "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-10-20T17:59:06.397Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "ikw:08404de4bd656348347581e28436c1a9": {
       "title": "Eengezinswoning Oosterscheldestraat 138",
@@ -516,8 +527,8 @@
     "ikw:318427acfc4768fb8e083d9887de9122": {
       "title": "Appartement Laan Op Zuid 1607",
       "price": 1586,
-      "statusCode": "available",
-      "statusLabel": "Te huur",
+      "statusCode": "verhuurd-onder-voorbehoud",
+      "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-10-20T17:59:06.397Z",
       "gone": false
     },
@@ -560,8 +571,8 @@
     "ikw:45c8c3163e0090d8536a0f365f78bdbd": {
       "title": "Appartement 's-gravelandseweg 677",
       "price": 1340,
-      "statusCode": "verhuurd-onder-voorbehoud",
-      "statusLabel": "Verhuurd onder voorbehoud",
+      "statusCode": "available",
+      "statusLabel": "Te huur",
       "firstSeen": "2026-10-20T17:59:06.397Z",
       "gone": false
     },
@@ -577,8 +588,8 @@
     "ikw:bdaf9b9a037dff2434f41c9b6c3c3d4f": {
       "title": "Appartement Karl Weisbardstraat 107",
       "price": 1580,
-      "statusCode": "verhuurd-onder-voorbehoud",
-      "statusLabel": "Verhuurd onder voorbehoud",
+      "statusCode": "verhuurd",
+      "statusLabel": "Verhuurd",
       "firstSeen": "2026-10-20T17:59:06.397Z",
       "gone": false
     },
@@ -597,7 +608,8 @@
       "statusCode": "verhuurd",
       "statusLabel": "Verhuurd",
       "firstSeen": "2026-10-20T17:59:06.397Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "ikw:4de0978eb190ecde31c167c5bb7ea690": {
       "title": "Appartement Laan op Zuid 1496",
@@ -629,8 +641,8 @@
     "ikw:8e65be7fa89eb433cb382ce74f3bebc3": {
       "title": "Appartement Diepeveenstraat 46",
       "price": 1613,
-      "statusCode": "verhuurd-onder-voorbehoud",
-      "statusLabel": "Verhuurd onder voorbehoud",
+      "statusCode": "verhuurd",
+      "statusLabel": "Verhuurd",
       "firstSeen": "2026-10-20T17:59:06.397Z",
       "gone": false
     },
@@ -664,8 +676,8 @@
     "ikw:9fee49e04f9a7fbf9c75fab995d50b9f": {
       "title": "Appartement Laan op Zuid 1218",
       "price": 1900,
-      "statusCode": "verhuurd-onder-voorbehoud",
-      "statusLabel": "Verhuurd onder voorbehoud",
+      "statusCode": "available",
+      "statusLabel": "Te huur",
       "firstSeen": "2026-10-20T17:59:06.397Z",
       "gone": false
     },
@@ -719,7 +731,8 @@
       "statusCode": "verhuurd-onder-voorbehoud",
       "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-10-20T17:59:06.397Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "ikw:9ccc247c5451494aa95932a81e6b6e8c": {
       "title": "Appartement Laan Op Zuid 1479",
@@ -751,8 +764,8 @@
     "ikw:c21c1742f8e5c1761d662f718c4740be": {
       "title": "Appartement Karl Weisbardstraat 139",
       "price": 1801,
-      "statusCode": "available",
-      "statusLabel": "Te huur",
+      "statusCode": "verhuurd-onder-voorbehoud",
+      "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-10-20T17:59:06.397Z",
       "gone": false
     },
@@ -788,7 +801,8 @@
       "statusCode": "verhuurd-onder-voorbehoud",
       "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-10-20T17:59:06.397Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "ikw:8c2b79e85ced7a9bd68d37e05b7ac74d": {
       "title": "Eengezinswoning Dirkje Goedhartstraat 114",
@@ -811,8 +825,8 @@
     "ikw:848c26f9260175411fdd5f4adb681743": {
       "title": "Appartement Laan op Zuid 1352",
       "price": 1800,
-      "statusCode": "available",
-      "statusLabel": "Te huur",
+      "statusCode": "verhuurd-onder-voorbehoud",
+      "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-10-20T17:59:06.397Z",
       "gone": false
     },
@@ -838,7 +852,8 @@
       "statusCode": "verhuurd-onder-voorbehoud",
       "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-10-20T17:59:06.397Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "ikw:90d41b17c9883ddca84cf37a62e2df12": {
       "title": "Appartement Van Oldenbarneveltplaats 24 A",
@@ -872,7 +887,8 @@
       "statusCode": "verhuurd-onder-voorbehoud",
       "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-10-20T17:59:06.397Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "ikw:04da51aca4b66649fbcfa0ecaa12c0e1": {
       "title": "Appartement Van der Duijn van Maasdamweg 136",
@@ -1136,8 +1152,8 @@
     "corpo:73121": {
       "title": "Boutenburg 341",
       "price": 325000,
-      "statusCode": "available",
-      "statusLabel": "Te koop",
+      "statusCode": "vov",
+      "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-10-21T14:20:38.656Z",
       "gone": false
     },
@@ -1160,8 +1176,8 @@
     "corpo:73197": {
       "title": "De Egmondenstraat 210",
       "price": 400000,
-      "statusCode": "available",
-      "statusLabel": "Te koop",
+      "statusCode": "vov",
+      "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-10-21T14:20:38.656Z",
       "gone": false
     },
@@ -1184,8 +1200,8 @@
     "corpo:72425": {
       "title": "Millingenhof 292",
       "price": 355000,
-      "statusCode": "available",
-      "statusLabel": "Te koop",
+      "statusCode": "vov",
+      "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-10-21T14:20:38.656Z",
       "gone": false
     },
@@ -1195,7 +1211,8 @@
       "statusCode": "available",
       "statusLabel": "Te koop",
       "firstSeen": "2026-10-21T14:20:38.656Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "corpo:66445": {
       "title": "Papendrechtstraat 27",
@@ -1243,7 +1260,8 @@
       "statusCode": "available",
       "statusLabel": "Te koop",
       "firstSeen": "2026-10-21T14:20:38.656Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "corpo:66648": {
       "title": "De Egmondenstraat 160",
@@ -1259,7 +1277,8 @@
       "statusCode": "vov",
       "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-10-21T14:20:38.656Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "corpo:66897": {
       "title": "Osdorper Ban 221",
@@ -1275,7 +1294,8 @@
       "statusCode": "vov",
       "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-10-21T14:20:38.656Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "corpo:66555": {
       "title": "Peursumstraat 50",
@@ -1354,8 +1374,8 @@
     "corpo:72480": {
       "title": "Achterkreek 30",
       "price": 385000,
-      "statusCode": "available",
-      "statusLabel": "Te koop",
+      "statusCode": "vov",
+      "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-10-21T14:20:38.656Z",
       "gone": false
     },
@@ -1411,8 +1431,8 @@
     "corpo:66022": {
       "title": "Cannemanstraat 93",
       "price": 375000,
-      "statusCode": "vov",
-      "statusLabel": "Bijna verkocht",
+      "statusCode": "available",
+      "statusLabel": "Te koop",
       "firstSeen": "2026-10-21T14:20:38.656Z",
       "gone": false
     },
@@ -1422,7 +1442,8 @@
       "statusCode": "vov",
       "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-10-21T14:20:38.656Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "corpo:66258": {
       "title": "Da Costastraat 117",
@@ -1451,8 +1472,8 @@
     "corpo:72451": {
       "title": "Dorpsweg 95-B",
       "price": 215000,
-      "statusCode": "available",
-      "statusLabel": "Te koop",
+      "statusCode": "vov",
+      "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-10-21T14:20:38.656Z",
       "gone": false
     },
@@ -1491,8 +1512,8 @@
     "corpo:66726": {
       "title": "Edmond Hellenraadstraat 44",
       "price": 275000,
-      "statusCode": "vov",
-      "statusLabel": "Bijna verkocht",
+      "statusCode": "available",
+      "statusLabel": "Open huis",
       "firstSeen": "2026-10-21T14:20:38.656Z",
       "gone": false
     },
@@ -1514,7 +1535,7 @@
     },
     "corpo:65786": {
       "title": "Frankendaal 135",
-      "price": 290000,
+      "price": 259000,
       "statusCode": "available",
       "statusLabel": "Te koop",
       "firstSeen": "2026-10-21T14:20:38.656Z",
@@ -1570,7 +1591,7 @@
     },
     "corpo:72483": {
       "title": "Houdringeweg 22",
-      "price": 355000,
+      "price": 340000,
       "statusCode": "available",
       "statusLabel": "Te koop",
       "firstSeen": "2026-10-21T14:20:38.656Z",
@@ -1646,11 +1667,12 @@
       "statusCode": "vov",
       "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-10-21T14:20:38.656Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "corpo:66634": {
       "title": "Libanonweg 106",
-      "price": 350000,
+      "price": 330000,
       "statusCode": "available",
       "statusLabel": "Te koop",
       "firstSeen": "2026-10-21T14:20:38.656Z",
@@ -1659,8 +1681,8 @@
     "corpo:65587": {
       "title": "Moerkapellestraat 18",
       "price": 349000,
-      "statusCode": "available",
-      "statusLabel": "Te koop",
+      "statusCode": "vov",
+      "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-10-21T14:20:38.656Z",
       "gone": false
     },
@@ -1675,8 +1697,8 @@
     "corpo:66233": {
       "title": "Moermondstraat 14",
       "price": 285000,
-      "statusCode": "available",
-      "statusLabel": "Te koop",
+      "statusCode": "vov",
+      "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-10-21T14:20:38.656Z",
       "gone": false
     },
@@ -1707,14 +1729,14 @@
     "corpo:65726": {
       "title": "Passerelstraat 105",
       "price": 327250,
-      "statusCode": "available",
-      "statusLabel": "Koopgarant",
+      "statusCode": "vov",
+      "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-10-21T14:20:38.656Z",
       "gone": false
     },
     "corpo:66463": {
       "title": "Pleinweg 23-A",
-      "price": 275000,
+      "price": 265000,
       "statusCode": "available",
       "statusLabel": "Te koop",
       "firstSeen": "2026-10-21T14:20:38.656Z",
@@ -1739,8 +1761,8 @@
     "corpo:72481": {
       "title": "Rhijnauwensingel 21",
       "price": 279000,
-      "statusCode": "available",
-      "statusLabel": "Te koop",
+      "statusCode": "vov",
+      "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-10-21T14:20:38.656Z",
       "gone": false
     },
@@ -1812,15 +1834,15 @@
       "title": "Vasaristraat 144",
       "price": 330000,
       "statusCode": "available",
-      "statusLabel": "Open huis",
+      "statusLabel": "Te koop",
       "firstSeen": "2026-10-21T14:20:38.656Z",
       "gone": false
     },
     "corpo:60072": {
       "title": "Vletstraat 21-D",
       "price": 355000,
-      "statusCode": "available",
-      "statusLabel": "Te koop",
+      "statusCode": "vov",
+      "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-10-21T14:20:38.656Z",
       "gone": false
     },
@@ -1834,7 +1856,7 @@
     },
     "corpo:67064": {
       "title": "Vondelweg 120",
-      "price": 400000,
+      "price": 395000,
       "statusCode": "available",
       "statusLabel": "Te koop",
       "firstSeen": "2026-10-21T14:20:38.656Z",
@@ -1913,7 +1935,8 @@
       "statusCode": "vov",
       "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-10-21T14:20:38.656Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "corpo:66490": {
       "title": "Adrianastraat 128",
@@ -1930,7 +1953,8 @@
       "statusCode": "vov",
       "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-10-21T14:20:38.656Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "corpo:66583": {
       "title": "Alerdincksingel 19",
@@ -1996,7 +2020,8 @@
       "statusCode": "vov",
       "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-10-21T14:20:38.656Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "corpo:65493": {
       "title": "Dorpsweg 167-C",
@@ -2056,7 +2081,8 @@
       "statusCode": "vov",
       "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-10-21T14:20:38.656Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "corpo:67082": {
       "title": "Hildegardisstraat 16-C",
@@ -2100,7 +2126,8 @@
       "statusCode": "vov",
       "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-10-21T14:20:38.656Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "corpo:67114": {
       "title": "Nachtegaalplein 18-B",
@@ -2117,7 +2144,8 @@
       "statusCode": "vov",
       "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-10-21T14:20:38.656Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "corpo:67020": {
       "title": "Pleinweg 37-D",
@@ -2141,7 +2169,8 @@
       "statusCode": "vov",
       "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-10-21T14:20:38.656Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "corpo:72473": {
       "title": "Schoklandsestraat 32-B",
@@ -2174,7 +2203,8 @@
       "statusCode": "vov",
       "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-10-21T14:20:38.656Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "corpo:66245": {
       "title": "Spitsenhagen 69",
@@ -2231,15 +2261,15 @@
       "title": "Van Speykstraat 116",
       "price": 330000,
       "statusCode": "available",
-      "statusLabel": "Te koop",
+      "statusLabel": "Open huis",
       "firstSeen": "2026-10-21T14:20:38.656Z",
       "gone": false
     },
     "corpo:67089": {
       "title": "Veenoord 372",
-      "price": 310000,
+      "price": 295000,
       "statusCode": "available",
-      "statusLabel": "Nieuw",
+      "statusLabel": "Te koop",
       "firstSeen": "2026-10-21T14:20:38.656Z",
       "gone": false
     },
@@ -2264,8 +2294,8 @@
     "corpo:65816": {
       "title": "Willem Buytewechstraat 196-A03",
       "price": 199000,
-      "statusCode": "available",
-      "statusLabel": "Te koop",
+      "statusCode": "vov",
+      "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-10-21T14:20:38.656Z",
       "gone": false
     },
@@ -2275,7 +2305,8 @@
       "statusCode": "vov",
       "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-10-21T14:20:38.656Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "corpo:66737": {
       "title": "Zijdewindestraat 60",
@@ -2283,7 +2314,8 @@
       "statusCode": "vov",
       "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-10-21T14:20:38.656Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "corpo:66848": {
       "title": "Zijdewindestraat 86",
@@ -2357,8 +2389,8 @@
     "corpo:73377": {
       "title": "Tijmweg 164",
       "price": 280000,
-      "statusCode": "available",
-      "statusLabel": "Te koop",
+      "statusCode": "vov",
+      "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-10-23T04:23:53.363Z",
       "gone": false
     },
@@ -2446,7 +2478,7 @@
       "title": "Van Speykstraat 160",
       "price": 325000,
       "statusCode": "available",
-      "statusLabel": "Te koop",
+      "statusLabel": "Open huis",
       "firstSeen": "2026-10-24T04:33:45.637Z",
       "gone": false
     },
@@ -2506,13 +2538,14 @@
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-10-24T18:27:43.554Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "aybe:364743-volkswagen-golf": {
       "title": "Volkswagen Golf",
       "price": 18790,
-      "statusCode": "Reserved",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
       "firstSeen": "2026-10-24T18:27:43.554Z",
       "gone": false
     },
@@ -2527,8 +2560,8 @@
     "aybe:386560-bmw-1": {
       "title": "BMW 1",
       "price": 24190,
-      "statusCode": "Reserved",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
       "firstSeen": "2026-10-24T18:27:43.554Z",
       "gone": false
     },
@@ -2538,8 +2571,7 @@
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-10-24T18:27:43.554Z",
-      "gone": true,
-      "goneSince": "2026-10-26T13:49:03.377Z"
+      "gone": false
     },
     "aybe:386594-mercedes-benz-cla": {
       "title": "Mercedes-Benz CLA",
@@ -2551,7 +2583,7 @@
     },
     "aybe:386697-audi-a3sedan": {
       "title": "Audi A3 Sedan",
-      "price": 22490,
+      "price": 20890,
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-10-24T18:27:43.554Z",
@@ -2568,7 +2600,7 @@
     },
     "aybe:385755-bmw-x1": {
       "title": "BMW X1",
-      "price": 23890,
+      "price": 22490,
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-10-24T18:27:43.554Z",
@@ -2576,7 +2608,7 @@
     },
     "aybe:386124-volkswagen-golf": {
       "title": "Volkswagen Golf",
-      "price": 23290,
+      "price": 21890,
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-10-24T18:27:43.554Z",
@@ -2584,7 +2616,7 @@
     },
     "aybe:385649-audi-q3": {
       "title": "Audi Q3",
-      "price": 24990,
+      "price": 24290,
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-10-24T18:27:43.554Z",
@@ -2601,7 +2633,7 @@
     },
     "aybe:385741-volkswagen-golf": {
       "title": "Volkswagen Golf",
-      "price": 24390,
+      "price": 22990,
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-10-24T18:27:43.554Z",
@@ -2617,7 +2649,7 @@
     },
     "aybe:382928-mercedes-benz-clasb": {
       "title": "Mercedes-Benz CLA SB",
-      "price": 24990,
+      "price": 23990,
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-10-24T18:27:43.554Z",
@@ -2629,7 +2661,8 @@
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-10-24T18:27:43.554Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "aybe:383508-mercedes-benz-glb": {
       "title": "Mercedes-Benz GLB",
@@ -2655,7 +2688,8 @@
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-10-24T18:27:43.554Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "aybe:384259-bmw-x1": {
       "title": "BMW X1",
@@ -2672,7 +2706,8 @@
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-10-24T18:27:43.554Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "aybe:372368-audi-a5sportback": {
       "title": "Audi A5 Sportback",
@@ -2680,7 +2715,8 @@
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-10-24T18:27:43.554Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "aybe:364982-bmw-2grancoupe": {
       "title": "BMW 2 Gran Coup&eacute;",
@@ -2688,7 +2724,8 @@
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-10-24T18:27:43.554Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "aybe:359661-bmw-x2": {
       "title": "BMW X2",
@@ -2696,7 +2733,8 @@
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-10-24T18:27:43.554Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "aybe:382434-audi-a3sedan": {
       "title": "Audi A3 Sedan",
@@ -2704,7 +2742,8 @@
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-10-24T18:27:43.554Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "aybe:383968-mercedes-benz-a": {
       "title": "Mercedes-Benz A",
@@ -2712,7 +2751,8 @@
       "statusCode": "Reserved",
       "statusLabel": "Gereserveerd",
       "firstSeen": "2026-10-24T18:27:43.554Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "aybe:381183-audi-a3sportback": {
       "title": "Audi A3 Sportback",
@@ -2720,7 +2760,8 @@
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-10-24T18:27:43.554Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "aybe:381905-bmw-x1": {
       "title": "BMW X1",
@@ -2728,7 +2769,8 @@
       "statusCode": "Reserved",
       "statusLabel": "Gereserveerd",
       "firstSeen": "2026-10-24T18:27:43.554Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "aybe:382070-volkswagen-taigo": {
       "title": "Volkswagen Taigo",
@@ -2736,7 +2778,8 @@
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-10-24T18:27:43.554Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "aybe:368596-bmw-1": {
       "title": "BMW 1",
@@ -2869,8 +2912,7 @@
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-10-24T18:27:43.554Z",
-      "gone": true,
-      "goneSince": "2026-11-10T10:29:45.401Z"
+      "gone": false
     },
     "aypl:2878824-pl-volkswagen-tiguan": {
       "title": "Volkswagen Tiguan",
@@ -2887,7 +2929,8 @@
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-10-24T18:27:43.554Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "aypl:2799811-pl-volkswagen-t-roc": {
       "title": "Volkswagen T-Roc",
@@ -2904,7 +2947,8 @@
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-10-24T18:27:43.554Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "aypl:2645003-pl-volkswagen-tiguan": {
       "title": "Volkswagen Tiguan",
@@ -2912,7 +2956,8 @@
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-10-24T18:27:43.554Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "aypl:2644991-pl-volkswagen-tiguan": {
       "title": "Volkswagen Tiguan",
@@ -2929,11 +2974,12 @@
       "statusCode": "Reserved",
       "statusLabel": "Gereserveerd",
       "firstSeen": "2026-10-24T18:27:43.554Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "aypl:2754373-pl-volkswagen-tiguan": {
       "title": "Volkswagen Tiguan",
-      "price": 102899,
+      "price": 95899,
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-10-24T18:27:43.554Z",
@@ -2954,7 +3000,8 @@
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-10-24T18:27:43.554Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "aypl:3018854-pl-volkswagen-t-roc": {
       "title": "Volkswagen T-Roc",
@@ -2971,7 +3018,8 @@
       "statusCode": "Reserved",
       "statusLabel": "Gereserveerd",
       "firstSeen": "2026-10-24T18:27:43.554Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "aypl:2678561-pl-volkswagen-golf": {
       "title": "Volkswagen Golf",
@@ -2979,11 +3027,12 @@
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-10-24T18:27:43.554Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "aypl:2784710-pl-bmw-series2active": {
       "title": "BMW Series 2 Active",
-      "price": 66899,
+      "price": 64899,
       "statusCode": "Reserved",
       "statusLabel": "Gereserveerd",
       "firstSeen": "2026-10-24T18:27:43.554Z",
@@ -3001,8 +3050,8 @@
     "aypl:2868364-pl-volkswagen-t-roc": {
       "title": "Volkswagen T-Roc",
       "price": 85899,
-      "statusCode": "Reserved",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
       "firstSeen": "2026-10-24T18:27:43.554Z",
       "gone": false
     },
@@ -3017,7 +3066,7 @@
     },
     "aypl:2840024-pl-volkswagen-passat": {
       "title": "Volkswagen Passat",
-      "price": 65899,
+      "price": 62899,
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-10-24T18:27:43.554Z",
@@ -3025,7 +3074,7 @@
     },
     "aypl:2840000-pl-volkswagen-passat": {
       "title": "Volkswagen Passat",
-      "price": 59899,
+      "price": 55899,
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-10-24T18:27:43.554Z",
@@ -3037,11 +3086,12 @@
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-10-24T18:27:43.554Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "aypl:2990311-pl-volkswagen-touran": {
       "title": "Volkswagen Touran",
-      "price": 84899,
+      "price": 73899,
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-10-24T18:27:43.554Z",
@@ -3050,8 +3100,8 @@
     "aypl:2627669-pl-audi-q3": {
       "title": "Audi Q3",
       "price": 84899,
-      "statusCode": "Reserved",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
       "firstSeen": "2026-10-24T18:27:43.554Z",
       "gone": false
     },
@@ -3061,7 +3111,8 @@
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-10-24T18:27:43.554Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "aypl:2654196-pl-volkswagen-passat": {
       "title": "Volkswagen Passat",
@@ -3069,7 +3120,8 @@
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-10-24T18:27:43.554Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "aypl:2714932-pl-volkswagen-t-roc": {
       "title": "Volkswagen T-Roc",
@@ -3095,7 +3147,8 @@
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-10-24T18:27:43.554Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "aypl:2884480-pl-volkswagen-t-roc": {
       "title": "Volkswagen T-Roc",
@@ -3103,7 +3156,8 @@
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-10-24T18:27:43.554Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "aypl:2698050-pl-mercedes-benz-a-class": {
       "title": "Mercedes-Benz A-Class",
@@ -3111,7 +3165,8 @@
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-10-24T18:27:43.554Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "aypl:2675803-pl-audi-a4": {
       "title": "Audi A4",
@@ -3128,7 +3183,8 @@
       "statusCode": "Reserved",
       "statusLabel": "Gereserveerd",
       "firstSeen": "2026-10-24T18:27:43.554Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "aypl:2708053-pl-audi-a4": {
       "title": "Audi A4",
@@ -3303,7 +3359,7 @@
     },
     "aypl:2802758-pl-volkswagen-t-roc": {
       "title": "Volkswagen T-Roc",
-      "price": 77899,
+      "price": 73899,
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-10-24T18:27:43.554Z",
@@ -3315,7 +3371,8 @@
       "statusCode": "verhuurd-onder-voorbehoud",
       "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-10-26T13:49:03.377Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "park:13215197": {
       "title": "Te huur: parkeerplaats aan de Jufferstraat",
@@ -3339,7 +3396,8 @@
       "statusCode": "verhuurd",
       "statusLabel": "Verhuurd",
       "firstSeen": "2026-10-26T15:25:00.655Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "zww:90722": {
       "title": "Samaritaanstraat 28",
@@ -3352,7 +3410,7 @@
     },
     "aypl:2722452-pl-volkswagen-tiguan": {
       "title": "Volkswagen Tiguan",
-      "price": 98899,
+      "price": 93899,
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-10-26T23:21:14.449Z",
@@ -3379,8 +3437,8 @@
     "corpo:72924": {
       "title": "Sagiusstraat 18",
       "price": 310000,
-      "statusCode": "available",
-      "statusLabel": "Te koop",
+      "statusCode": "vov",
+      "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-10-27T05:24:59.019Z",
       "gone": false
     },
@@ -3399,7 +3457,8 @@
       "statusCode": "verhuurd-onder-voorbehoud",
       "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-10-27T13:20:00.215Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "ikw:8faeccfc90b035facc62b46178d3d2c9": {
       "title": "Appartement Karl Weisbardstraat 97",
@@ -3407,7 +3466,8 @@
       "statusCode": "verhuurd-onder-voorbehoud",
       "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-10-27T13:20:00.215Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "ikw:141b8bc155d72649d8b138525be5a6f0": {
       "title": "Eengezinswoning Paul Desmondsingel 104",
@@ -3415,13 +3475,14 @@
       "statusCode": "verhuurd-onder-voorbehoud",
       "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-10-27T13:20:00.215Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "ikw:6e0b483539b54d7b2bb8f930c0c293eb": {
       "title": "Appartement Louis Pregerkade 318",
       "price": 1159,
-      "statusCode": "gereserveerd",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "verhuurd-onder-voorbehoud",
+      "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-10-27T14:10:31.482Z",
       "gone": false
     },
@@ -3431,7 +3492,8 @@
       "statusCode": "verhuurd-onder-voorbehoud",
       "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-10-27T15:48:16.946Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "aybe:346229-mercedes-benz-clasb": {
       "title": "Mercedes-Benz CLA SB",
@@ -3478,8 +3540,8 @@
     "corpo:72845": {
       "title": "Gordelweg 101-A",
       "price": 375000,
-      "statusCode": "available",
-      "statusLabel": "Nieuw",
+      "statusCode": "vov",
+      "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-10-28T05:25:48.921Z",
       "gone": false
     },
@@ -3494,8 +3556,8 @@
     "ikw:b4a9196a9a9dd5d07bfb9b59bde4d08c": {
       "title": "Appartement Van Oldenbarneveltplaats 24 F",
       "price": 1850,
-      "statusCode": "verhuurd-onder-voorbehoud",
-      "statusLabel": "Verhuurd onder voorbehoud",
+      "statusCode": "available",
+      "statusLabel": "Te huur",
       "firstSeen": "2026-10-28T10:23:53.606Z",
       "gone": false
     },
@@ -3505,7 +3567,8 @@
       "statusCode": "verhuurd",
       "statusLabel": "Verhuurd",
       "firstSeen": "2026-10-28T10:23:53.606Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "ikw:62ab4d6aa071da16e1153d0105bd7a0b": {
       "title": "Eengezinswoning Adrianapolder 75",
@@ -3521,7 +3584,8 @@
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-10-28T16:45:20.882Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "aybe:386591-volkswagen-t-roc": {
       "title": "Volkswagen T-Roc",
@@ -3554,7 +3618,7 @@
       "title": "Bredehof 27",
       "price": 325000,
       "statusCode": "available",
-      "statusLabel": "Nieuw",
+      "statusLabel": "Te koop",
       "firstSeen": "2026-10-29T07:01:36.632Z",
       "gone": false
     },
@@ -3564,7 +3628,8 @@
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-10-29T14:12:05.350Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "ikw:870060a4ab747c782ef35eea47562a23": {
       "title": "Appartement Van Oldenbarneveltplaats 28 G",
@@ -3580,7 +3645,8 @@
       "statusCode": "Reserved",
       "statusLabel": "Gereserveerd",
       "firstSeen": "2026-10-29T14:12:05.350Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "aypl:2621946-pl-volkswagen-tiguan": {
       "title": "Volkswagen Tiguan",
@@ -3597,7 +3663,8 @@
       "statusCode": "unavailable",
       "statusLabel": "Onder optie",
       "firstSeen": "2026-10-29T19:42:02.875Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "rent:13229779": {
       "title": "Jan Evertsenplaats 155",
@@ -3605,7 +3672,8 @@
       "statusCode": "unavailable",
       "statusLabel": "Onder optie",
       "firstSeen": "2026-10-29T19:42:02.875Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "zww:90767": {
       "title": "Van Dishoeckstraat 236",
@@ -3631,7 +3699,8 @@
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-10-29T19:42:02.875Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "ikw:12d3659b4e599461823cef467f1f6bee": {
       "title": "Eengezinswoning Stokerstraat 11",
@@ -3645,7 +3714,7 @@
       "title": "Oranje-Nassaustraat 18",
       "price": 340000,
       "statusCode": "available",
-      "statusLabel": "Nieuw",
+      "statusLabel": "Te koop",
       "firstSeen": "2026-10-30T09:44:47.036Z",
       "gone": false
     },
@@ -3655,7 +3724,8 @@
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-10-30T09:44:47.036Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "ikw:e670b487a772f8f49b9358e3322acb9f": {
       "title": "Appartement 's-gravelandseweg 1025",
@@ -3663,7 +3733,8 @@
       "statusCode": "available",
       "statusLabel": "Te huur",
       "firstSeen": "2026-10-30T16:16:47.859Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "ikw:6ea76a4e3388e09778881224724b9a00": {
       "title": "Appartement Posthoornstraat 320",
@@ -3671,7 +3742,8 @@
       "statusCode": "verhuurd",
       "statusLabel": "Verhuurd",
       "firstSeen": "2026-10-30T16:16:47.859Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "ikw:005b5864aaefbc39ad0b053790e256cb": {
       "title": "Appartement Boezemlaan 50 H",
@@ -3679,7 +3751,8 @@
       "statusCode": "verhuurd",
       "statusLabel": "Verhuurd",
       "firstSeen": "2026-10-30T16:16:47.859Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "ikw:14c6f4dc07cb7f415787d7ddccc57865": {
       "title": "Appartement Van Der Hoevenplein 272",
@@ -3736,7 +3809,7 @@
       "title": "Nassauhaven 108",
       "price": 305000,
       "statusCode": "available",
-      "statusLabel": "Nieuw",
+      "statusLabel": "Te koop",
       "firstSeen": "2026-10-31T06:05:53.833Z",
       "gone": false
     },
@@ -3772,7 +3845,8 @@
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-11-02T22:08:03.278Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "ikw:d835b9631d2d2c019069a4b071d0fd80": {
       "title": "Jan Stuytstraat 80",
@@ -3780,13 +3854,14 @@
       "statusCode": "verhuurd",
       "statusLabel": "Verhuurd",
       "firstSeen": "2026-11-03T11:14:37.982Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "corpo:73117": {
       "title": "Jaffa 32-E",
       "price": 360000,
       "statusCode": "available",
-      "statusLabel": "Nieuw",
+      "statusLabel": "Te koop",
       "firstSeen": "2026-11-03T11:14:37.982Z",
       "gone": false
     },
@@ -3804,13 +3879,14 @@
       "statusCode": "Coming soon",
       "statusLabel": "Binnenkort beschikbaar",
       "firstSeen": "2026-11-03T18:28:32.802Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "aypl:2636801-pl-mercedes-benz-a-class": {
       "title": "Mercedes-Benz A-Class",
-      "price": 109899,
-      "statusCode": "Coming soon",
-      "statusLabel": "Binnenkort beschikbaar",
+      "price": 104899,
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
       "firstSeen": "2026-11-03T18:28:32.802Z",
       "gone": false
     },
@@ -3820,7 +3896,8 @@
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-11-03T18:28:32.802Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "zww:90799": {
       "title": "Jan Vermeerlaan 26",
@@ -3843,8 +3920,8 @@
     "ikw:d0b8d2bd918ea9efa0f0a95f06ac1975": {
       "title": "Appartement 's-gravelandseweg 759",
       "price": 1173,
-      "statusCode": "available",
-      "statusLabel": "Te huur",
+      "statusCode": "verhuurd",
+      "statusLabel": "Verhuurd",
       "firstSeen": "2026-11-04T11:05:59.474Z",
       "gone": false
     },
@@ -3859,16 +3936,16 @@
     "corpo:66844": {
       "title": "Sibajakstraat 25",
       "price": 314500,
-      "statusCode": "available",
-      "statusLabel": "Nieuw, Koopgarant",
+      "statusCode": "vov",
+      "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-11-04T11:05:59.474Z",
       "gone": false
     },
     "aybe:389180-bmw-x2": {
       "title": "BMW X2",
       "price": 24190,
-      "statusCode": "available",
-      "statusLabel": "Beschikbaar",
+      "statusCode": "Reserved",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-11-04T18:36:32.354Z",
       "gone": false
     },
@@ -3904,7 +3981,8 @@
       "statusCode": "Reserved",
       "statusLabel": "Gereserveerd",
       "firstSeen": "2026-11-04T18:36:32.354Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "aybe:381579-mercedes-benz-clasb": {
       "title": "Mercedes-Benz CLA SB",
@@ -3912,7 +3990,8 @@
       "statusCode": "Reserved",
       "statusLabel": "Gereserveerd",
       "firstSeen": "2026-11-04T18:36:32.354Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "rent:13258853": {
       "title": "Makreelstraat 9",
@@ -3920,7 +3999,8 @@
       "statusCode": "unavailable",
       "statusLabel": "Onder optie",
       "firstSeen": "2026-11-04T23:55:03.595Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "rent:13258854": {
       "title": "Marlijnstraat 11",
@@ -3928,7 +4008,8 @@
       "statusCode": "unavailable",
       "statusLabel": "Onder optie",
       "firstSeen": "2026-11-04T23:55:03.595Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "zww:90827": {
       "title": "Van Reenenstraat 5",
@@ -3990,13 +4071,14 @@
       "statusCode": "available",
       "statusLabel": "Nieuw in verkoop",
       "firstSeen": "2026-11-04T23:55:03.595Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "corpo:72653": {
       "title": "Tijmweg 70",
       "price": 265000,
-      "statusCode": "available",
-      "statusLabel": "Nieuw",
+      "statusCode": "vov",
+      "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-11-05T13:07:21.733Z",
       "gone": false
     },
@@ -4021,31 +4103,31 @@
       "title": "Ruivenstraat 189",
       "price": 370000,
       "statusCode": "available",
-      "statusLabel": "Nieuw",
+      "statusLabel": "Te koop",
       "firstSeen": "2026-11-05T20:38:00.995Z",
       "gone": false
     },
     "corpo:66764": {
       "title": "Spitsenhagen 16",
       "price": 390000,
-      "statusCode": "available",
-      "statusLabel": "Nieuw",
+      "statusCode": "vov",
+      "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-11-06T07:53:18.200Z",
       "gone": false
     },
     "corpo:73565": {
       "title": "Stavenissestraat 278",
       "price": 217500,
-      "statusCode": "available",
-      "statusLabel": "Nieuw",
+      "statusCode": "vov",
+      "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-11-06T07:53:18.200Z",
       "gone": false
     },
     "ikw:cf0679a02a8126fe780481b6346e86ea": {
       "title": "Appartement Stieltjesstraat 166",
       "price": 1659,
-      "statusCode": "available",
-      "statusLabel": "Te huur",
+      "statusCode": "verhuurd-onder-voorbehoud",
+      "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-11-06T15:38:57.074Z",
       "gone": false
     },
@@ -4060,8 +4142,8 @@
     "ikw:1d0723cb4970c8646b7037f38baf64f4": {
       "title": "Appartement Karl Weisbardstraat 333",
       "price": 1607,
-      "statusCode": "available",
-      "statusLabel": "Te huur",
+      "statusCode": "verhuurd-onder-voorbehoud",
+      "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-11-06T15:38:57.074Z",
       "gone": false
     },
@@ -4079,13 +4161,14 @@
       "statusCode": "verhuurd-onder-voorbehoud",
       "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-11-06T15:38:57.074Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "ikw:fdac45b6dc3be32419394cd33c224c2b": {
       "title": "Eengezinswoning Horsenserf 11",
       "price": 1609,
-      "statusCode": "verhuurd-onder-voorbehoud",
-      "statusLabel": "Verhuurd onder voorbehoud",
+      "statusCode": "verhuurd",
+      "statusLabel": "Verhuurd",
       "firstSeen": "2026-11-06T15:38:57.074Z",
       "gone": false
     },
@@ -4095,7 +4178,8 @@
       "statusCode": "unavailable",
       "statusLabel": "Onder optie",
       "firstSeen": "2026-11-06T21:04:16.360Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "rent:13270070": {
       "title": "Laan op Zuid 873",
@@ -4103,7 +4187,8 @@
       "statusCode": "unavailable",
       "statusLabel": "Onder optie",
       "firstSeen": "2026-11-06T21:04:16.360Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "zww:90854": {
       "title": "Sottegemstraat 104",
@@ -4124,18 +4209,18 @@
       "goneSince": "2026-11-09T20:10:48.102Z"
     },
     "aypl:2807183-pl-audi-a3": {
-      "title": "Audi A3",
+      "title": "Audi A3 Sportback",
       "price": 88899,
-      "statusCode": "Coming soon",
-      "statusLabel": "Binnenkort beschikbaar",
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
       "firstSeen": "2026-11-06T21:04:16.360Z",
       "gone": false
     },
     "corpo:72436": {
       "title": "Lissabonerf 32",
       "price": 349000,
-      "statusCode": "available",
-      "statusLabel": "Nieuw",
+      "statusCode": "vov",
+      "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-11-07T06:49:07.792Z",
       "gone": false
     },
@@ -4145,7 +4230,8 @@
       "statusCode": "unavailable",
       "statusLabel": "Onder optie",
       "firstSeen": "2026-11-07T21:59:39.763Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "zww:90703": {
       "title": "Arbeidstraat 9",
@@ -4162,7 +4248,8 @@
       "statusCode": "unavailable",
       "statusLabel": "Onder optie",
       "firstSeen": "2026-11-09T20:10:48.102Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "zww:90876": {
       "title": "Van Dishoeckstraat 234",
@@ -4188,11 +4275,12 @@
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-11-09T20:10:48.102Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "aypl:2777075-pl-audi-a4": {
       "title": "Audi A4",
-      "price": 93899,
+      "price": 84899,
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-11-09T20:10:48.102Z",
@@ -4200,7 +4288,7 @@
     },
     "aypl:2642859-pl-audi-q2": {
       "title": "Audi Q2",
-      "price": 82899,
+      "price": 78899,
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-11-09T20:10:48.102Z",
@@ -4217,8 +4305,8 @@
     "corpo:73433": {
       "title": "Groene Hilledijk 474-B",
       "price": 235000,
-      "statusCode": "available",
-      "statusLabel": "Nieuw",
+      "statusCode": "vov",
+      "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-11-10T10:29:45.401Z",
       "gone": false
     },
@@ -4233,8 +4321,8 @@
     "ikw:616917be0d980eb8eb73f41465d52571": {
       "title": "Appartement 's-gravelandseweg 995",
       "price": 1002,
-      "statusCode": "verhuurd-onder-voorbehoud",
-      "statusLabel": "Verhuurd onder voorbehoud",
+      "statusCode": "verhuurd",
+      "statusLabel": "Verhuurd",
       "firstSeen": "2026-11-10T18:08:58.098Z",
       "gone": false
     },
@@ -4244,21 +4332,22 @@
       "statusCode": "Reserved for UCL",
       "statusLabel": "Gereserveerd",
       "firstSeen": "2026-11-10T18:08:58.098Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "aypl:2910884-pl-audi-a4": {
       "title": "Audi A4",
-      "price": 99899,
-      "statusCode": "available",
-      "statusLabel": "Beschikbaar",
+      "price": 95899,
+      "statusCode": "Reserved",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-11-10T18:08:58.098Z",
       "gone": false
     },
     "aypl:2453608-pl-bmw-3series": {
       "title": "BMW 3 Series",
-      "price": 106899,
-      "statusCode": "available",
-      "statusLabel": "Beschikbaar",
+      "price": 98899,
+      "statusCode": "Reserved",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-11-10T18:08:58.098Z",
       "gone": false
     },
@@ -4268,7 +4357,8 @@
       "statusCode": "unavailable",
       "statusLabel": "Onder optie",
       "firstSeen": "2026-11-10T23:16:20.838Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "rent:13290863": {
       "title": "Tarbotstraat 56",
@@ -4276,7 +4366,8 @@
       "statusCode": "unavailable",
       "statusLabel": "Onder optie",
       "firstSeen": "2026-11-10T23:16:20.838Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "zww:90795": {
       "title": "Kleine Kerkstraat 3",
@@ -4289,9 +4380,9 @@
     },
     "corpo:73751": {
       "title": "Groene Hilledijk 432-C",
-      "price": 235000,
+      "price": 225000,
       "statusCode": "available",
-      "statusLabel": "Nieuw",
+      "statusLabel": "Te koop",
       "firstSeen": "2026-11-11T10:19:35.217Z",
       "gone": false
     },
@@ -4301,21 +4392,22 @@
       "statusCode": "verhuurd-onder-voorbehoud",
       "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-11-11T17:56:44.796Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "ikw:1bdfe2c60b4bb5a0b5a480e173222b21": {
       "title": "Appartement Hoge Filterweg 644",
       "price": 1300,
-      "statusCode": "available",
-      "statusLabel": "Te huur",
+      "statusCode": "verhuurd-onder-voorbehoud",
+      "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-11-11T17:56:44.796Z",
       "gone": false
     },
     "ikw:e4a7be8579bcbd53165d03ad902b0e62": {
       "title": "Appartement Hoge Filterweg 570",
       "price": 1300,
-      "statusCode": "available",
-      "statusLabel": "Te huur",
+      "statusCode": "verhuurd-onder-voorbehoud",
+      "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-11-11T17:56:44.796Z",
       "gone": false
     },
@@ -4347,17 +4439,17 @@
     },
     "corpo:73128": {
       "title": "Gordelweg 62-A",
-      "price": 360000,
+      "price": 339000,
       "statusCode": "available",
-      "statusLabel": "Nieuw",
+      "statusLabel": "Te koop",
       "firstSeen": "2026-11-12T07:21:50.224Z",
       "gone": false
     },
     "corpo:72858": {
       "title": "Grote Kreek 28",
       "price": 250000,
-      "statusCode": "available",
-      "statusLabel": "Nieuw",
+      "statusCode": "vov",
+      "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-11-12T07:21:50.224Z",
       "gone": false
     },
@@ -4375,7 +4467,8 @@
       "statusCode": "unavailable",
       "statusLabel": "Onder optie",
       "firstSeen": "2026-11-12T22:13:29.349Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "zww:90938": {
       "title": "Vincent van Goghlaan 165",
@@ -4407,8 +4500,8 @@
     "corpo:73750": {
       "title": "Menno ter Braakstraat 16",
       "price": 217500,
-      "statusCode": "available",
-      "statusLabel": "Nieuw",
+      "statusCode": "vov",
+      "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-11-13T09:59:33.057Z",
       "gone": false
     },
@@ -4418,11 +4511,12 @@
       "statusCode": "Coming soon",
       "statusLabel": "Binnenkort beschikbaar",
       "firstSeen": "2026-11-13T17:37:54.489Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "aypl:2574030-pl-volkswagen-tiguan": {
       "title": "Volkswagen Tiguan",
-      "price": 99899,
+      "price": 94899,
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-11-13T17:37:54.489Z",
@@ -4469,7 +4563,8 @@
       "statusCode": "unavailable",
       "statusLabel": "Onder optie",
       "firstSeen": "2026-11-16T21:14:17.450Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "ikw:eebe20fe3af782869efa6d2410c4f7f8": {
       "title": "Appartement Sicilieboulevard 680",
@@ -4482,8 +4577,8 @@
     "ikw:781517e5a7f82212eb80ed7fbbb3d834": {
       "title": "Appartement Van Oldenbarneveltplaats 28 F",
       "price": 1890,
-      "statusCode": "available",
-      "statusLabel": "Te huur",
+      "statusCode": "verhuurd-onder-voorbehoud",
+      "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-11-16T21:14:17.450Z",
       "gone": false
     },
@@ -4493,7 +4588,8 @@
       "statusCode": "available",
       "statusLabel": "Te huur",
       "firstSeen": "2026-11-16T21:14:17.450Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "zww:90973": {
       "title": "Van Dishoeckstraat 268",
@@ -4501,7 +4597,8 @@
       "statusCode": "available",
       "statusLabel": "Te huur",
       "firstSeen": "2026-11-16T21:14:17.450Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "zww:90966": {
       "title": "Jan van Goyenlaan 28",
@@ -4509,13 +4606,14 @@
       "statusCode": "available",
       "statusLabel": "Nieuw in verkoop",
       "firstSeen": "2026-11-16T21:14:17.450Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "aypl:2913871-pl-volkswagen-tiguan": {
       "title": "Volkswagen Tiguan",
       "price": 96899,
-      "statusCode": "Coming soon",
-      "statusLabel": "Binnenkort beschikbaar",
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
       "firstSeen": "2026-11-16T21:14:17.450Z",
       "gone": false
     },
@@ -4525,13 +4623,14 @@
       "statusCode": "Coming soon",
       "statusLabel": "Binnenkort beschikbaar",
       "firstSeen": "2026-11-16T21:14:17.450Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-03T20:15:31.172Z"
     },
     "aypl:2881710-pl-audi-a4": {
       "title": "Audi A4",
       "price": 99899,
-      "statusCode": "Coming soon",
-      "statusLabel": "Binnenkort beschikbaar",
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
       "firstSeen": "2026-11-16T21:14:17.450Z",
       "gone": false
     },
@@ -4546,8 +4645,8 @@
     "ikw:4d9c7509838f453c8342cbd7ddfebeee": {
       "title": "Appartement Louis Pregerkade 198",
       "price": 1675,
-      "statusCode": "available",
-      "statusLabel": "Te huur",
+      "statusCode": "verhuurd-onder-voorbehoud",
+      "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-11-17T12:57:22.698Z",
       "gone": false
     },
@@ -4562,20 +4661,708 @@
     "aybe:387618-bmw-3touring": {
       "title": "BMW 3 Touring",
       "price": 23890,
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
+      "firstSeen": "2026-11-17T12:57:22.698Z",
+      "gone": false
+    },
+    "rent:13322534": {
+      "title": "George Gershwinstraat 20",
+      "price": 1050,
+      "statusCode": "unavailable",
+      "statusLabel": "Onder optie",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "rent:13332212": {
+      "title": "Vrijenbansestraat 37",
+      "price": 1124,
+      "statusCode": "unavailable",
+      "statusLabel": "Onder optie",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "rent:13355373": {
+      "title": "Jan Evertsenplaats 155",
+      "price": 1299,
+      "statusCode": "unavailable",
+      "statusLabel": "Onder optie",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "rent:13362454": {
+      "title": "Briggemandreef 71",
+      "price": 1030,
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "rent:13362455": {
+      "title": "Briggemandreef 238",
+      "price": 1010,
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "rent:13369467": {
+      "title": "Laan op Zuid 797",
+      "price": 1413,
+      "statusCode": "unavailable",
+      "statusLabel": "Onder optie",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "rent:13383820": {
+      "title": "Borgesiusstraat 12",
+      "price": 1327,
+      "statusCode": "unavailable",
+      "statusLabel": "Onder optie",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "rent:13389873": {
+      "title": "Albert Camusplaats 221",
+      "price": 964,
+      "statusCode": "unavailable",
+      "statusLabel": "Onder optie",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "park:12471022": {
+      "title": "Kruisnetlaan",
+      "price": 155.1,
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "ikw:79a7d6947162e15e57f1456aa5f52a4a": {
+      "title": "Appartement Van Der Hoevenplein 300",
+      "price": 1776,
+      "statusCode": "available",
+      "statusLabel": "Te huur",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "ikw:9d74b1e93c19770a5b468f331364da61": {
+      "title": "Appartement Poldermolenplein 64",
+      "price": 1470,
+      "statusCode": "available",
+      "statusLabel": "Te huur",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "ikw:415d7fe56a7db90364f01a6f5b9637c0": {
+      "title": "Appartement Louis Pregerkade 256",
+      "price": 1185,
+      "statusCode": "available",
+      "statusLabel": "Te huur",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "ikw:8497b15001f83a0da62d2ebfdd964b32": {
+      "title": "Appartement Laan Op Zuid 1463",
+      "price": 1690,
+      "statusCode": "available",
+      "statusLabel": "Te huur",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "ikw:1282babb69ada9e15308db8a6dce239e": {
+      "title": "Appartement Huidenclubplein 4 B",
+      "price": 1326,
+      "statusCode": "available",
+      "statusLabel": "Te huur",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "ikw:7354eac772ed1b26b88c05cd96ab1ece": {
+      "title": "Eengezinswoning Hilledijk 112",
+      "price": 1890,
+      "statusCode": "available",
+      "statusLabel": "Te huur",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "ikw:1e90c88779f80536c160232a90ab4ee9": {
+      "title": "Appartement Van Oldenbarneveltplaats 28 K",
+      "price": 2100,
+      "statusCode": "available",
+      "statusLabel": "Te huur",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "ikw:c666d8d2367bb932a4ba7ab3c680b8b4": {
+      "title": "Appartement Laan op Zuid 1284",
+      "price": 1900,
+      "statusCode": "available",
+      "statusLabel": "Te huur",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "ikw:b1a891f564dbea6d4464cd798557b0cc": {
+      "title": "Appartement Louis Pregerkade 390",
+      "price": 1434,
+      "statusCode": "available",
+      "statusLabel": "Te huur",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "ikw:199c29635a8fa38a0d0d45a0b465c51e": {
+      "title": "Appartement 's-gravelandseweg 673",
+      "price": 1290,
+      "statusCode": "available",
+      "statusLabel": "Te huur",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "ikw:ae5552c2d3ade4f5efc5d791396a049a": {
+      "title": "Appartement Wagnerstraat 39",
+      "price": 1215,
+      "statusCode": "available",
+      "statusLabel": "Te huur",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "ikw:66f11419eb94a5b0b11d0dcc1040d236": {
+      "title": "Eengezinswoning Tommy Dorseypad 14",
+      "price": 1628,
+      "statusCode": "available",
+      "statusLabel": "Te huur",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "ikw:9d261470c2f3aeb8b1cb9ca2714cc9f8": {
+      "title": "Eengezinswoning Oosterscheldestraat 106",
+      "price": 1600,
+      "statusCode": "available",
+      "statusLabel": "Te huur",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "ikw:f32d94d897ed629de13d60717021ae43": {
+      "title": "Appartement Van der Duijn van Maasdamweg 192",
+      "price": 1290,
+      "statusCode": "available",
+      "statusLabel": "Te huur",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "ikw:6e62a6244ff15a2d04611908d347e7f6": {
+      "title": "Appartement Baanweg 13 E",
+      "price": 1450,
+      "statusCode": "available",
+      "statusLabel": "Te huur",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "ikw:b1b38e764c10bfbc6b96a585c77bafde": {
+      "title": "Appartement Hoge Filterweg 658",
+      "price": 1250,
+      "statusCode": "available",
+      "statusLabel": "Te huur",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "ikw:5449fefb73ba2a22f0f00854f5d5c839": {
+      "title": "Eengezinswoning Stokerstraat 21",
+      "price": 1920,
+      "statusCode": "verhuurd-onder-voorbehoud",
+      "statusLabel": "Verhuurd onder voorbehoud",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "ikw:ea0e69d375c611337892108558e83b00": {
+      "title": "Appartement Van Oldenbarneveltplaats 26 G",
+      "price": 1890,
+      "statusCode": "verhuurd-onder-voorbehoud",
+      "statusLabel": "Verhuurd onder voorbehoud",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "ikw:78531c5350856f3bbccb7cd08a84367b": {
+      "title": "Appartement Mia Van Ijperenplein 137",
+      "price": 1524,
+      "statusCode": "verhuurd-onder-voorbehoud",
+      "statusLabel": "Verhuurd onder voorbehoud",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "ikw:1999ceba49d48c55ad7dcc2eb65e777f": {
+      "title": "Appartement Jufferstraat 13 T",
+      "price": 1524,
+      "statusCode": "verhuurd-onder-voorbehoud",
+      "statusLabel": "Verhuurd onder voorbehoud",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "ikw:cabf9205af14703eb3c0b0d401f94079": {
+      "title": "Appartement 's-gravelandseweg 733",
+      "price": 1214,
+      "statusCode": "verhuurd-onder-voorbehoud",
+      "statusLabel": "Verhuurd onder voorbehoud",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "ikw:7ec493ef6b6787a6e00aa3ad7fd951ce": {
+      "title": "Appartement Nico Koomanskade 343",
+      "price": 1600,
+      "statusCode": "verhuurd-onder-voorbehoud",
+      "statusLabel": "Verhuurd onder voorbehoud",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "ikw:d05b898c9d740eb592a8315a15f5f71b": {
+      "title": "Appartement Aristide Briandring 149",
+      "price": 1172,
+      "statusCode": "verhuurd",
+      "statusLabel": "Verhuurd",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "ikw:3e452d1d07a6b0cb91d79ea9cce8d3f0": {
+      "title": "Eengezinswoning Jaap ter Haarsingel 26",
+      "price": 1800,
+      "statusCode": "verhuurd",
+      "statusLabel": "Verhuurd",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "zww:91004": {
+      "title": "Schutterijstraat 165",
+      "price": 995.94,
+      "statusCode": "available",
+      "statusLabel": "Te huur",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "zww:91158": {
+      "title": "Van Dishoeckstraat 308",
+      "price": 653.51,
+      "statusCode": "available",
+      "statusLabel": "Te huur",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "zww:91032": {
+      "title": "J.D.P. de Smitstraat 47",
+      "price": 240000,
+      "statusCode": "available",
+      "statusLabel": "Nieuw in verkoop",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "corpo:72868": {
+      "title": "Boorderstraat 15",
+      "price": 350000,
+      "statusCode": "available",
+      "statusLabel": "Nieuw",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "corpo:73229": {
+      "title": "Johan Ramaerstraat 1-3",
+      "price": 349000,
+      "statusCode": "available",
+      "statusLabel": "Nieuw",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "corpo:73156": {
+      "title": "Marskramerstraat 76",
+      "price": 299000,
+      "statusCode": "available",
+      "statusLabel": "Nieuw",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "corpo:72826": {
+      "title": "Paardenstraat 54",
+      "price": 275000,
+      "statusCode": "available",
+      "statusLabel": "Nieuw",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "corpo:74265": {
+      "title": "Renkumhof 54",
+      "price": 320000,
+      "statusCode": "available",
+      "statusLabel": "Nieuw",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "corpo:72648": {
+      "title": "Solostraat 93",
+      "price": 350000,
+      "statusCode": "available",
+      "statusLabel": "Nieuw",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "corpo:72458": {
+      "title": "Adrianastraat 92",
+      "price": 350000,
+      "statusCode": "available",
+      "statusLabel": "Nieuw, Open huis",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "corpo:73838": {
+      "title": "Burgemeester Molenaarstraat 46",
+      "price": 255000,
+      "statusCode": "available",
+      "statusLabel": "Nieuw, Koopgarant",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "corpo:72116": {
+      "title": "Hingmanstraat 11",
+      "price": 250000,
+      "statusCode": "available",
+      "statusLabel": "Nieuw",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "corpo:72558": {
+      "title": "Korte Bajonetstraat 20",
+      "price": 285000,
+      "statusCode": "available",
+      "statusLabel": "Nieuw",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "corpo:72949": {
+      "title": "Lieve Verschuierstraat 50",
+      "price": 345000,
+      "statusCode": "available",
+      "statusLabel": "Nieuw",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "corpo:66058": {
+      "title": "Nobelstraat 53-A01",
+      "price": 400000,
+      "statusCode": "available",
+      "statusLabel": "Nieuw",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "corpo:73266": {
+      "title": "Nobelstraat 55-A01",
+      "price": 390000,
+      "statusCode": "available",
+      "statusLabel": "Nieuw",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "corpo:73129": {
+      "title": "Pleinweg 33-C",
+      "price": 200000,
+      "statusCode": "available",
+      "statusLabel": "Nieuw",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "corpo:73863": {
+      "title": "Pleinweg 43-A",
+      "price": 250000,
+      "statusCode": "available",
+      "statusLabel": "Nieuw",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "corpo:66948": {
+      "title": "Ruivenstraat 187",
+      "price": 345000,
+      "statusCode": "available",
+      "statusLabel": "Nieuw",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "corpo:73803": {
+      "title": "Suiestraat 19-D",
+      "price": 200000,
+      "statusCode": "available",
+      "statusLabel": "Nieuw",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "corpo:73410": {
+      "title": "Volmarijnstraat 139-A",
+      "price": 320000,
+      "statusCode": "available",
+      "statusLabel": "Nieuw",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "aybe:382407-volkswagen-golf": {
+      "title": "Volkswagen Golf",
+      "price": 23590,
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "aybe:356740-mercedes-benz-a": {
+      "title": "Mercedes-Benz A",
+      "price": 24990,
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "aybe:391047-volkswagen-taigo": {
+      "title": "Volkswagen Taigo",
+      "price": 19490,
+      "statusCode": "Reserved",
+      "statusLabel": "Gereserveerd",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "aybe:390207-mercedes-benz-clasb": {
+      "title": "Mercedes-Benz CLA SB",
+      "price": 24590,
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "aybe:389159-bmw-3touring": {
+      "title": "BMW 3 Touring",
+      "price": 24890,
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "aybe:390603-mercedes-benz-cla": {
+      "title": "Mercedes-Benz CLA",
+      "price": 24990,
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "aybe:390153-audi-a4avant": {
+      "title": "Audi A4 Avant",
+      "price": 23490,
+      "statusCode": "Reserved",
+      "statusLabel": "Gereserveerd",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "aybe:388614-mercedes-benz-a": {
+      "title": "Mercedes-Benz A",
+      "price": 20790,
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "aybe:368201-mercedes-benz-glb": {
+      "title": "Mercedes-Benz GLB",
+      "price": 22790,
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "aybe:389353-volkswagen-golf": {
+      "title": "Volkswagen Golf",
+      "price": 17990,
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "aybe:390171-mercedes-benz-clasb": {
+      "title": "Mercedes-Benz CLA SB",
+      "price": 23590,
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "aybe:390275-volkswagen-golf": {
+      "title": "Volkswagen Golf",
+      "price": 23890,
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "aybe:388295-mercedes-benz-clasb": {
+      "title": "Mercedes-Benz CLA SB",
+      "price": 23490,
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "aybe:387127-mercedes-benz-cla": {
+      "title": "Mercedes-Benz CLA",
+      "price": 24790,
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "aybe:382732-mercedes-benz-clasb": {
+      "title": "Mercedes-Benz CLA SB",
+      "price": 24490,
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "aypl:2896545-pl-audi-a3": {
+      "title": "Audi A3",
+      "price": 104899,
       "statusCode": "Coming soon",
       "statusLabel": "Binnenkort beschikbaar",
-      "firstSeen": "2026-11-17T12:57:22.698Z",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "aypl:2800001-pl-volkswagen-t-roc": {
+      "title": "Volkswagen T-Roc",
+      "price": 77899,
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "aypl:2714868-pl-volkswagen-t-roc": {
+      "title": "Volkswagen T-Roc",
+      "price": 77899,
+      "statusCode": "Coming soon",
+      "statusLabel": "Binnenkort beschikbaar",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "aypl:2884769-pl-volkswagen-t-roc": {
+      "title": "Volkswagen T-Roc",
+      "price": 78899,
+      "statusCode": "Coming soon",
+      "statusLabel": "Binnenkort beschikbaar",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "aypl:2582683-pl-volkswagen-passat": {
+      "title": "Volkswagen Passat",
+      "price": 82899,
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "aypl:2542183-pl-volkswagen-passat": {
+      "title": "Volkswagen Passat",
+      "price": 76899,
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "aypl:3142652-pl-volkswagen-touran": {
+      "title": "Volkswagen Touran",
+      "price": 89899,
+      "statusCode": "Coming soon",
+      "statusLabel": "Binnenkort beschikbaar",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "aypl:3090056-pl-audi-q3": {
+      "title": "Audi Q3",
+      "price": 89899,
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "aypl:2514555-pl-bmw-3series": {
+      "title": "BMW 3 Series",
+      "price": 99899,
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "aypl:2969980-pl-volkswagen-passat": {
+      "title": "Volkswagen Passat",
+      "price": 78899,
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "aypl:2592799-pl-audi-a3": {
+      "title": "Audi A3 Sportback",
+      "price": 82899,
+      "statusCode": "Reserved",
+      "statusLabel": "Gereserveerd",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "aypl:2619101-pl-bmw-3series": {
+      "title": "BMW 3 Series",
+      "price": 103899,
+      "statusCode": "Reserved",
+      "statusLabel": "Gereserveerd",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "aypl:2783814-pl-bmw-x1": {
+      "title": "BMW X1",
+      "price": 109899,
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "aypl:2750075-pl-volkswagen-tiguanallspace": {
+      "title": "Volkswagen Tiguan Allspace",
+      "price": 103899,
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "aypl:2731422-pl-volkswagen-tiguan": {
+      "title": "Volkswagen Tiguan",
+      "price": 102899,
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "aypl:2835651-pl-volkswagen-arteon": {
+      "title": "Volkswagen Arteon",
+      "price": 105899,
+      "statusCode": "Reserved",
+      "statusLabel": "Gereserveerd",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
+      "gone": false
+    },
+    "aypl:3089427-pl-audi-a5": {
+      "title": "Audi A5 Sportback",
+      "price": 109899,
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
+      "firstSeen": "2026-12-03T20:15:31.172Z",
       "gone": false
     }
   },
-  "lastHeartbeat": "2026-11-17",
+  "lastHeartbeat": "2026-12-03",
   "sources": {
     "hefwonen": {
       "initialized": true,
       "failures": 0
     },
     "ikwilhuren": {
-      "lastFullScan": "2026-11-17",
+      "lastFullScan": "2026-12-03",
       "failures": 0,
       "initialized": true
     },
@@ -4681,14 +5468,23 @@
     "3063KL": 3.1,
     "2614LW": 13.3,
     "3059XT": 9.3,
-    "3069XM": 8.2
+    "3069XM": 8.2,
+    "3029PB": 3.6,
+    "3072RS": 2.8,
+    "2901KJ": 5.7,
+    "3069XX": 8.1,
+    "3042AB": 4.2,
+    "3137DA": 9.7,
+    "2742MG": 15.9,
+    "2652GK": 7.5
   },
   "fx": {
-    "date": "2026-11-17",
-    "pln": 4.403
+    "date": "2026-12-03",
+    "pln": 4.4325
   },
   "darija": {
     "introSent": true,
-    "lastDate": "2026-11-17"
+    "lastDate": "2026-12-03",
+    "lowWarnedAt": 200
   }
 }
