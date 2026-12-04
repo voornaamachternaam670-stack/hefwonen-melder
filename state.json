@@ -519,8 +519,8 @@
     "ikw:08404de4bd656348347581e28436c1a9": {
       "title": "Eengezinswoning Oosterscheldestraat 138",
       "price": 1600,
-      "statusCode": "verhuurd-onder-voorbehoud",
-      "statusLabel": "Verhuurd onder voorbehoud",
+      "statusCode": "available",
+      "statusLabel": "Te huur",
       "firstSeen": "2026-10-20T17:59:06.397Z",
       "gone": false
     },
@@ -591,7 +591,8 @@
       "statusCode": "verhuurd",
       "statusLabel": "Verhuurd",
       "firstSeen": "2026-10-20T17:59:06.397Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-04T09:54:51.742Z"
     },
     "ikw:28755fe17f8bf061ccf2f5a4442c1567": {
       "title": "Appartement Louis Pregerkade 138",
@@ -2841,7 +2842,8 @@
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-10-24T18:27:43.554Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-04T09:54:51.742Z"
     },
     "aybe:380791-mercedes-benz-clasb": {
       "title": "Mercedes-Benz CLA SB",
@@ -4338,8 +4340,8 @@
     "aypl:2910884-pl-audi-a4": {
       "title": "Audi A4",
       "price": 95899,
-      "statusCode": "Reserved",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
       "firstSeen": "2026-11-10T18:08:58.098Z",
       "gone": false
     },
@@ -5301,8 +5303,8 @@
     "aypl:2592799-pl-audi-a3": {
       "title": "Audi A3 Sportback",
       "price": 82899,
-      "statusCode": "Reserved",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-03T20:15:31.172Z",
       "gone": false
     },
@@ -5353,16 +5355,1216 @@
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-03T20:15:31.172Z",
       "gone": false
+    },
+    "corpo:73267": {
+      "title": "Pinasplein 3-d",
+      "price": 215000,
+      "statusCode": "available",
+      "statusLabel": "Nieuw",
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "corpo:74406": {
+      "title": "Van Adrichemweg 201",
+      "price": 390000,
+      "statusCode": "available",
+      "statusLabel": "Nieuw, Open huis",
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175213": {
+      "title": "MERCEDES 2016 · CLA 180 SHOOTING BRAKE",
+      "price": 5800,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175205": {
+      "title": "TOYOTA 2016 · YARIS COMFORT",
+      "price": 5300,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175224": {
+      "title": "OPEL 2022 · CORSA",
+      "price": 4000,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175662": {
+      "title": "MERCEDES 2022 · CLA 250 E",
+      "price": 13000,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175659": {
+      "title": "BMW 2026 · X1 SDRIVE 20I",
+      "price": 20800,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175670": {
+      "title": "RENAULT 2025 · CLIO V EVOLUTION",
+      "price": 10500,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175663": {
+      "title": "MERCEDES 2020 · A180 A 180",
+      "price": 9438,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175657": {
+      "title": "AUDI 2020 · Q2 SPORT",
+      "price": 12705,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175646": {
+      "title": "OPEL 2022 · CORSA F",
+      "price": 5324,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175650": {
+      "title": "TOYOTA 2024 · C-HR",
+      "price": 18800,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175166": {
+      "title": "KIA 2020 · PICANTO 1.0",
+      "price": 4200,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175185": {
+      "title": "PEUGEOT 2021 · 308 II SW ACTIVE PAC",
+      "price": 4477,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175155": {
+      "title": "PEUGEOT 2021 · 308 II SW ACTIVE PAC",
+      "price": 4840,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175118": {
+      "title": "RENAULT 2020 · CAPTUR II ZEN",
+      "price": 6800,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175152": {
+      "title": "V.W. 2024 · TRANSPORTER 2.0D T6 BESTELWAGEN",
+      "price": 16940,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175153": {
+      "title": "PEUGEOT 2021 · 308 II STYLE",
+      "price": 5445,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175131": {
+      "title": "OPEL 2020 · ASTRA BUSINESS",
+      "price": 3300,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175623": {
+      "title": "PEUGEOT 2020 · 208 II LIKE",
+      "price": 5000,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175643": {
+      "title": "SKODA 2021 · OCTAVIA AMBITION",
+      "price": 7300,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175115": {
+      "title": "MERCEDES 2023 · CLA 180 SHOOTING BRAKE",
+      "price": 15730,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175617": {
+      "title": "FORD 2021 · ECOSPORT ST LINE",
+      "price": 5900,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175598": {
+      "title": "OPEL 2023 · ASTRA EDITION",
+      "price": 7986,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175621": {
+      "title": "RENAULT 2023 · ARKANA EQUILIBRE",
+      "price": 10285,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175619": {
+      "title": "SKODA 2023 · OCTAVIA 2.0D STYLE",
+      "price": 12300,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175063": {
+      "title": "CITROËN 2021 · JUMPY 1.5DSPACETOURER PLUS",
+      "price": 12500,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175024": {
+      "title": "SEAT 2023 · ARONA 1.0 TSI MOVE",
+      "price": null,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175571": {
+      "title": "RENAULT 2025 · CLIO",
+      "price": 10500,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175597": {
+      "title": "V.W. 2020 · TRANSPORTER T6 BESTELWAGEN",
+      "price": 12705,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175614": {
+      "title": "OPEL 2026 · CORSA EDITION",
+      "price": 8500,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175599": {
+      "title": "RENAULT 2021 · CLIO CLIO V ZEN",
+      "price": 8349,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:174961": {
+      "title": "MINI 2021 · CLUBMAN ONE ONE CLUBMAN",
+      "price": 9800,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:174965": {
+      "title": "OPEL 2020 · CORSA EDITION",
+      "price": 3800,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175602": {
+      "title": "CITROËN 2025 · C3 IV YOU",
+      "price": 10600,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175605": {
+      "title": "KIA 2026 · PICANTO",
+      "price": 10500,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175359": {
+      "title": "OPEL 2022 · CORSA EDITION",
+      "price": 3500,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175582": {
+      "title": "SKODA 2020 · FABIA AMBITION",
+      "price": 5300,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175576": {
+      "title": "PEUGEOT 2017 · PARTNER",
+      "price": 5800,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175545": {
+      "title": "CITROËN 2024 · JUMPER JUMPER PACK PREMIUM",
+      "price": 13673,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175587": {
+      "title": "RENAULT 2024 · ARKANA TECHNO",
+      "price": 15500,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175589": {
+      "title": "V.W. 2021 · TOURAN III COMFORTLINE",
+      "price": 10500,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175563": {
+      "title": "KIA 2023 · STONIC",
+      "price": 8600,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175337": {
+      "title": "DACIA 2017 · SANDERO AMBIANCE",
+      "price": 3000,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175345": {
+      "title": "ALFA ROMEO 2023 · TONALE IBRIDA",
+      "price": 15488,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175567": {
+      "title": "CITROËN 2021 · JUMPY BLUE HDI",
+      "price": 8107,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175568": {
+      "title": "CITROËN 2021 · JUMPY 1.5 BLUE HDI SS XL C",
+      "price": 7865,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175572": {
+      "title": "KIA 2019 · PICANTO",
+      "price": 3400,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175557": {
+      "title": "RENAULT 2017 · MEGANE 1.5D IV BREAK",
+      "price": 7000,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175552": {
+      "title": "PEUGEOT 2021 · 308 II SW ACTIVE PAC",
+      "price": 4400,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:174926": {
+      "title": "HONDA 2022 · CIVIC SR",
+      "price": 8800,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:174922": {
+      "title": "FORD 2017 · B-MAX TREND",
+      "price": 2500,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:174914": {
+      "title": "NISSAN 2023 · JUKE",
+      "price": 9000,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175520": {
+      "title": "FORD 2026 · TRANSIT 1.5D COURIER TREND",
+      "price": 13068,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175539": {
+      "title": "RENAULT 2020 · CLIO IV GRANDTOUR CO",
+      "price": 4800,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175523": {
+      "title": "OPEL 2026 · CORSA EDITION",
+      "price": 11495,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:174847": {
+      "title": "BMW 2018 · 218 ACTIVE TOURER 218I",
+      "price": 3800,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:174490": {
+      "title": "FORD 2021 · FIESTA TREND",
+      "price": 4800,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175511": {
+      "title": "SEAT 2024 · IBIZA",
+      "price": 12705,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:174829": {
+      "title": "BMW 2021 · 218 218I",
+      "price": 12800,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:174821": {
+      "title": "OPEL 2021 · ASTRA K",
+      "price": 4500,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175508": {
+      "title": "AUDI 2020 · Q2 SPORT",
+      "price": 9900,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175503": {
+      "title": "FIAT 2019 · TALENTO 1.6D",
+      "price": 12100,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175501": {
+      "title": "NISSAN 2022 · MICRA 1.0 IG-T ACENTA",
+      "price": 7623,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175513": {
+      "title": "PEUGEOT 2023 · EXPERT",
+      "price": 14883,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:174742": {
+      "title": "OPEL 2023 · CORSA GS",
+      "price": 4800,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:174340": {
+      "title": "OPEL 2023 · ASTRA ELEGANCE",
+      "price": 7700,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:174696": {
+      "title": "OPEL 2024 · ASTRA GS LINE",
+      "price": 8300,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175491": {
+      "title": "FORD 2025 · TRANSIT COURIER TREN",
+      "price": 12705,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175509": {
+      "title": "FORD 2018 · B-MAX TREND",
+      "price": 3000,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175505": {
+      "title": "KIA 2022 · SPORTAGE 1.6",
+      "price": 13068,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:174262": {
+      "title": "OPEL 2021 · ASTRA SPORTS TOURER EDITIO",
+      "price": 3400,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175416": {
+      "title": "V.W. 2005 · TOURAN",
+      "price": 1400,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:174687": {
+      "title": "NISSAN 2023 · JUKE N-CONNECTA",
+      "price": 9800,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175493": {
+      "title": "V.W. 2023 · CRAFTER 2.0D O/DC + TREKHAAK",
+      "price": 21538,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175489": {
+      "title": "V.W. 2024 · PASSAT 2.0D BUSINESS",
+      "price": 14883,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175481": {
+      "title": "BMW 2023 · 530 530E",
+      "price": 21780,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175484": {
+      "title": "KIA 2016 · SPORTAGE FUSION",
+      "price": 7700,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175476": {
+      "title": "PEUGEOT 2021 · EXPERT 1.5 BLUE HDI 100",
+      "price": 8470,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175468": {
+      "title": "OPEL 2026 · ASTRA EDITION",
+      "price": 12300,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175460": {
+      "title": "RENAULT 2016 · CLIO GRANDTOUR",
+      "price": 2904,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:174629": {
+      "title": "TOYOTA 2024 · YARIS",
+      "price": 11900,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175450": {
+      "title": "DACIA 2021 · SANDERO III",
+      "price": 5500,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175431": {
+      "title": "HYUNDAI 2020 · TUCSON 1.6D",
+      "price": 11200,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:174555": {
+      "title": "MERCEDES 2020 · CLA 200D SHOOTING BREAK",
+      "price": 13800,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175440": {
+      "title": "PEUGEOT 2023 · 308 III ACTIVE PACK",
+      "price": 8712,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175420": {
+      "title": "RENAULT 2019 · ZOE LIFE",
+      "price": 7744,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175421": {
+      "title": "RENAULT 2018 · ZOE LIFE",
+      "price": 6655,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:174504": {
+      "title": "CITROËN 2024 · JUMPER",
+      "price": 17303,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:174416": {
+      "title": "CITROËN 2020 · C3 III LIVE",
+      "price": 4000,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175383": {
+      "title": "V.W. 2024 · GOLF VIII VARIANT LIFE BU",
+      "price": 10043,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:174649": {
+      "title": "MERCEDES 2019 · CLA 200 D SHOOTING BREAK",
+      "price": 8800,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:174356": {
+      "title": "NISSAN 2016 · PULSAR ACENTA",
+      "price": 3300,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:174365": {
+      "title": "NISSAN 2016 · QASHQAI 1.2",
+      "price": 8500,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175382": {
+      "title": "SEAT 2023 · IBIZA",
+      "price": 9499,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:174321": {
+      "title": "MERCEDES 2016 · GLA 180",
+      "price": 5800,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:174326": {
+      "title": "PEUGEOT 2023 · 308 1.2",
+      "price": 8228,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:174298": {
+      "title": "PEUGEOT 2024 · 308 1.5D III ALLURE",
+      "price": 9438,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175378": {
+      "title": "V.W. 2020 · UP! MOVE",
+      "price": 5300,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:174226": {
+      "title": "SKODA 2019 · FABIA AMBITION",
+      "price": 2783,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:174134": {
+      "title": "OPEL 2020 · ASTRA 1.5D BUSINESS",
+      "price": 4300,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:174038": {
+      "title": "FIAT 2018 · TIPO 1.3D TIPO POP",
+      "price": 3200,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:174067": {
+      "title": "RENAULT 2022 · MEGANE IV GRANDTOUR",
+      "price": 6800,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:174070": {
+      "title": "KIA 2023 · CEE'D PULSE 1.6 CRDI ISG",
+      "price": 8228,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175334": {
+      "title": "MERCEDES 2023 · A 180",
+      "price": 12100,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:174012": {
+      "title": "SUZUKI 2017 · SX4 S-CROSS",
+      "price": 5800,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:174456": {
+      "title": "FORD 2020 · FIESTA 1.1 5 DEURS",
+      "price": 5800,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:174168": {
+      "title": "FORD 2020 · FIESTA 1.1 5 DEURS",
+      "price": 5800,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:173914": {
+      "title": "FORD 2020 · FIESTA 1.1 5 DEURS",
+      "price": 5800,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175316": {
+      "title": "PEUGEOT 2019 · RIFTER ALLURE",
+      "price": 6200,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:173996": {
+      "title": "CITROËN 2019 · C3 III HIGHLIGHT",
+      "price": 3000,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:173993": {
+      "title": "CITROËN 2021 · C3",
+      "price": 3630,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:173980": {
+      "title": "FIAT 2021 · TIPO",
+      "price": 7018,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:173940": {
+      "title": "SMART 2017 · FOR-FOUR",
+      "price": 3500,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:173930": {
+      "title": "V.W. 2021 · POLO TRENDLINE",
+      "price": 6800,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175326": {
+      "title": "MERCEDES 2025 · VITO TOURER 114 CDI 9PL",
+      "price": 43318,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175322": {
+      "title": "MERCEDES 2019 · A 180 D",
+      "price": 9800,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175318": {
+      "title": "BMW 2026 · X1 M35I XDRIVE",
+      "price": 35000,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175251": {
+      "title": "CITROËN 2025 · JUMPER 2.2D III",
+      "price": 44900,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175255": {
+      "title": "CITROËN 2022 · C3 III",
+      "price": 4800,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175227": {
+      "title": "PEUGEOT 2023 · 308 III ALLURE",
+      "price": 8470,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175172": {
+      "title": "BMW 2022 · 118 118I",
+      "price": 8800,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:174824": {
+      "title": "PORSCHE 2016 · CAYENNE 1 ATTEST VERLIES .",
+      "price": 18755,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:173582": {
+      "title": "PEUGEOT 2021 · 308 II SW ACTIVE PAC",
+      "price": 5143,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:173394": {
+      "title": "PEUGEOT 2020 · 308 II SW STYLE",
+      "price": 5445,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:172669": {
+      "title": "AUDI 2020 · A3 BERLINE",
+      "price": 11300,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:172588": {
+      "title": "OPEL 2024 · MOKKA",
+      "price": 16093,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:172506": {
+      "title": "V.W. 2019 · GOLF 1.6D VARIANT COMFORT",
+      "price": 7500,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:172314": {
+      "title": "VOLVO 2017 · XC 60 2.0",
+      "price": 11000,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175510": {
+      "title": "CITROËN 2020 · C3 III HIGHLIGHT",
+      "price": 4200,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:172222": {
+      "title": "CITROËN 2020 · C4 CACTUS CACTUS",
+      "price": 6655,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:171826": {
+      "title": "PEUGEOT 2019 · 2008 ACTIVE",
+      "price": 5203,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:171718": {
+      "title": "MINI 2021 · COUNTRYMAN COOPER",
+      "price": 13000,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:171702": {
+      "title": "DACIA 2019 · SANDERO LAUREATE",
+      "price": 2800,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:171245": {
+      "title": "ALFA ROMEO 2024 · TONALE 1.6D",
+      "price": 16335,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:170924": {
+      "title": "RENAULT 2021 · KADJAR",
+      "price": 8500,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:175393": {
+      "title": "CITROËN 2020 · C3 III FEEL",
+      "price": 4100,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:169336": {
+      "title": "OPEL 2021 · CROSSLAND X 1.2",
+      "price": 5500,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:169471": {
+      "title": "CITROËN 2017 · C3 1.2",
+      "price": 2800,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:168982": {
+      "title": "CITROËN 2020 · C3 AIRCROSS 1.2 AIRCROSS LIVE",
+      "price": 6000,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:168933": {
+      "title": "MERCEDES 2021 · CITAN 1.5 D CDI",
+      "price": 5500,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:168013": {
+      "title": "SKODA 2020 · OCTAVIA 1.0",
+      "price": 6000,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:167687": {
+      "title": "OPEL 2021 · VIVARO 1.5",
+      "price": 9000,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:165793": {
+      "title": "PEUGEOT 2020 · BOXER 2.2 D PACK CLIM",
+      "price": 7000,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:173736": {
+      "title": "CITROËN 2023 · C3",
+      "price": 7865,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:172727": {
+      "title": "CITROËN 2020 · C3 III LIVE",
+      "price": 4700,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:172721": {
+      "title": "PEUGEOT 2023 · 208 II ACTIVE PACK",
+      "price": 7200,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:174389": {
+      "title": "OPEL 2023 · CORSA EDITION",
+      "price": 4500,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:171023": {
+      "title": "OPEL 2017 · KARL ENJOY VIVA",
+      "price": 2800,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "deb:171016": {
+      "title": "LAND ROVER 2022 · DISCOVERY 2.O D. ONGEVALVRIJ",
+      "price": 20570,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
     }
   },
-  "lastHeartbeat": "2026-12-03",
+  "lastHeartbeat": "2026-12-04",
   "sources": {
     "hefwonen": {
       "initialized": true,
       "failures": 0
     },
     "ikwilhuren": {
-      "lastFullScan": "2026-12-03",
+      "lastFullScan": "2026-12-04",
       "failures": 0,
       "initialized": true
     },
@@ -5379,6 +6581,390 @@
       "initialized": true
     },
     "ayvens-pl": {
+      "failures": 0,
+      "initialized": true
+    },
+    "debels": {
+      "drive": {
+        "160843": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "164326": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine (radiator ???), 6 Airbags(Ok)",
+        "165793": "Van, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, AIRBAGS O.K",
+        "167181": "Car, Accident Car, Bodywork damage, Can't drive, Engine OK, transmission OK, 6 Airbags(3 Ok)",
+        "167687": "Van, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, AIRBAGS O.K",
+        "168013": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "168197": "Van, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, AIRBAGS O.K",
+        "168238": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 4 Airbags(Ok)",
+        "168282": "Car, Accident Car, Bodywork damage, Can't drive, Engine (radiator ???), 6 Airbags(2 Ok)",
+        "168302": "Car, Accident Car, Bodywork damage, Can't drive, Engine ???, transmission ???, 6 Airbags(Ok)",
+        "168873": "Car, Accident Car, Bodywork damage, Can't drive, Engine ???, 6 Airbags(Ok)",
+        "168933": "Truck, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, AIRBAGS O.K",
+        "168982": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "169168": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "169239": "Car, Accident Car, Bodywork damage, Can't drive, Engine ???, transmission OK, 6 Airbags(4 Ok)",
+        "169336": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(4 Ok)",
+        "169358": "Car, Accident Car, Bodywork damage, Can't drive, Engine OK, transmission OK, 6 Airbags(Ok)",
+        "169471": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "169557": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(4 Ok)",
+        "169560": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(4 Ok)",
+        "169570": "Car, Accident Car, Bodywork damage, Can't drive, Engine OK, transmission OK, 6 Airbags(Ok)",
+        "169621": "Car, Accident Car, Bodywork damage, Can't drive, Engine OK, transmission OK, 6 Airbags(2 Ok)",
+        "169788": "Car, Accident Car, Bodywork damage, Can't drive, Engine ???, transmission ???",
+        "169808": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "169861": "Car, Accident Car, Bodywork damage, Can't drive, Engine OK, transmission OK, 6 Airbags(Ok)",
+        "170411": "Car, Accident Car, Bodywork damage, Can't drive, Engine OK, transmission OK, 6 Airbags(Ok)",
+        "170437": "Car, Accident Car, Bodywork damage, Can't drive, Engine ???, 6 Airbags(2 Ok)",
+        "170560": "Car, Accident Car, Bodywork damage, Can't drive, Engine OK, transmission OK, 6 Airbags(Ok)",
+        "170623": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "170809": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "170832": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine (radiator ???), 6 Airbags(Ok)",
+        "170876": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "170924": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission ???, 6 Airbags(Ok)",
+        "170957": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine (radiator ???), 6 Airbags(Ok)",
+        "170972": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "171008": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 4 Airbags(Ok)",
+        "171016": "Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "171023": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "171038": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, AIRBAGS O.K",
+        "171116": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "171208": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine (radiator ???), 6 Airbags(Ok)",
+        "171214": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK",
+        "171245": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "171320": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "171353": "Truck, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, AIRBAGS O.K",
+        "171409": "Car, Accident Car, Bodywork damage, Can't drive, Engine OK, transmission OK, 6 Airbags(Ok)",
+        "171469": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "171564": "Car, Accident Car, Bodywork damage, Can't drive, Engine ???, transmission OK, 6 Airbags(Ok)",
+        "171631": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "171702": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 4 Airbags(Ok)",
+        "171718": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(4 Ok)",
+        "171785": "Car, Accident Car, Bodywork damage, Can't drive, Engine OK, transmission OK, 6 Airbags(3 Ok)",
+        "171795": "Car, Accident Car, Bodywork damage, Can't drive, Engine OK, transmission OK, 6 Airbags(Ok)",
+        "171826": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "171884": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "171961": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "171979": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "172004": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "172036": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "172039": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(3 Ok)",
+        "172040": "Car, Accident Car, Bodywork damage, Can't drive, Engine OK, transmission OK, 6 Airbags(Ok)",
+        "172062": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "172116": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "172173": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "172214": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "172222": "Car, Slightly bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "172281": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(4 Ok)",
+        "172301": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine (radiator ???), 6 Airbags(Ok)",
+        "172307": "Truck, Accident Car, Bodywork damage, Can't drive, Engine ???, transmission OK, AIRBAGS O.K",
+        "172314": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "172316": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "172342": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(4 Ok)",
+        "172359": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK",
+        "172370": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine (radiator ???), 6 Airbags(Ok)",
+        "172394": "Truck, Accident Car, Bodywork damage, Can drive (only loading), Engine (radiator ???), 4 Airbags(Ok)",
+        "172407": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine (radiator ???), 6 Airbags(Ok)",
+        "172424": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "172431": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "172506": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "172531": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 4 Airbags(Ok)",
+        "172566": "Car, Accident Car, Bodywork damage, Can't drive, Engine OK, transmission OK, 6 Airbags(Ok)",
+        "172578": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "172588": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "172592": "Car, Accident Car, Bodywork damage, Can't drive, Engine OK, transmission OK, 6 Airbags(Ok)",
+        "172595": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "172615": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "172638": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "172669": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "172677": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "172693": "Car, Accident Car, Bodywork damage, Can't drive, Engine (radiator ???), 6 Airbags(Ok)",
+        "172699": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "172703": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "172713": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "172715": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "172721": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "172727": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "172754": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 4 Airbags(Ok)",
+        "172768": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "172789": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "172852": "Car, Accident Car, Bodywork damage, Can't drive, Engine OK, transmission OK, 4 Airbags(Ok)",
+        "172920": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "172927": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "173006": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "173014": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 4 Airbags(Ok)",
+        "173039": "Car, Accident Car, Bodywork damage, Can't drive, Engine OK, transmission OK, 6 Airbags(Ok)",
+        "173057": "Car, Accident Car, Bodywork damage, Can't drive, Engine ???",
+        "173069": "Car, Accident Car, Bodywork damage, Can't drive, Engine ???, transmission ???, 4 Airbags(Ok)",
+        "173087": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "173103": "Car, Accident Car, Bodywork damage, Can't drive, Engine ???, transmission OK, 6 Airbags(Ok)",
+        "173139": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 4 Airbags(Ok)",
+        "173140": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "173180": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 4 Airbags(Ok)",
+        "173200": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "173224": "Car, Accident Car, Bodywork damage, Can't drive, Engine OK, transmission OK, 6 Airbags(Ok)",
+        "173234": "Car, Accident Car, Bodywork damage, Can't drive, Engine OK, transmission OK, 6 Airbags(Ok)",
+        "173265": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "173291": "Car, Accident Car, Bodywork damage, Can't drive, Engine OK, transmission OK, 6 Airbags(Ok)",
+        "173298": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine ???, transmission OK, 4 Airbags(0 Ok)",
+        "173311": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "173361": "Car, Accident Car, Bodywork damage, Can't drive, Engine OK, transmission OK, 6 Airbags(Ok)",
+        "173363": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "173364": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 4 Airbags(Ok)",
+        "173394": "Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "173407": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "173418": "Truck, Accident Car, Bodywork damage, Can drive (only loading), Engine (radiator ???), 4 Airbags(Ok)",
+        "173428": "Car, Accident Car, Bodywork damage, Can't drive, Engine OK, transmission OK, 6 Airbags(Ok)",
+        "173429": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "173454": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "173455": "Car, Accident Car, Bodywork damage, Can't drive, Engine ???, transmission OK, 6 Airbags(Ok)",
+        "173470": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "173486": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "173494": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "173502": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "173509": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "173582": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine ???, transmission OK, 6 Airbags(Ok)",
+        "173679": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine (radiator ???), 6 Airbags(Ok)",
+        "173716": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(4 Ok)",
+        "173720": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "173736": "Car, No bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "173755": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "173773": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine (radiator ???), 6 Airbags(Ok)",
+        "173792": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine (radiator ???), 6 Airbags(Ok)",
+        "173799": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine (radiator ???), 6 Airbags(Ok)",
+        "173811": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "173875": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 4 Airbags(Ok)",
+        "173898": "Car, Accident Car, Bodywork damage, Can't drive, Engine OK, transmission OK, 6 Airbags(Ok)",
+        "173914": "Car, No bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "173918": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "173930": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "173933": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(4 Ok)",
+        "173940": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 4 Airbags(Ok)",
+        "173980": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "173993": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "173996": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "174012": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "174031": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "174038": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "174039": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(4 Ok)",
+        "174067": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "174070": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "174080": "Car, Accident Car, Bodywork damage, Can't drive, Engine OK, transmission OK, 6 Airbags(Ok)",
+        "174133": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine (radiator ???), 6 Airbags(Ok)",
+        "174134": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "174163": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "174168": "Car, No bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "174187": "Car, Accident Car, Bodywork damage, Can't drive, Engine ???, transmission ???, 6 Airbags(Ok)",
+        "174219": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "174226": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "174227": "Car, Accident Car, Bodywork damage, Can't drive, Engine OK, transmission OK, 6 Airbags(Ok)",
+        "174257": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "174260": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "174262": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "174268": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine (radiator ???), 6 Airbags(Ok)",
+        "174297": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "174298": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "174310": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "174321": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "174326": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "174330": "Car, Accident Car, Bodywork damage, Can't drive, Engine OK, transmission OK, 6 Airbags(Ok)",
+        "174340": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "174356": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "174365": "Car, No bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "174373": "Car, Accident Car, Bodywork damage, Can't drive, Engine (radiator ???), 6 Airbags(Ok)",
+        "174382": "Truck, Accident Car, Bodywork damage, Can't drive, Engine OK, transmission OK, 4 Airbags(0 Ok)",
+        "174389": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "174400": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "174416": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "174418": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "174456": "Car, No bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "174480": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine (radiator ???), 6 Airbags(Ok)",
+        "174490": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "174504": "Truck, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 4 Airbags(Ok)",
+        "174505": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine (radiator ???), 6 Airbags(Ok)",
+        "174511": "Car, Accident Car, Bodywork damage, Can't drive, Engine OK, transmission OK, 6 Airbags(Ok)",
+        "174516": "Station Car, Accident Car, Bodywork damage, Can't drive, Engine ???, transmission ???, 6 Airbags(2 Ok)",
+        "174519": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine (radiator ???), 6 Airbags(Ok)",
+        "174523": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "174534": "Car, Accident Car, Bodywork damage, Can't drive, Engine OK, transmission OK, 6 Airbags(Ok)",
+        "174549": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "174555": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "174584": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(4 Ok)",
+        "174627": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "174628": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 4 Airbags(Ok)",
+        "174629": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "174646": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "174648": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "174649": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "174656": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "174662": "Car, Accident Car, Bodywork damage, Can't drive, Engine ???, transmission ???, 4 Airbags(2 Ok)",
+        "174674": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "174687": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "174696": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "174715": "Car, Accident Car, Bodywork damage, Can't drive, Engine OK, transmission OK, 6 Airbags(4 Ok)",
+        "174742": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(4 Ok)",
+        "174772": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(4 Ok)",
+        "174821": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "174824": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "174826": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "174829": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(2 Ok)",
+        "174832": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "174833": "Car, Accident Car, Bodywork damage, Can't drive, Engine OK, transmission OK, 6 Airbags(4 Ok)",
+        "174841": "Car, Accident Car, Bodywork damage, Can't drive, Engine (oil pan ???), 6 Airbags(Ok)",
+        "174847": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "174853": "Car, Accident Car, Bodywork damage, Can't drive, Engine ???, transmission OK, 6 Airbags(2 Ok)",
+        "174869": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "174885": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "174894": "Car, Accident Car, Bodywork damage, Can't drive, Engine OK, transmission OK, 6 Airbags(Ok)",
+        "174902": "Car, Accident Car, Bodywork damage, Can't drive, Engine ???, transmission ???, 6 Airbags(3 Ok)",
+        "174914": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "174922": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 4 Airbags(Ok)",
+        "174926": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(4 Ok)",
+        "174956": "Car, Accident Car, Bodywork damage, Can't drive, Engine (radiator ???), 6 Airbags(3 Ok)",
+        "174961": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "174965": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "174967": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(4 Ok)",
+        "174991": "Station Car, Accident Car, Bodywork damage, Can't drive, Engine ???, transmission OK, 6 Airbags(Ok)",
+        "174998": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine (radiator ???), 6 Airbags(Ok)",
+        "175021": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine (radiator ???), 6 Airbags(Ok)",
+        "175024": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175039": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175050": "Truck, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175062": "Station Car, Accident Car, Bodywork damage, Can't drive, Engine OK, transmission OK, 6 Airbags(3 Ok)",
+        "175063": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 4 Airbags(Ok)",
+        "175079": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 4 Airbags(Ok)",
+        "175082": "Car, Accident Car, Bodywork damage, Can't drive, Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175111": "Car, Accident Car, Bodywork damage, Can't drive, Engine ???",
+        "175115": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175118": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175131": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175133": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175152": "Truck, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 4 Airbags(Ok)",
+        "175153": "Car, Slightly bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175155": "Car, No bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175164": "Car, Accident Car, Bodywork damage, Can't drive, Engine OK, transmission ???, 6 Airbags(Ok)",
+        "175166": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175172": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175185": "Car, Accident Car, No bodywork damage, Can drive (by road), Engine ???, transmission OK, 6 Airbags(Ok)",
+        "175186": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175189": "Car, Accident Car, Bodywork damage, Can't drive, Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175201": "Car, Accident Car, Bodywork damage, Can't drive, Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175205": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175208": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine (radiator ???), 6 Airbags(Ok)",
+        "175213": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175220": "Truck, Accident Car, Bodywork damage, Can't drive, Engine OK, transmission OK, 6 Airbags(4 Ok)",
+        "175224": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175226": "Car, Accident Car, Bodywork damage, Can't drive, Engine OK, transmission OK, 6 Airbags(4 Ok)",
+        "175227": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175243": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175251": "Motorhome, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 4 Airbags(Ok)",
+        "175255": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175256": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 4 Airbags(Ok)",
+        "175302": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(2 Ok)",
+        "175316": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175317": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175318": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175322": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175326": "Car, No bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175334": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175337": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 4 Airbags(Ok)",
+        "175345": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175348": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175352": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine (radiator ???), 6 Airbags(Ok)",
+        "175358": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine (radiator ???), 6 Airbags(Ok)",
+        "175359": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175361": "Car, Accident Car, Bodywork damage, Can't drive, Engine OK, transmission OK, 6 Airbags(4 Ok)",
+        "175371": "Station Car, Accident Car, Bodywork damage, Can't drive, Engine OK, transmission OK, 6 Airbags(1 Ok)",
+        "175372": "Car, Accident Car, Bodywork damage, Can't drive, Engine OK, transmission OK, 6 Airbags(4 Ok)",
+        "175377": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175378": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175382": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175383": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(3 Ok)",
+        "175384": "Car, Accident Car, Bodywork damage, Can't drive, Engine (radiator ???), 6 Airbags(Ok)",
+        "175393": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175406": "Car, Accident Car, Bodywork damage, Can't drive, Engine ???, transmission ???, 6 Airbags(2 Ok)",
+        "175410": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175414": "Car, Accident Car, Bodywork damage, Can't drive, Engine ???, transmission OK, 4 Airbags(2 Ok)",
+        "175416": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175420": "Car, No bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175421": "Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175431": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175440": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175442": "Station Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175444": "Car, Accident Car, Bodywork damage, Can't drive, Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175450": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175455": "Car, Accident Car, Bodywork damage, Can't drive, Engine (radiator ???), 6 Airbags(Ok)",
+        "175460": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 4 Airbags(Ok)",
+        "175461": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine (radiator ???), 6 Airbags(Ok)",
+        "175466": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175468": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175471": "Truck, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 4 Airbags(Ok)",
+        "175476": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 4 Airbags(Ok)",
+        "175481": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175484": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(4 Ok)",
+        "175485": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175489": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175491": "Truck, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 4 Airbags(Ok)",
+        "175493": "Truck, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 4 Airbags(Ok)",
+        "175499": "Car, Accident Car, Bodywork damage, Can't drive, Engine OK, transmission OK, 4 Airbags(Ok)",
+        "175501": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175503": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 4 Airbags(Ok)",
+        "175505": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175508": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175509": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175510": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175511": "Car, No bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175513": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 4 Airbags(Ok)",
+        "175520": "Truck, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 4 Airbags(Ok)",
+        "175523": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175533": "Car, Accident Car, Bodywork damage, Can't drive, Engine (radiator ???), 6 Airbags(2 Ok)",
+        "175534": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175538": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine (radiator ???), 6 Airbags(Ok)",
+        "175539": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 4 Airbags(Ok)",
+        "175545": "Truck, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 4 Airbags(Ok)",
+        "175547": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175552": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175557": "Car, No bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175563": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175567": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 4 Airbags(Ok)",
+        "175568": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 4 Airbags(Ok)",
+        "175569": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(4 Ok)",
+        "175570": "Car, Accident Car, Bodywork damage, Can't drive, Engine OK, transmission OK, 6 Airbags(4 Ok)",
+        "175571": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175572": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175576": "Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 4 Airbags(Ok)",
+        "175582": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175583": "Truck, Accident Car, Bodywork damage, Can drive (only loading), Engine (radiator ???), 4 Airbags(Ok)",
+        "175587": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175589": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175597": "Truck, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 4 Airbags(Ok)",
+        "175598": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175599": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175602": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175604": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175605": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175613": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175614": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175617": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175619": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175621": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175623": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175625": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine (radiator ???), 6 Airbags(Ok)",
+        "175634": "Car, Accident Car, Bodywork damage, Can't drive, Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175635": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175636": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175643": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175646": "Car, Slightly bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175650": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175651": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine (radiator ???), 6 Airbags(Ok)",
+        "175654": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175655": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175657": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175659": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175662": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175663": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175667": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175669": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175670": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175680": "Car, Accident Car, Bodywork damage, Can't drive, Engine ???"
+      },
       "failures": 0,
       "initialized": true
     }
@@ -5479,12 +7065,12 @@
     "2652GK": 7.5
   },
   "fx": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "pln": 4.4325
   },
   "darija": {
     "introSent": true,
-    "lastDate": "2026-12-03",
+    "lastDate": "2026-12-04",
     "lowWarnedAt": 200
   }
 }
