@@ -2162,7 +2162,8 @@
       "statusCode": "vov",
       "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-10-21T14:20:38.656Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-04T18:42:37.816Z"
     },
     "corpo:67014": {
       "title": "Robert van 't Hoffstraat 104",
@@ -2187,7 +2188,8 @@
       "statusCode": "vov",
       "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-10-21T14:20:38.656Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-04T18:42:37.816Z"
     },
     "corpo:66912": {
       "title": "Sluiskreek 115",
@@ -2646,7 +2648,8 @@
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-10-24T18:27:43.554Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-04T18:42:37.816Z"
     },
     "aybe:382928-mercedes-benz-clasb": {
       "title": "Mercedes-Benz CLA SB",
@@ -2914,7 +2917,8 @@
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-10-24T18:27:43.554Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-04T18:42:37.816Z"
     },
     "aypl:2878824-pl-volkswagen-tiguan": {
       "title": "Volkswagen Tiguan",
@@ -3035,8 +3039,8 @@
     "aypl:2784710-pl-bmw-series2active": {
       "title": "BMW Series 2 Active",
       "price": 64899,
-      "statusCode": "Reserved",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
       "firstSeen": "2026-10-24T18:27:43.554Z",
       "gone": false
     },
@@ -4938,7 +4942,8 @@
       "statusCode": "available",
       "statusLabel": "Te huur",
       "firstSeen": "2026-12-03T20:15:31.172Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-04T18:42:37.816Z"
     },
     "zww:91158": {
       "title": "Van Dishoeckstraat 308",
@@ -4946,7 +4951,8 @@
       "statusCode": "available",
       "statusLabel": "Te huur",
       "firstSeen": "2026-12-03T20:15:31.172Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-04T18:42:37.816Z"
     },
     "zww:91032": {
       "title": "J.D.P. de Smitstraat 47",
@@ -5119,8 +5125,8 @@
     "aybe:391047-volkswagen-taigo": {
       "title": "Volkswagen Taigo",
       "price": 19490,
-      "statusCode": "Reserved",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-03T20:15:31.172Z",
       "gone": false
     },
@@ -5434,7 +5440,8 @@
       "statusCode": "available",
       "statusLabel": null,
       "firstSeen": "2026-12-04T09:54:51.742Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-04T18:42:37.816Z"
     },
     "deb:175646": {
       "title": "OPEL 2022 · CORSA F",
@@ -5574,7 +5581,7 @@
     },
     "deb:175024": {
       "title": "SEAT 2023 · ARONA 1.0 TSI MOVE",
-      "price": null,
+      "price": 8470,
       "statusCode": "available",
       "statusLabel": null,
       "firstSeen": "2026-12-04T09:54:51.742Z",
@@ -5906,7 +5913,8 @@
       "statusCode": "available",
       "statusLabel": null,
       "firstSeen": "2026-12-04T09:54:51.742Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-04T18:42:37.816Z"
     },
     "deb:175509": {
       "title": "FORD 2018 · B-MAX TREND",
@@ -5922,7 +5930,8 @@
       "statusCode": "available",
       "statusLabel": null,
       "firstSeen": "2026-12-04T09:54:51.742Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-04T18:42:37.816Z"
     },
     "deb:174262": {
       "title": "OPEL 2021 · ASTRA SPORTS TOURER EDITIO",
@@ -5934,7 +5943,7 @@
     },
     "deb:175416": {
       "title": "V.W. 2005 · TOURAN",
-      "price": 1400,
+      "price": 1100,
       "statusCode": "available",
       "statusLabel": null,
       "firstSeen": "2026-12-04T09:54:51.742Z",
@@ -6338,7 +6347,8 @@
       "statusCode": "available",
       "statusLabel": null,
       "firstSeen": "2026-12-04T09:54:51.742Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-04T18:42:37.816Z"
     },
     "deb:173582": {
       "title": "PEUGEOT 2021 · 308 II SW ACTIVE PAC",
@@ -6554,6 +6564,126 @@
       "statusCode": "available",
       "statusLabel": null,
       "firstSeen": "2026-12-04T09:54:51.742Z",
+      "gone": false
+    },
+    "ikw:18e3b93d373c51d1d15a860ea509d5b0": {
+      "title": "Appartement Ton Lutzstraat 29",
+      "price": 933,
+      "statusCode": "available",
+      "statusLabel": "Te huur",
+      "firstSeen": "2026-12-04T18:42:37.816Z",
+      "gone": false
+    },
+    "aybe:383976-bmw-2activetourer": {
+      "title": "BMW 2 Active Tourer",
+      "price": 24990,
+      "statusCode": "Coming soon",
+      "statusLabel": "Binnenkort beschikbaar",
+      "firstSeen": "2026-12-04T18:42:37.816Z",
+      "gone": false
+    },
+    "aypl:3170705-pl-audi-q3": {
+      "title": "Audi Q3",
+      "price": 96899,
+      "statusCode": "Coming soon",
+      "statusLabel": "Binnenkort beschikbaar",
+      "firstSeen": "2026-12-04T18:42:37.816Z",
+      "gone": false
+    },
+    "aypl:2643401-pl-volkswagen-passat": {
+      "title": "Volkswagen Passat",
+      "price": 77899,
+      "statusCode": "Coming soon",
+      "statusLabel": "Binnenkort beschikbaar",
+      "firstSeen": "2026-12-04T18:42:37.816Z",
+      "gone": false
+    },
+    "aypl:2643413-pl-volkswagen-passat": {
+      "title": "Volkswagen Passat",
+      "price": 78899,
+      "statusCode": "Coming soon",
+      "statusLabel": "Binnenkort beschikbaar",
+      "firstSeen": "2026-12-04T18:42:37.816Z",
+      "gone": false
+    },
+    "aypl:2881570-pl-volkswagen-t-roc": {
+      "title": "Volkswagen T-Roc",
+      "price": 83899,
+      "statusCode": "Coming soon",
+      "statusLabel": "Binnenkort beschikbaar",
+      "firstSeen": "2026-12-04T18:42:37.816Z",
+      "gone": false
+    },
+    "aypl:2932198-pl-volkswagen-t-roc": {
+      "title": "Volkswagen T-Roc",
+      "price": 82899,
+      "statusCode": "Coming soon",
+      "statusLabel": "Binnenkort beschikbaar",
+      "firstSeen": "2026-12-04T18:42:37.816Z",
+      "gone": false
+    },
+    "aypl:2450927-pl-audi-q3": {
+      "title": "Audi Q3",
+      "price": 99899,
+      "statusCode": "Coming soon",
+      "statusLabel": "Binnenkort beschikbaar",
+      "firstSeen": "2026-12-04T18:42:37.816Z",
+      "gone": false
+    },
+    "aypl:2988772-pl-volkswagen-tiguan": {
+      "title": "Volkswagen Tiguan",
+      "price": 85899,
+      "statusCode": "Coming soon",
+      "statusLabel": "Binnenkort beschikbaar",
+      "firstSeen": "2026-12-04T18:42:37.816Z",
+      "gone": false
+    },
+    "aypl:2407291-pl-audi-a3": {
+      "title": "Audi A3",
+      "price": 95899,
+      "statusCode": "Coming soon",
+      "statusLabel": "Binnenkort beschikbaar",
+      "firstSeen": "2026-12-04T18:42:37.816Z",
+      "gone": false
+    },
+    "deb:175672": {
+      "title": "RENAULT 2022 · CLIO 1.6 E-TECH HYBRID CO",
+      "price": 9317,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T18:42:37.816Z",
+      "gone": false
+    },
+    "deb:175677": {
+      "title": "DACIA 2025 · SANDERO III EXPRESSI",
+      "price": 9500,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T18:42:37.816Z",
+      "gone": false
+    },
+    "deb:175497": {
+      "title": "SEAT 2023 · IBIZA",
+      "price": 9922,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T18:42:37.816Z",
+      "gone": false
+    },
+    "deb:175328": {
+      "title": "KIA 2014 · CEE'D 1.4 CRDI",
+      "price": 4356,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T18:42:37.816Z",
+      "gone": false
+    },
+    "deb:175327": {
+      "title": "KIA 2014 · CEE'D 1.4CRDI",
+      "price": 4598,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-04T18:42:37.816Z",
       "gone": false
     }
   },
@@ -6802,7 +6932,6 @@
         "174742": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(4 Ok)",
         "174772": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(4 Ok)",
         "174821": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
-        "174824": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "174826": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
         "174829": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(2 Ok)",
         "174832": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
@@ -6863,6 +6992,8 @@
         "175318": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175322": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175326": "Car, No bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175327": "Car, No bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175328": "Car, No bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175334": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175337": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 4 Airbags(Ok)",
         "175345": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
@@ -6895,18 +7026,16 @@
         "175461": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine (radiator ???), 6 Airbags(Ok)",
         "175466": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175468": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
-        "175471": "Truck, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 4 Airbags(Ok)",
         "175476": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 4 Airbags(Ok)",
         "175481": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175484": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(4 Ok)",
         "175485": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175489": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
-        "175491": "Truck, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 4 Airbags(Ok)",
         "175493": "Truck, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 4 Airbags(Ok)",
+        "175497": "Car, No bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175499": "Car, Accident Car, Bodywork damage, Can't drive, Engine OK, transmission OK, 4 Airbags(Ok)",
         "175501": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175503": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 4 Airbags(Ok)",
-        "175505": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175508": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175509": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175510": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
@@ -6956,14 +7085,22 @@
         "175651": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine (radiator ???), 6 Airbags(Ok)",
         "175654": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175655": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
-        "175657": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175659": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175662": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175663": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175665": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175667": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175668": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175669": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175670": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
-        "175680": "Car, Accident Car, Bodywork damage, Can't drive, Engine ???"
+        "175672": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175674": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175675": "Car, Accident Car, Bodywork damage, Can't drive, Engine (oil pan ???), 6 Airbags(4 Ok)",
+        "175677": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175680": "Car, Accident Car, Bodywork damage, Can't drive, Engine ???",
+        "175681": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine (radiator ???), 6 Airbags(Ok)",
+        "175682": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175683": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)"
       },
       "failures": 0,
       "initialized": true
@@ -7062,7 +7199,8 @@
     "3042AB": 4.2,
     "3137DA": 9.7,
     "2742MG": 15.9,
-    "2652GK": 7.5
+    "2652GK": 7.5,
+    "2652LJ": 7.3
   },
   "fx": {
     "date": "2026-12-04",
