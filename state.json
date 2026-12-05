@@ -6685,6 +6685,22 @@
       "statusLabel": null,
       "firstSeen": "2026-12-04T18:42:37.816Z",
       "gone": false
+    },
+    "zww:91193": {
+      "title": "Van Hogendorpweg 56",
+      "price": 289000,
+      "statusCode": "available",
+      "statusLabel": "Nieuw in verkoop",
+      "firstSeen": "2026-12-05T01:24:56.880Z",
+      "gone": false
+    },
+    "aypl:2881556-pl-mercedes-benz-clacoupe": {
+      "title": "Mercedes-Benz Cla Coupe",
+      "price": 110899,
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
+      "firstSeen": "2026-12-05T01:24:56.880Z",
+      "gone": false
     }
   },
   "lastHeartbeat": "2026-12-04",
@@ -7203,8 +7219,8 @@
     "2652LJ": 7.3
   },
   "fx": {
-    "date": "2026-12-04",
-    "pln": 4.4325
+    "date": "2026-12-05",
+    "pln": 4.449
   },
   "darija": {
     "introSent": true,
