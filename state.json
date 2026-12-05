@@ -1636,7 +1636,8 @@
       "statusCode": "vov",
       "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-10-21T14:20:38.656Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-05T09:31:22.761Z"
     },
     "corpo:67187": {
       "title": "Kiplingstraat 67",
@@ -1652,7 +1653,8 @@
       "statusCode": "vov",
       "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-10-21T14:20:38.656Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-05T09:31:22.761Z"
     },
     "corpo:67212": {
       "title": "Korte Bajonetstraat 6",
@@ -1789,7 +1791,8 @@
       "statusCode": "vov",
       "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-10-21T14:20:38.656Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-05T09:31:22.761Z"
     },
     "corpo:65863": {
       "title": "Schinnenbaan 108",
@@ -2258,7 +2261,8 @@
       "statusCode": "vov",
       "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-10-21T14:20:38.656Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-05T09:31:22.761Z"
     },
     "corpo:66710": {
       "title": "Van Speykstraat 116",
@@ -3366,8 +3370,8 @@
     "aypl:2802758-pl-volkswagen-t-roc": {
       "title": "Volkswagen T-Roc",
       "price": 73899,
-      "statusCode": "available",
-      "statusLabel": "Beschikbaar",
+      "statusCode": "Reserved",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-10-24T18:27:43.554Z",
       "gone": false
     },
@@ -4811,8 +4815,8 @@
     "ikw:b1a891f564dbea6d4464cd798557b0cc": {
       "title": "Appartement Louis Pregerkade 390",
       "price": 1434,
-      "statusCode": "available",
-      "statusLabel": "Te huur",
+      "statusCode": "verhuurd-onder-voorbehoud",
+      "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-12-03T20:15:31.172Z",
       "gone": false
     },
@@ -5157,8 +5161,8 @@
     "aybe:390153-audi-a4avant": {
       "title": "Audi A4 Avant",
       "price": 23490,
-      "statusCode": "Reserved",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-03T20:15:31.172Z",
       "gone": false
     },
@@ -6703,14 +6707,14 @@
       "gone": false
     }
   },
-  "lastHeartbeat": "2026-12-04",
+  "lastHeartbeat": "2026-12-05",
   "sources": {
     "hefwonen": {
       "initialized": true,
       "failures": 0
     },
     "ikwilhuren": {
-      "lastFullScan": "2026-12-04",
+      "lastFullScan": "2026-12-05",
       "failures": 0,
       "initialized": true
     },
@@ -7216,7 +7220,8 @@
     "3137DA": 9.7,
     "2742MG": 15.9,
     "2652GK": 7.5,
-    "2652LJ": 7.3
+    "2652LJ": 7.3,
+    "3261JR": 12.6
   },
   "fx": {
     "date": "2026-12-05",
@@ -7224,7 +7229,7 @@
   },
   "darija": {
     "introSent": true,
-    "lastDate": "2026-12-04",
+    "lastDate": "2026-12-05",
     "lowWarnedAt": 200
   }
 }
