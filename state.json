@@ -4159,7 +4159,7 @@
     },
     "ikw:3e54241493e0a980ba2b5421cddbff1c": {
       "title": "Appartement Louis Pregerkade 24",
-      "price": 1491,
+      "price": 1508,
       "statusCode": "verhuurd-onder-voorbehoud",
       "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-11-06T15:38:57.074Z",
@@ -6707,14 +6707,14 @@
       "gone": false
     }
   },
-  "lastHeartbeat": "2026-12-05",
+  "lastHeartbeat": "2026-12-06",
   "sources": {
     "hefwonen": {
       "initialized": true,
       "failures": 0
     },
     "ikwilhuren": {
-      "lastFullScan": "2026-12-05",
+      "lastFullScan": "2026-12-06",
       "failures": 0,
       "initialized": true
     },
@@ -7229,7 +7229,7 @@
   },
   "darija": {
     "introSent": true,
-    "lastDate": "2026-12-05",
+    "lastDate": "2026-12-06",
     "lowWarnedAt": 200
   }
 }
