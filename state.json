@@ -2567,8 +2567,8 @@
     "aybe:386560-bmw-1": {
       "title": "BMW 1",
       "price": 24190,
-      "statusCode": "available",
-      "statusLabel": "Beschikbaar",
+      "statusCode": "Reserved",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-10-24T18:27:43.554Z",
       "gone": false
     },
