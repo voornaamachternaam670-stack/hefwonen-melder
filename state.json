@@ -1270,7 +1270,8 @@
       "statusCode": "vov",
       "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-10-21T14:20:38.656Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-08T04:37:00.152Z"
     },
     "corpo:66575": {
       "title": "Hendrik de Bruynstraat 15-1",
@@ -1287,7 +1288,8 @@
       "statusCode": "vov",
       "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-10-21T14:20:38.656Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-08T04:37:00.152Z"
     },
     "corpo:66401": {
       "title": "Peursumstraat 24",
@@ -6597,8 +6599,8 @@
     "aypl:3170705-pl-audi-q3": {
       "title": "Audi Q3",
       "price": 96899,
-      "statusCode": "Coming soon",
-      "statusLabel": "Binnenkort beschikbaar",
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-04T18:42:37.816Z",
       "gone": false
     },
@@ -6714,7 +6716,8 @@
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-05T01:24:56.880Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-08T04:37:00.152Z"
     },
     "ikw:1d11ef7a1fcda99b1ecf830deafb7e9d": {
       "title": "Appartement Frits Touwstraat 19",
@@ -6738,6 +6741,70 @@
       "statusCode": "available",
       "statusLabel": "Te huur",
       "firstSeen": "2026-12-07T15:37:13.812Z",
+      "gone": false
+    },
+    "rent:13416149": {
+      "title": "Peur 13",
+      "price": 1300,
+      "statusCode": "unavailable",
+      "statusLabel": "Onder optie",
+      "firstSeen": "2026-12-08T04:37:00.152Z",
+      "gone": false
+    },
+    "rent:13416725": {
+      "title": "Oldegaarde 270 D",
+      "price": 1167,
+      "statusCode": "unavailable",
+      "statusLabel": "Onder optie",
+      "firstSeen": "2026-12-08T04:37:00.152Z",
+      "gone": false
+    },
+    "ikw:1c14286a485243f167d4977f8a19417e": {
+      "title": "Appartement 's-gravelandseweg 715",
+      "price": 1153,
+      "statusCode": "available",
+      "statusLabel": "Te huur",
+      "firstSeen": "2026-12-08T04:37:00.152Z",
+      "gone": false
+    },
+    "deb:175689": {
+      "title": "SKODA 2019 · OCTAVIA AMBITION",
+      "price": 3900,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-08T04:37:00.152Z",
+      "gone": false
+    },
+    "deb:175700": {
+      "title": "MINI 2020 · ONE ONE",
+      "price": 4400,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-08T04:37:00.152Z",
+      "gone": false
+    },
+    "deb:175673": {
+      "title": "PEUGEOT 2021 · 308",
+      "price": 5324,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-08T04:37:00.152Z",
+      "gone": false
+    },
+    "deb:175690": {
+      "title": "MG 2023 · ZS ZS",
+      "price": 6600,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-08T04:37:00.152Z",
+      "gone": false
+    },
+    "deb:175685": {
+      "title": "RENAULT 2025 · KANGOO VAN",
+      "price": 11737,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-08T04:37:00.152Z",
       "gone": false
     }
   },
@@ -6841,6 +6908,7 @@
         "172307": "Truck, Accident Car, Bodywork damage, Can't drive, Engine ???, transmission OK, AIRBAGS O.K",
         "172314": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "172316": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "172342": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(4 Ok)",
         "172359": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK",
         "172370": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine (radiator ???), 6 Airbags(Ok)",
         "172394": "Truck, Accident Car, Bodywork damage, Can drive (only loading), Engine (radiator ???), 4 Airbags(Ok)",
@@ -6979,6 +7047,7 @@
         "174656": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
         "174662": "Car, Accident Car, Bodywork damage, Can't drive, Engine ???, transmission ???, 4 Airbags(2 Ok)",
         "174674": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "174678": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
         "174687": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "174696": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "174715": "Car, Accident Car, Bodywork damage, Can't drive, Engine OK, transmission OK, 6 Airbags(4 Ok)",
@@ -7113,6 +7182,7 @@
         "175576": "Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 4 Airbags(Ok)",
         "175582": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175583": "Truck, Accident Car, Bodywork damage, Can drive (only loading), Engine (radiator ???), 4 Airbags(Ok)",
+        "175584": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 4 Airbags(Ok)",
         "175587": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175589": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175597": "Truck, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 4 Airbags(Ok)",
@@ -7124,6 +7194,7 @@
         "175613": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175614": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175617": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175618": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine (radiator ???), 6 Airbags(Ok)",
         "175619": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175621": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175623": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
@@ -7140,11 +7211,21 @@
         "175663": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175667": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175670": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175673": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175674": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175675": "Car, Accident Car, Bodywork damage, Can't drive, Engine (oil pan ???), 6 Airbags(4 Ok)",
+        "175676": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175677": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175679": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine (radiator ???), 6 Airbags(Ok)",
         "175680": "Car, Accident Car, Bodywork damage, Can't drive, Engine ???",
-        "175683": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)"
+        "175683": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175685": "Truck, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 4 Airbags(Ok)",
+        "175686": "Car, Accident Car, Bodywork damage, Can't drive, Engine (radiator ???), 6 Airbags(3 Ok)",
+        "175688": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175689": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175690": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175691": "Truck, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 4 Airbags(Ok)",
+        "175700": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(2 Ok)"
       },
       "failures": 0,
       "initialized": true
@@ -7249,8 +7330,8 @@
     "3075RS": 4.4
   },
   "fx": {
-    "date": "2026-12-07",
-    "pln": 4.449
+    "date": "2026-12-08",
+    "pln": 4.43
   },
   "darija": {
     "introSent": true,
