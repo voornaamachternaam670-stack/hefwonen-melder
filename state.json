@@ -2161,7 +2161,8 @@
       "statusCode": "vov",
       "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-10-21T14:20:38.656Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-09T01:39:12.713Z"
     },
     "corpo:72482": {
       "title": "Rhijnauwensingel 35",
@@ -2499,7 +2500,8 @@
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-10-24T18:27:43.554Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-09T01:39:12.713Z"
     },
     "aybe:382482-volkswagen-golf": {
       "title": "Volkswagen Golf",
@@ -2543,7 +2545,8 @@
       "statusCode": "Reserved",
       "statusLabel": "Gereserveerd",
       "firstSeen": "2026-10-24T18:27:43.554Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-09T01:39:12.713Z"
     },
     "aybe:386512-volkswagen-passat": {
       "title": "Volkswagen Passat",
@@ -2569,7 +2572,8 @@
       "statusCode": "Reserved",
       "statusLabel": "Gereserveerd",
       "firstSeen": "2026-10-24T18:27:43.554Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-09T01:39:12.713Z"
     },
     "aybe:386560-bmw-1": {
       "title": "BMW 1",
@@ -3843,7 +3847,8 @@
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-11-02T12:52:36.259Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-09T01:39:12.713Z"
     },
     "rent:13250511": {
       "title": "Putselaan 6 D",
@@ -5165,8 +5170,8 @@
     "aybe:389159-bmw-3touring": {
       "title": "BMW 3 Touring",
       "price": 24890,
-      "statusCode": "available",
-      "statusLabel": "Beschikbaar",
+      "statusCode": "Reserved",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-12-03T20:15:31.172Z",
       "gone": false
     },
@@ -5560,12 +5565,11 @@
     },
     "deb:175115": {
       "title": "MERCEDES 2023 · CLA 180 SHOOTING BRAKE",
-      "price": 15730,
+      "price": 14883,
       "statusCode": "available",
       "statusLabel": null,
       "firstSeen": "2026-12-04T09:54:51.742Z",
-      "gone": true,
-      "goneSince": "2026-12-08T15:54:37.163Z"
+      "gone": false
     },
     "deb:175617": {
       "title": "FORD 2021 · ECOSPORT ST LINE",
@@ -6662,8 +6666,8 @@
     "aypl:2988772-pl-volkswagen-tiguan": {
       "title": "Volkswagen Tiguan",
       "price": 85899,
-      "statusCode": "Coming soon",
-      "statusLabel": "Binnenkort beschikbaar",
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-04T18:42:37.816Z",
       "gone": false
     },
@@ -6732,8 +6736,7 @@
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-05T01:24:56.880Z",
-      "gone": true,
-      "goneSince": "2026-12-08T04:37:00.152Z"
+      "gone": false
     },
     "ikw:1d11ef7a1fcda99b1ecf830deafb7e9d": {
       "title": "Appartement Frits Touwstraat 19",
@@ -6830,6 +6833,86 @@
       "statusCode": "available",
       "statusLabel": "Te huur",
       "firstSeen": "2026-12-08T15:54:37.163Z",
+      "gone": false
+    },
+    "aypl:2642873-pl-bmw-3series": {
+      "title": "BMW 3 Series",
+      "price": 108899,
+      "statusCode": "Coming soon",
+      "statusLabel": "Binnenkort beschikbaar",
+      "firstSeen": "2026-12-09T01:39:12.713Z",
+      "gone": false
+    },
+    "aypl:2747456-pl-volkswagen-passat": {
+      "title": "Volkswagen Passat",
+      "price": 85899,
+      "statusCode": "Coming soon",
+      "statusLabel": "Binnenkort beschikbaar",
+      "firstSeen": "2026-12-09T01:39:12.713Z",
+      "gone": false
+    },
+    "deb:175714": {
+      "title": "MAZDA 2011 · 2 DEEL 2 ATT.VERLIES",
+      "price": 1250,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-09T01:39:12.713Z",
+      "gone": false
+    },
+    "deb:175716": {
+      "title": "FORD 2026 · TRANSIT CONNECT TREND",
+      "price": 10285,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-09T01:39:12.713Z",
+      "gone": false
+    },
+    "deb:175715": {
+      "title": "OPEL 2023 · COMBO 1.5D E",
+      "price": 8470,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-09T01:39:12.713Z",
+      "gone": false
+    },
+    "deb:175710": {
+      "title": "HYUNDAI 2025 · INSTER",
+      "price": 13310,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-09T01:39:12.713Z",
+      "gone": false
+    },
+    "deb:175711": {
+      "title": "CITROËN 2020 · C5 AIRCROSS BUSINESS",
+      "price": 7000,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-09T01:39:12.713Z",
+      "gone": false
+    },
+    "deb:175706": {
+      "title": "AUDI 2021 · A3 SPORTBACK",
+      "price": 9801,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-09T01:39:12.713Z",
+      "gone": false
+    },
+    "deb:175712": {
+      "title": "AUDI 2022 · Q2 ADVANCED",
+      "price": 10800,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-09T01:39:12.713Z",
+      "gone": false
+    },
+    "deb:175707": {
+      "title": "V.W. 2023 · PASSAT BUSINESS",
+      "price": 10890,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-09T01:39:12.713Z",
       "gone": false
     }
   },
@@ -7105,6 +7188,7 @@
         "175079": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 4 Airbags(Ok)",
         "175082": "Car, Accident Car, Bodywork damage, Can't drive, Engine OK, transmission OK, 6 Airbags(Ok)",
         "175111": "Car, Accident Car, Bodywork damage, Can't drive, Engine ???",
+        "175115": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175118": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175131": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175133": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
@@ -7239,7 +7323,17 @@
         "175688": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175689": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175690": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
-        "175700": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(2 Ok)"
+        "175700": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(2 Ok)",
+        "175703": "Car, Accident Car, Bodywork damage, Can't drive, Engine ???, 6 Airbags(Ok)",
+        "175706": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175707": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175708": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175710": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175711": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175712": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175714": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175715": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 4 Airbags(Ok)",
+        "175716": "Truck, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 4 Airbags(Ok)"
       },
       "failures": 0,
       "initialized": true
@@ -7344,8 +7438,8 @@
     "3075RS": 4.4
   },
   "fx": {
-    "date": "2026-12-08",
-    "pln": 4.43
+    "date": "2026-12-09",
+    "pln": 4.4483
   },
   "darija": {
     "introSent": true,
