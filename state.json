@@ -221,8 +221,8 @@
     "ikw:4807fb72036be67d0b2664ab6d76aa57": {
       "title": "Eengezinswoning Paul Desmondsingel 112",
       "price": 1614,
-      "statusCode": "available",
-      "statusLabel": "Te huur",
+      "statusCode": "verhuurd-onder-voorbehoud",
+      "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-10-20T17:59:06.397Z",
       "gone": false
     },
@@ -277,8 +277,8 @@
     "ikw:ca1d66782372849ea08ec95347890552": {
       "title": "Appartement Jufferstraat 13 D",
       "price": 1922,
-      "statusCode": "gereserveerd",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "verhuurd-onder-voorbehoud",
+      "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-10-20T17:59:06.397Z",
       "gone": false
     },
@@ -353,8 +353,8 @@
     "ikw:014ec220053408f08bae934f059eea07": {
       "title": "Eengezinswoning Paul Desmondsingel 80",
       "price": 1603,
-      "statusCode": "available",
-      "statusLabel": "Te huur",
+      "statusCode": "verhuurd-onder-voorbehoud",
+      "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-10-20T17:59:06.397Z",
       "gone": false
     },
@@ -369,8 +369,8 @@
     "ikw:759467208ab98827987bfbecb37842d1": {
       "title": "Appartement 's-gravelandseweg 927",
       "price": 1002,
-      "statusCode": "verhuurd-onder-voorbehoud",
-      "statusLabel": "Verhuurd onder voorbehoud",
+      "statusCode": "available",
+      "statusLabel": "Te huur",
       "firstSeen": "2026-10-20T17:59:06.397Z",
       "gone": false
     },
@@ -683,8 +683,8 @@
     "ikw:9fee49e04f9a7fbf9c75fab995d50b9f": {
       "title": "Appartement Laan op Zuid 1218",
       "price": 1900,
-      "statusCode": "available",
-      "statusLabel": "Te huur",
+      "statusCode": "verhuurd-onder-voorbehoud",
+      "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-10-20T17:59:06.397Z",
       "gone": false
     },
@@ -848,8 +848,8 @@
     "ikw:6f7cf9a2745d91da5cb4d3315d95e7c8": {
       "title": "Eengezinswoning Paul Desmondsingel 66",
       "price": 1605,
-      "statusCode": "available",
-      "statusLabel": "Te huur",
+      "statusCode": "gereserveerd",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-10-20T17:59:06.397Z",
       "gone": false
     },
@@ -2020,7 +2020,8 @@
       "statusCode": "vov",
       "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-10-21T14:20:38.656Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-12T18:54:45.492Z"
     },
     "corpo:72706": {
       "title": "Boorn 128",
@@ -4354,8 +4355,8 @@
     "ikw:16beba1dfe4c4c646eb8dd121b229de0": {
       "title": "Appartement Laan Op Zuid 1619",
       "price": 1466,
-      "statusCode": "verhuurd-onder-voorbehoud",
-      "statusLabel": "Verhuurd onder voorbehoud",
+      "statusCode": "gereserveerd",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-11-10T18:08:58.098Z",
       "gone": false
     },
@@ -4613,8 +4614,8 @@
     "ikw:eebe20fe3af782869efa6d2410c4f7f8": {
       "title": "Appartement Sicilieboulevard 680",
       "price": 1575,
-      "statusCode": "available",
-      "statusLabel": "Te huur",
+      "statusCode": "gereserveerd",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-11-16T21:14:17.450Z",
       "gone": false
     },
@@ -4799,8 +4800,8 @@
     "ikw:9d74b1e93c19770a5b468f331364da61": {
       "title": "Appartement Poldermolenplein 64",
       "price": 1470,
-      "statusCode": "verhuurd-onder-voorbehoud",
-      "statusLabel": "Verhuurd onder voorbehoud",
+      "statusCode": "verhuurd",
+      "statusLabel": "Verhuurd",
       "firstSeen": "2026-12-03T20:15:31.172Z",
       "gone": false
     },
@@ -4839,8 +4840,8 @@
     "ikw:1e90c88779f80536c160232a90ab4ee9": {
       "title": "Appartement Van Oldenbarneveltplaats 28 K",
       "price": 2100,
-      "statusCode": "gereserveerd",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "verhuurd-onder-voorbehoud",
+      "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-12-03T20:15:31.172Z",
       "gone": false
     },
@@ -4879,16 +4880,16 @@
     "ikw:66f11419eb94a5b0b11d0dcc1040d236": {
       "title": "Eengezinswoning Tommy Dorseypad 14",
       "price": 1628,
-      "statusCode": "available",
-      "statusLabel": "Te huur",
+      "statusCode": "gereserveerd",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-12-03T20:15:31.172Z",
       "gone": false
     },
     "ikw:9d261470c2f3aeb8b1cb9ca2714cc9f8": {
       "title": "Eengezinswoning Oosterscheldestraat 106",
       "price": 1600,
-      "statusCode": "available",
-      "statusLabel": "Te huur",
+      "statusCode": "verhuurd-onder-voorbehoud",
+      "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-12-03T20:15:31.172Z",
       "gone": false
     },
@@ -4903,8 +4904,8 @@
     "ikw:6e62a6244ff15a2d04611908d347e7f6": {
       "title": "Appartement Baanweg 13 E",
       "price": 1450,
-      "statusCode": "gereserveerd",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "verhuurd-onder-voorbehoud",
+      "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-12-03T20:15:31.172Z",
       "gone": false
     },
@@ -5067,8 +5068,8 @@
     "corpo:73838": {
       "title": "Burgemeester Molenaarstraat 46",
       "price": 255000,
-      "statusCode": "available",
-      "statusLabel": "Nieuw, Koopgarant",
+      "statusCode": "vov",
+      "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-12-03T20:15:31.172Z",
       "gone": false
     },
@@ -5365,8 +5366,8 @@
     "aypl:2619101-pl-bmw-3series": {
       "title": "BMW 3 Series",
       "price": 103899,
-      "statusCode": "available",
-      "statusLabel": "Beschikbaar",
+      "statusCode": "Reserved",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-12-03T20:15:31.172Z",
       "gone": false
     },
@@ -5389,8 +5390,8 @@
     "aypl:2731422-pl-volkswagen-tiguan": {
       "title": "Volkswagen Tiguan",
       "price": 102899,
-      "statusCode": "available",
-      "statusLabel": "Beschikbaar",
+      "statusCode": "Reserved",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-12-03T20:15:31.172Z",
       "gone": false
     },
@@ -7019,8 +7020,8 @@
     "ikw:e4bf740157dbc1d3258249c46b50ea02": {
       "title": "Appartement Rivierenstraat 234",
       "price": 1186,
-      "statusCode": "available",
-      "statusLabel": "Te huur",
+      "statusCode": "gereserveerd",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-12-10T20:11:03.658Z",
       "gone": false
     },
@@ -7059,8 +7060,8 @@
     "aybe:391186-audi-a3sportback": {
       "title": "Audi A3 Sportback",
       "price": 20890,
-      "statusCode": "Reserved",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-10T20:11:03.658Z",
       "gone": false
     },
@@ -7243,14 +7244,14 @@
       "gone": false
     }
   },
-  "lastHeartbeat": "2026-12-11",
+  "lastHeartbeat": "2026-12-12",
   "sources": {
     "hefwonen": {
       "initialized": true,
       "failures": 0
     },
     "ikwilhuren": {
-      "lastFullScan": "2026-12-11",
+      "lastFullScan": "2026-12-12",
       "failures": 0,
       "initialized": true
     },
@@ -7757,7 +7758,7 @@
   },
   "darija": {
     "introSent": true,
-    "lastDate": "2026-12-11",
+    "lastDate": "2026-12-12",
     "lowWarnedAt": 200
   }
 }
