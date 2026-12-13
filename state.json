@@ -7244,14 +7244,14 @@
       "gone": false
     }
   },
-  "lastHeartbeat": "2026-12-12",
+  "lastHeartbeat": "2026-12-13",
   "sources": {
     "hefwonen": {
       "initialized": true,
       "failures": 0
     },
     "ikwilhuren": {
-      "lastFullScan": "2026-12-12",
+      "lastFullScan": "2026-12-13",
       "failures": 0,
       "initialized": true
     },
@@ -7753,12 +7753,12 @@
     "2652CP": 8.6
   },
   "fx": {
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "pln": 4.4675
   },
   "darija": {
     "introSent": true,
-    "lastDate": "2026-12-12",
+    "lastDate": "2026-12-13",
     "lowWarnedAt": 200
   }
 }
