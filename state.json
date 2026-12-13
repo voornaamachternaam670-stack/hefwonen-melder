@@ -5141,8 +5141,8 @@
     "corpo:73803": {
       "title": "Suiestraat 19-D",
       "price": 200000,
-      "statusCode": "available",
-      "statusLabel": "Nieuw",
+      "statusCode": "vov",
+      "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-12-03T20:15:31.172Z",
       "gone": false
     },
@@ -6636,8 +6636,8 @@
     "aybe:383976-bmw-2activetourer": {
       "title": "BMW 2 Active Tourer",
       "price": 24990,
-      "statusCode": "available",
-      "statusLabel": "Beschikbaar",
+      "statusCode": "Reserved",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-12-04T18:42:37.816Z",
       "gone": false
     },
@@ -7031,7 +7031,8 @@
       "statusCode": "available",
       "statusLabel": "Te huur",
       "firstSeen": "2026-12-10T20:11:03.658Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-13T23:28:49.910Z"
     },
     "corpo:73159": {
       "title": "Siondwarsstraat 64",
@@ -7753,7 +7754,7 @@
     "2652CP": 8.6
   },
   "fx": {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "pln": 4.4675
   },
   "darija": {
