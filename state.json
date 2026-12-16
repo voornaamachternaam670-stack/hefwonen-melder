@@ -7444,7 +7444,8 @@
       "statusCode": "available",
       "statusLabel": null,
       "firstSeen": "2026-12-15T08:23:01.412Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-16T22:36:14.858Z"
     },
     "deb:175786": {
       "title": "PEUGEOT 2025 · 308 308 III STYLE",
@@ -7492,7 +7493,8 @@
       "statusCode": "available",
       "statusLabel": "Te huur",
       "firstSeen": "2026-12-16T03:51:16.706Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-16T22:36:14.858Z"
     },
     "zww:91270": {
       "title": "Eemstraat 4",
@@ -7500,7 +7502,8 @@
       "statusCode": "available",
       "statusLabel": "Te huur",
       "firstSeen": "2026-12-16T03:51:16.706Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-16T22:36:14.858Z"
     },
     "zww:91271": {
       "title": "Colijnstraat 53",
@@ -7508,7 +7511,8 @@
       "statusCode": "available",
       "statusLabel": "Te huur",
       "firstSeen": "2026-12-16T03:51:16.706Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-16T22:36:14.858Z"
     },
     "zww:91273": {
       "title": "Doctor Ottestraat 25",
@@ -7516,7 +7520,8 @@
       "statusCode": "available",
       "statusLabel": "Te huur",
       "firstSeen": "2026-12-16T03:51:16.706Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-16T22:36:14.858Z"
     },
     "zww:91275": {
       "title": "Bloemenlaan 99",
@@ -7524,7 +7529,8 @@
       "statusCode": "available",
       "statusLabel": "Te huur",
       "firstSeen": "2026-12-16T03:51:16.706Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-16T22:36:14.858Z"
     },
     "zww:91266": {
       "title": "Vredehoflaan 542",
@@ -7729,6 +7735,62 @@
       "statusLabel": null,
       "firstSeen": "2026-12-16T15:03:29.791Z",
       "gone": false
+    },
+    "rent:13459567": {
+      "title": "Schakerlo 3 B",
+      "price": 1530,
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
+      "firstSeen": "2026-12-16T22:36:14.858Z",
+      "gone": false
+    },
+    "ikw:fa27c546342dd721561eefdfb13a12e2": {
+      "title": "Appartement Oostplein 511",
+      "price": 1742,
+      "statusCode": "available",
+      "statusLabel": "Te huur",
+      "firstSeen": "2026-12-16T22:36:14.858Z",
+      "gone": false
+    },
+    "ikw:3adf2afcbba177330491555e68c34856": {
+      "title": "Appartement Van Oldenbarneveltplaats 24 E",
+      "price": 2045,
+      "statusCode": "available",
+      "statusLabel": "Te huur",
+      "firstSeen": "2026-12-16T22:36:14.858Z",
+      "gone": false
+    },
+    "zww:91274": {
+      "title": "Falckstraat 134",
+      "price": 651.72,
+      "statusCode": "available",
+      "statusLabel": "Te huur",
+      "firstSeen": "2026-12-16T22:36:14.858Z",
+      "gone": false
+    },
+    "zww:91276": {
+      "title": "Vincent van Goghlaan 183",
+      "price": 545.36,
+      "statusCode": "available",
+      "statusLabel": "Te huur",
+      "firstSeen": "2026-12-16T22:36:14.858Z",
+      "gone": false
+    },
+    "zww:91282": {
+      "title": "Boterplein 7",
+      "price": 698.84,
+      "statusCode": "available",
+      "statusLabel": "Te huur",
+      "firstSeen": "2026-12-16T22:36:14.858Z",
+      "gone": false
+    },
+    "zww:91331": {
+      "title": "Vredehoflaan 590",
+      "price": 788.9,
+      "statusCode": "available",
+      "statusLabel": "Te huur",
+      "firstSeen": "2026-12-16T22:36:14.858Z",
+      "gone": false
     }
   },
   "lastHeartbeat": "2026-12-16",
@@ -7751,7 +7813,7 @@
       "initialized": true
     },
     "ayvens-be": {
-      "failures": 1,
+      "failures": 2,
       "initialized": true,
       "failingSince": "2026-12-16T15:03:29.791Z"
     },
@@ -8122,7 +8184,6 @@
         "175762": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175767": "Car, Accident Car, Bodywork damage, Can't drive, Engine ???, transmission OK, 4 Airbags(2 Ok)",
         "175768": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
-        "175775": "Car, No bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175782": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175786": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175790": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
