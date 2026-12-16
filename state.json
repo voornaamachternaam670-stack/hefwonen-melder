@@ -1330,7 +1330,7 @@
     },
     "corpo:65376": {
       "title": "Jaap Edendreef 8",
-      "price": 285000,
+      "price": 275000,
       "statusCode": "available",
       "statusLabel": "Te koop",
       "firstSeen": "2026-10-21T14:20:38.656Z",
@@ -1363,7 +1363,7 @@
     },
     "corpo:64669": {
       "title": "Theemsdreef 75",
-      "price": 289000,
+      "price": 275000,
       "statusCode": "available",
       "statusLabel": "Te koop",
       "firstSeen": "2026-10-21T14:20:38.656Z",
@@ -1725,7 +1725,8 @@
       "statusCode": "available",
       "statusLabel": "Te koop",
       "firstSeen": "2026-10-21T14:20:38.656Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-16T03:51:16.706Z"
     },
     "corpo:66854": {
       "title": "Nassauhaven 264",
@@ -2574,12 +2575,11 @@
     },
     "aybe:364743-volkswagen-golf": {
       "title": "Volkswagen Golf",
-      "price": 18790,
+      "price": 18490,
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-10-24T18:27:43.554Z",
-      "gone": true,
-      "goneSince": "2026-12-08T15:54:37.163Z"
+      "gone": false
     },
     "aybe:387300-mercedes-benz-a": {
       "title": "Mercedes-Benz A",
@@ -3865,8 +3865,8 @@
     "aybe:388737-audi-q2": {
       "title": "Audi Q2",
       "price": 21490,
-      "statusCode": "available",
-      "statusLabel": "Beschikbaar",
+      "statusCode": "Reserved",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-11-02T12:52:36.259Z",
       "gone": false
     },
@@ -3934,7 +3934,7 @@
     },
     "aypl:2636801-pl-mercedes-benz-a-class": {
       "title": "Mercedes-Benz A-Class",
-      "price": 104899,
+      "price": 99899,
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-11-03T18:28:32.802Z",
@@ -4334,7 +4334,7 @@
     },
     "aypl:2777075-pl-audi-a4": {
       "title": "Audi A4",
-      "price": 84899,
+      "price": 77899,
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-11-09T20:10:48.102Z",
@@ -4572,7 +4572,7 @@
     },
     "aypl:2574030-pl-volkswagen-tiguan": {
       "title": "Volkswagen Tiguan",
-      "price": 94899,
+      "price": 88899,
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-11-13T17:37:54.489Z",
@@ -4685,7 +4685,7 @@
     },
     "aypl:2881710-pl-audi-a4": {
       "title": "Audi A4",
-      "price": 99899,
+      "price": 95899,
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-11-16T21:14:17.450Z",
@@ -4718,8 +4718,8 @@
     "aybe:387618-bmw-3touring": {
       "title": "BMW 3 Touring",
       "price": 23890,
-      "statusCode": "available",
-      "statusLabel": "Beschikbaar",
+      "statusCode": "Reserved",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-11-17T12:57:22.698Z",
       "gone": false
     },
@@ -5042,7 +5042,7 @@
       "title": "Marskramerstraat 76",
       "price": 299000,
       "statusCode": "available",
-      "statusLabel": "Nieuw",
+      "statusLabel": "Te koop",
       "firstSeen": "2026-12-03T20:15:31.172Z",
       "gone": false
     },
@@ -5090,7 +5090,7 @@
       "title": "Hingmanstraat 11",
       "price": 250000,
       "statusCode": "available",
-      "statusLabel": "Nieuw",
+      "statusLabel": "Te koop",
       "firstSeen": "2026-12-03T20:15:31.172Z",
       "gone": false
     },
@@ -5098,7 +5098,7 @@
       "title": "Korte Bajonetstraat 20",
       "price": 285000,
       "statusCode": "available",
-      "statusLabel": "Nieuw",
+      "statusLabel": "Te koop",
       "firstSeen": "2026-12-03T20:15:31.172Z",
       "gone": false
     },
@@ -5292,14 +5292,14 @@
     "aypl:2896545-pl-audi-a3": {
       "title": "Audi A3",
       "price": 104899,
-      "statusCode": "Coming soon",
-      "statusLabel": "Binnenkort beschikbaar",
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-03T20:15:31.172Z",
       "gone": false
     },
     "aypl:2800001-pl-volkswagen-t-roc": {
       "title": "Volkswagen T-Roc",
-      "price": 77899,
+      "price": 74899,
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-03T20:15:31.172Z",
@@ -5331,7 +5331,7 @@
     },
     "aypl:2542183-pl-volkswagen-passat": {
       "title": "Volkswagen Passat",
-      "price": 76899,
+      "price": 72899,
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-03T20:15:31.172Z",
@@ -5340,14 +5340,14 @@
     "aypl:3142652-pl-volkswagen-touran": {
       "title": "Volkswagen Touran",
       "price": 89899,
-      "statusCode": "Coming soon",
-      "statusLabel": "Binnenkort beschikbaar",
+      "statusCode": "Reserved",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-12-03T20:15:31.172Z",
       "gone": false
     },
     "aypl:3090056-pl-audi-q3": {
       "title": "Audi Q3",
-      "price": 89899,
+      "price": 85899,
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-03T20:15:31.172Z",
@@ -5355,7 +5355,7 @@
     },
     "aypl:2514555-pl-bmw-3series": {
       "title": "BMW 3 Series",
-      "price": 99899,
+      "price": 95899,
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-03T20:15:31.172Z",
@@ -5371,7 +5371,7 @@
     },
     "aypl:2592799-pl-audi-a3": {
       "title": "Audi A3 Sportback",
-      "price": 82899,
+      "price": 77899,
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-03T20:15:31.172Z",
@@ -5395,7 +5395,7 @@
     },
     "aypl:2750075-pl-volkswagen-tiguanallspace": {
       "title": "Volkswagen Tiguan Allspace",
-      "price": 103899,
+      "price": 97899,
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-03T20:15:31.172Z",
@@ -5439,7 +5439,7 @@
       "title": "Van Adrichemweg 201",
       "price": 390000,
       "statusCode": "available",
-      "statusLabel": "Nieuw, Open huis",
+      "statusLabel": "Nieuw",
       "firstSeen": "2026-12-04T09:54:51.742Z",
       "gone": false
     },
@@ -6050,7 +6050,8 @@
       "statusCode": "available",
       "statusLabel": null,
       "firstSeen": "2026-12-04T09:54:51.742Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-16T03:51:16.706Z"
     },
     "deb:175484": {
       "title": "KIA 2016 · SPORTAGE FUSION",
@@ -6322,7 +6323,8 @@
       "statusCode": "available",
       "statusLabel": null,
       "firstSeen": "2026-12-04T09:54:51.742Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-16T03:51:16.706Z"
     },
     "deb:173996": {
       "title": "CITROËN 2019 · C3 III HIGHLIGHT",
@@ -6657,14 +6659,14 @@
     "aybe:383976-bmw-2activetourer": {
       "title": "BMW 2 Active Tourer",
       "price": 24990,
-      "statusCode": "Reserved",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-04T18:42:37.816Z",
       "gone": false
     },
     "aypl:3170705-pl-audi-q3": {
       "title": "Audi Q3",
-      "price": 96899,
+      "price": 89899,
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-04T18:42:37.816Z",
@@ -6697,16 +6699,16 @@
     "aypl:2932198-pl-volkswagen-t-roc": {
       "title": "Volkswagen T-Roc",
       "price": 82899,
-      "statusCode": "Coming soon",
-      "statusLabel": "Binnenkort beschikbaar",
+      "statusCode": "Reserved",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-12-04T18:42:37.816Z",
       "gone": false
     },
     "aypl:2450927-pl-audi-q3": {
       "title": "Audi Q3",
       "price": 99899,
-      "statusCode": "Coming soon",
-      "statusLabel": "Binnenkort beschikbaar",
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-04T18:42:37.816Z",
       "gone": false
     },
@@ -6896,8 +6898,8 @@
     "aypl:2747456-pl-volkswagen-passat": {
       "title": "Volkswagen Passat",
       "price": 85899,
-      "statusCode": "Coming soon",
-      "statusLabel": "Binnenkort beschikbaar",
+      "statusCode": "Reserved",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-12-09T01:39:12.713Z",
       "gone": false
     },
@@ -6974,7 +6976,7 @@
       "title": "Beeningerstraat 28-C",
       "price": 277500,
       "statusCode": "available",
-      "statusLabel": "Nieuw, Open huis",
+      "statusLabel": "Nieuw",
       "firstSeen": "2026-12-09T13:39:19.439Z",
       "gone": false
     },
@@ -7272,7 +7274,7 @@
       "title": "Zuiderhagen 70",
       "price": 398000,
       "statusCode": "available",
-      "statusLabel": "Nieuw",
+      "statusLabel": "Te koop",
       "firstSeen": "2026-12-14T10:57:14.748Z",
       "gone": false
     },
@@ -7375,8 +7377,8 @@
     "aybe:391984-bmw-x1": {
       "title": "BMW X1",
       "price": 21890,
-      "statusCode": "Reserved",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-15T08:23:01.412Z",
       "gone": false
     },
@@ -7410,7 +7412,8 @@
       "statusCode": "available",
       "statusLabel": null,
       "firstSeen": "2026-12-15T08:23:01.412Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-16T03:51:16.706Z"
     },
     "deb:175795": {
       "title": "AUDI 2022 · A4 2.0D AVANT",
@@ -7426,7 +7429,8 @@
       "statusCode": "available",
       "statusLabel": null,
       "firstSeen": "2026-12-15T08:23:01.412Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-16T03:51:16.706Z"
     },
     "deb:175775": {
       "title": "FIAT 2021 · TIPO",
@@ -7442,6 +7446,246 @@
       "statusCode": "available",
       "statusLabel": null,
       "firstSeen": "2026-12-15T08:23:01.412Z",
+      "gone": false
+    },
+    "rent:13453121": {
+      "title": "Endeldijk 97",
+      "price": 1249,
+      "statusCode": "unavailable",
+      "statusLabel": "Onder optie",
+      "firstSeen": "2026-12-16T03:51:16.706Z",
+      "gone": false
+    },
+    "rent:13453122": {
+      "title": "Bierstraat 159",
+      "price": 1148,
+      "statusCode": "unavailable",
+      "statusLabel": "Onder optie",
+      "firstSeen": "2026-12-16T03:51:16.706Z",
+      "gone": false
+    },
+    "rent:13453123": {
+      "title": "Laan op Zuid 725",
+      "price": 1384,
+      "statusCode": "unavailable",
+      "statusLabel": "Onder optie",
+      "firstSeen": "2026-12-16T03:51:16.706Z",
+      "gone": false
+    },
+    "rent:13453426": {
+      "title": "Bornerveld 202",
+      "price": 1167,
+      "statusCode": "unavailable",
+      "statusLabel": "Onder optie",
+      "firstSeen": "2026-12-16T03:51:16.706Z",
+      "gone": false
+    },
+    "zww:91265": {
+      "title": "Van Raaltestraat 53",
+      "price": 658.2,
+      "statusCode": "available",
+      "statusLabel": "Te huur",
+      "firstSeen": "2026-12-16T03:51:16.706Z",
+      "gone": false
+    },
+    "zww:91270": {
+      "title": "Eemstraat 4",
+      "price": 962.97,
+      "statusCode": "available",
+      "statusLabel": "Te huur",
+      "firstSeen": "2026-12-16T03:51:16.706Z",
+      "gone": false
+    },
+    "zww:91271": {
+      "title": "Colijnstraat 53",
+      "price": 654.16,
+      "statusCode": "available",
+      "statusLabel": "Te huur",
+      "firstSeen": "2026-12-16T03:51:16.706Z",
+      "gone": false
+    },
+    "zww:91273": {
+      "title": "Doctor Ottestraat 25",
+      "price": 700.86,
+      "statusCode": "available",
+      "statusLabel": "Te huur",
+      "firstSeen": "2026-12-16T03:51:16.706Z",
+      "gone": false
+    },
+    "zww:91275": {
+      "title": "Bloemenlaan 99",
+      "price": 870.36,
+      "statusCode": "available",
+      "statusLabel": "Te huur",
+      "firstSeen": "2026-12-16T03:51:16.706Z",
+      "gone": false
+    },
+    "zww:91266": {
+      "title": "Vredehoflaan 542",
+      "price": 959.74,
+      "statusCode": "available",
+      "statusLabel": "Te huur",
+      "firstSeen": "2026-12-16T03:51:16.706Z",
+      "gone": false
+    },
+    "zww:91277": {
+      "title": "Pablo Picassoplein 84",
+      "price": 1016.64,
+      "statusCode": "available",
+      "statusLabel": "Te huur",
+      "firstSeen": "2026-12-16T03:51:16.706Z",
+      "gone": false
+    },
+    "zww:91268": {
+      "title": "Van Dishoeckstraat 224",
+      "price": 664.46,
+      "statusCode": "available",
+      "statusLabel": "Te huur",
+      "firstSeen": "2026-12-16T03:51:16.706Z",
+      "gone": false
+    },
+    "zww:91269": {
+      "title": "Van Dishoeckstraat 212",
+      "price": 616.23,
+      "statusCode": "available",
+      "statusLabel": "Te huur",
+      "firstSeen": "2026-12-16T03:51:16.706Z",
+      "gone": false
+    },
+    "zww:91280": {
+      "title": "Colijnstraat 51",
+      "price": 822,
+      "statusCode": "available",
+      "statusLabel": "Te huur",
+      "firstSeen": "2026-12-16T03:51:16.706Z",
+      "gone": false
+    },
+    "zww:91288": {
+      "title": "Vredehoflaan 728",
+      "price": 752.9,
+      "statusCode": "available",
+      "statusLabel": "Te huur",
+      "firstSeen": "2026-12-16T03:51:16.706Z",
+      "gone": false
+    },
+    "aybe:392294-bmw-3touring": {
+      "title": "BMW 3 Touring",
+      "price": 23590,
+      "statusCode": "Coming soon",
+      "statusLabel": "Binnenkort beschikbaar",
+      "firstSeen": "2026-12-16T03:51:16.706Z",
+      "gone": false
+    },
+    "aybe:391035-bmw-3": {
+      "title": "BMW 3",
+      "price": 24790,
+      "statusCode": "Coming soon",
+      "statusLabel": "Binnenkort beschikbaar",
+      "firstSeen": "2026-12-16T03:51:16.706Z",
+      "gone": false
+    },
+    "aybe:393106-audi-a3sportback": {
+      "title": "Audi A3 Sportback",
+      "price": 22990,
+      "statusCode": "Coming soon",
+      "statusLabel": "Binnenkort beschikbaar",
+      "firstSeen": "2026-12-16T03:51:16.706Z",
+      "gone": false
+    },
+    "aybe:391998-volkswagen-polo": {
+      "title": "Volkswagen Polo",
+      "price": 16590,
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
+      "firstSeen": "2026-12-16T03:51:16.706Z",
+      "gone": false
+    },
+    "aybe:386290-bmw-x1": {
+      "title": "BMW X1",
+      "price": 23890,
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
+      "firstSeen": "2026-12-16T03:51:16.706Z",
+      "gone": false
+    },
+    "aypl:3002174-pl-bmw-x1": {
+      "title": "BMW X1",
+      "price": 108899,
+      "statusCode": "Coming soon",
+      "statusLabel": "Binnenkort beschikbaar",
+      "firstSeen": "2026-12-16T03:51:16.706Z",
+      "gone": false
+    },
+    "aypl:3136401-pl-volkswagen-passat": {
+      "title": "Volkswagen Passat",
+      "price": 80899,
+      "statusCode": "Coming soon",
+      "statusLabel": "Binnenkort beschikbaar",
+      "firstSeen": "2026-12-16T03:51:16.706Z",
+      "gone": false
+    },
+    "aypl:3018943-pl-volkswagen-t-roc": {
+      "title": "Volkswagen T-Roc",
+      "price": 82899,
+      "statusCode": "Coming soon",
+      "statusLabel": "Binnenkort beschikbaar",
+      "firstSeen": "2026-12-16T03:51:16.706Z",
+      "gone": false
+    },
+    "aypl:2832993-pl-audi-a4": {
+      "title": "Audi A4",
+      "price": 82899,
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
+      "firstSeen": "2026-12-16T03:51:16.706Z",
+      "gone": false
+    },
+    "aypl:3002139-pl-bmw-x1": {
+      "title": "BMW X1",
+      "price": 109899,
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
+      "firstSeen": "2026-12-16T03:51:16.706Z",
+      "gone": false
+    },
+    "deb:175797": {
+      "title": "V.W. 2018 · T-ROC STYLE",
+      "price": 6800,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-16T03:51:16.706Z",
+      "gone": false
+    },
+    "deb:175791": {
+      "title": "CITROËN 2019 · C4 SPACETOURER PICASSO II SHINE",
+      "price": 5800,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-16T03:51:16.706Z",
+      "gone": false
+    },
+    "deb:175772": {
+      "title": "CITROËN 2022 · C3",
+      "price": 4417,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-16T03:51:16.706Z",
+      "gone": false
+    },
+    "deb:175774": {
+      "title": "CITROËN 2022 · C3",
+      "price": 4356,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-16T03:51:16.706Z",
+      "gone": false
+    },
+    "deb:175693": {
+      "title": "CITROËN 2022 · C3",
+      "price": 4417,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-16T03:51:16.706Z",
       "gone": false
     }
   },
@@ -7726,7 +7970,6 @@
         "175256": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 4 Airbags(Ok)",
         "175291": "Car, Accident Car, Bodywork damage, Can't drive, Engine OK, transmission OK, 6 Airbags(2 Ok)",
         "175302": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(2 Ok)",
-        "175316": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175317": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175318": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175320": "Car, Accident Car, Bodywork damage, Can't drive, Engine ???, transmission OK, 6 Airbags(Ok)",
@@ -7763,7 +8006,6 @@
         "175466": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175468": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175476": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 4 Airbags(Ok)",
-        "175481": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175484": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(4 Ok)",
         "175485": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175489": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
@@ -7819,14 +8061,13 @@
         "175663": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175667": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175670": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
-        "175671": "Car, No bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175673": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175674": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175675": "Car, Accident Car, Bodywork damage, Can't drive, Engine (oil pan ???), 6 Airbags(4 Ok)",
-        "175679": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine (radiator ???), 6 Airbags(Ok)",
         "175680": "Car, Accident Car, Bodywork damage, Can't drive, Engine ???",
         "175683": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175689": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175693": "Car, No bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175700": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(2 Ok)",
         "175706": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175708": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
@@ -7842,12 +8083,19 @@
         "175762": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175767": "Car, Accident Car, Bodywork damage, Can't drive, Engine ???, transmission OK, 4 Airbags(2 Ok)",
         "175768": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175772": "Car, No bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175774": "Car, No bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175775": "Car, No bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175781": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175782": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175786": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
-        "175794": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
-        "175795": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)"
+        "175791": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175795": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175796": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175797": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175798": "Car, Accident Car, Bodywork damage, Can't drive, Engine ???, transmission OK, 6 Airbags(2 Ok)",
+        "175799": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175800": "Car, Accident Car, Bodywork damage, Can't drive, Engine ???, transmission ???, 6 Airbags(2 Ok)"
       },
       "failures": 0,
       "initialized": true
@@ -7951,11 +8199,12 @@
     "3261JR": 12.6,
     "3075RS": 4.4,
     "2611DH": 12.8,
-    "2652CP": 8.6
+    "2652CP": 8.6,
+    "3343DE": 14.1
   },
   "fx": {
-    "date": "2026-12-15",
-    "pln": 4.4663
+    "date": "2026-12-16",
+    "pln": 4.4655
   },
   "darija": {
     "introSent": true,
