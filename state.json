@@ -195,8 +195,8 @@
     "ikw:810871f4811a87435558af662b303e9c": {
       "title": "Appartement 's-gravelandseweg 565 C",
       "price": 1765,
-      "statusCode": "available",
-      "statusLabel": "Te huur",
+      "statusCode": "gereserveerd",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-10-20T17:59:06.397Z",
       "gone": false
     },
@@ -293,8 +293,8 @@
     "ikw:520fe40183026e7f80ee0de10a390e3c": {
       "title": "Appartement Laan Op Zuid 1497",
       "price": 1822,
-      "statusCode": "verhuurd-onder-voorbehoud",
-      "statusLabel": "Verhuurd onder voorbehoud",
+      "statusCode": "verhuurd",
+      "statusLabel": "Verhuurd",
       "firstSeen": "2026-10-20T17:59:06.397Z",
       "gone": false
     },
@@ -346,16 +346,16 @@
     "ikw:ab40f9bc803e3f9a1eadccfd7a6d47ad": {
       "title": "Appartement Stieltjesstraat 196",
       "price": 1659,
-      "statusCode": "verhuurd-onder-voorbehoud",
-      "statusLabel": "Verhuurd onder voorbehoud",
+      "statusCode": "verhuurd",
+      "statusLabel": "Verhuurd",
       "firstSeen": "2026-10-20T17:59:06.397Z",
       "gone": false
     },
     "ikw:014ec220053408f08bae934f059eea07": {
       "title": "Eengezinswoning Paul Desmondsingel 80",
       "price": 1603,
-      "statusCode": "gereserveerd",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "verhuurd-onder-voorbehoud",
+      "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-10-20T17:59:06.397Z",
       "gone": false
     },
@@ -412,8 +412,8 @@
     "ikw:6e15b9e5c6fedcd9bf9c1753e6c8f195": {
       "title": "Appartement Mia Van Ijperenplein 221",
       "price": 1593,
-      "statusCode": "gereserveerd",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "verhuurd-onder-voorbehoud",
+      "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-10-20T17:59:06.397Z",
       "gone": false
     },
@@ -446,8 +446,8 @@
     "ikw:9fab783820967ca9906d13f154268826": {
       "title": "Appartement Samuel Soesmanstraat 128",
       "price": 1811,
-      "statusCode": "verhuurd-onder-voorbehoud",
-      "statusLabel": "Verhuurd onder voorbehoud",
+      "statusCode": "verhuurd",
+      "statusLabel": "Verhuurd",
       "firstSeen": "2026-10-20T17:59:06.397Z",
       "gone": false
     },
@@ -533,8 +533,8 @@
     "ikw:318427acfc4768fb8e083d9887de9122": {
       "title": "Appartement Laan Op Zuid 1607",
       "price": 1586,
-      "statusCode": "verhuurd-onder-voorbehoud",
-      "statusLabel": "Verhuurd onder voorbehoud",
+      "statusCode": "verhuurd",
+      "statusLabel": "Verhuurd",
       "firstSeen": "2026-10-20T17:59:06.397Z",
       "gone": false
     },
@@ -833,8 +833,8 @@
     "ikw:848c26f9260175411fdd5f4adb681743": {
       "title": "Appartement Laan op Zuid 1352",
       "price": 1800,
-      "statusCode": "verhuurd-onder-voorbehoud",
-      "statusLabel": "Verhuurd onder voorbehoud",
+      "statusCode": "verhuurd",
+      "statusLabel": "Verhuurd",
       "firstSeen": "2026-10-20T17:59:06.397Z",
       "gone": false
     },
@@ -934,8 +934,8 @@
     "ikw:2ac3c61563a4b5d27d8a5ca4984ff230": {
       "title": "Appartement Wijnhaven 77 C",
       "price": 2190,
-      "statusCode": "verhuurd-onder-voorbehoud",
-      "statusLabel": "Verhuurd onder voorbehoud",
+      "statusCode": "verhuurd",
+      "statusLabel": "Verhuurd",
       "firstSeen": "2026-10-20T17:59:06.397Z",
       "gone": false
     },
@@ -1228,7 +1228,8 @@
       "statusCode": "available",
       "statusLabel": "Te koop",
       "firstSeen": "2026-10-21T14:20:38.656Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-16T15:03:29.791Z"
     },
     "corpo:66622": {
       "title": "Schoorlstraat 112",
@@ -2287,8 +2288,8 @@
     "corpo:66710": {
       "title": "Van Speykstraat 116",
       "price": 330000,
-      "statusCode": "available",
-      "statusLabel": "Te koop",
+      "statusCode": "vov",
+      "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-10-21T14:20:38.656Z",
       "gone": false
     },
@@ -3666,8 +3667,8 @@
     "corpo:66856": {
       "title": "Bredehof 27",
       "price": 325000,
-      "statusCode": "available",
-      "statusLabel": "Te koop",
+      "statusCode": "vov",
+      "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-10-29T07:01:36.632Z",
       "gone": false
     },
@@ -3979,8 +3980,8 @@
     "ikw:04c0d0cb53cd61878f4b849865509e63": {
       "title": "Appartement Nico Koomanskade 639",
       "price": 1350,
-      "statusCode": "available",
-      "statusLabel": "Te huur",
+      "statusCode": "gereserveerd",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-11-04T11:05:59.474Z",
       "gone": false
     },
@@ -4179,8 +4180,8 @@
     "ikw:cf0679a02a8126fe780481b6346e86ea": {
       "title": "Appartement Stieltjesstraat 166",
       "price": 1659,
-      "statusCode": "verhuurd-onder-voorbehoud",
-      "statusLabel": "Verhuurd onder voorbehoud",
+      "statusCode": "verhuurd",
+      "statusLabel": "Verhuurd",
       "firstSeen": "2026-11-06T15:38:57.074Z",
       "gone": false
     },
@@ -4343,8 +4344,8 @@
     "aypl:2642859-pl-audi-q2": {
       "title": "Audi Q2",
       "price": 73899,
-      "statusCode": "Reserved",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
       "firstSeen": "2026-11-09T20:10:48.102Z",
       "gone": false
     },
@@ -4367,8 +4368,8 @@
     "ikw:16beba1dfe4c4c646eb8dd121b229de0": {
       "title": "Appartement Laan Op Zuid 1619",
       "price": 1466,
-      "statusCode": "gereserveerd",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "verhuurd-onder-voorbehoud",
+      "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-11-10T18:08:58.098Z",
       "gone": false
     },
@@ -4456,7 +4457,8 @@
       "statusCode": "verhuurd",
       "statusLabel": "Verhuurd",
       "firstSeen": "2026-11-11T17:56:44.796Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-16T15:03:29.791Z"
     },
     "ikw:e4a7be8579bcbd53165d03ad902b0e62": {
       "title": "Appartement Hoge Filterweg 570",
@@ -4860,8 +4862,8 @@
     "ikw:c666d8d2367bb932a4ba7ab3c680b8b4": {
       "title": "Appartement Laan op Zuid 1284",
       "price": 1900,
-      "statusCode": "gereserveerd",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "available",
+      "statusLabel": "Te huur",
       "firstSeen": "2026-12-03T20:15:31.172Z",
       "gone": false
     },
@@ -4940,8 +4942,8 @@
     "ikw:ea0e69d375c611337892108558e83b00": {
       "title": "Appartement Van Oldenbarneveltplaats 26 G",
       "price": 1890,
-      "statusCode": "available",
-      "statusLabel": "Te huur",
+      "statusCode": "gereserveerd",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-12-03T20:15:31.172Z",
       "gone": false
     },
@@ -4973,8 +4975,8 @@
     "ikw:7ec493ef6b6787a6e00aa3ad7fd951ce": {
       "title": "Appartement Nico Koomanskade 343",
       "price": 1600,
-      "statusCode": "verhuurd-onder-voorbehoud",
-      "statusLabel": "Verhuurd onder voorbehoud",
+      "statusCode": "verhuurd",
+      "statusLabel": "Verhuurd",
       "firstSeen": "2026-12-03T20:15:31.172Z",
       "gone": false
     },
@@ -5089,8 +5091,8 @@
     "corpo:72116": {
       "title": "Hingmanstraat 11",
       "price": 250000,
-      "statusCode": "available",
-      "statusLabel": "Te koop",
+      "statusCode": "vov",
+      "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-12-03T20:15:31.172Z",
       "gone": false
     },
@@ -5396,8 +5398,8 @@
     "aypl:2750075-pl-volkswagen-tiguanallspace": {
       "title": "Volkswagen Tiguan Allspace",
       "price": 97899,
-      "statusCode": "available",
-      "statusLabel": "Beschikbaar",
+      "statusCode": "Reserved",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-12-03T20:15:31.172Z",
       "gone": false
     },
@@ -5940,7 +5942,7 @@
     },
     "deb:175501": {
       "title": "NISSAN 2022 · MICRA 1.0 IG-T ACENTA",
-      "price": 7623,
+      "price": 7260,
       "statusCode": "available",
       "statusLabel": null,
       "firstSeen": "2026-12-04T09:54:51.742Z",
@@ -5948,7 +5950,7 @@
     },
     "deb:175513": {
       "title": "PEUGEOT 2023 · EXPERT",
-      "price": 14883,
+      "price": 12000,
       "statusCode": "available",
       "statusLabel": null,
       "firstSeen": "2026-12-04T09:54:51.742Z",
@@ -5989,7 +5991,7 @@
     },
     "deb:175509": {
       "title": "FORD 2018 · B-MAX TREND",
-      "price": 3000,
+      "price": 2800,
       "statusCode": "available",
       "statusLabel": null,
       "firstSeen": "2026-12-04T09:54:51.742Z",
@@ -6014,7 +6016,7 @@
     },
     "deb:175416": {
       "title": "V.W. 2005 · TOURAN",
-      "price": 1100,
+      "price": 950,
       "statusCode": "available",
       "statusLabel": null,
       "firstSeen": "2026-12-04T09:54:51.742Z",
@@ -6389,7 +6391,8 @@
       "statusCode": "available",
       "statusLabel": null,
       "firstSeen": "2026-12-04T09:54:51.742Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-16T15:03:29.791Z"
     },
     "deb:175251": {
       "title": "CITROËN 2025 · JUMPER 2.2D III",
@@ -6486,7 +6489,8 @@
       "statusCode": "available",
       "statusLabel": null,
       "firstSeen": "2026-12-04T09:54:51.742Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-16T15:03:29.791Z"
     },
     "deb:172222": {
       "title": "CITROËN 2020 · C4 CACTUS CACTUS",
@@ -6882,8 +6886,8 @@
     "ikw:6ca86ef7c6e1b4b522ded4932c361a0c": {
       "title": "Appartement Wijnhaven 77 B",
       "price": 1900,
-      "statusCode": "available",
-      "statusLabel": "Te huur",
+      "statusCode": "gereserveerd",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-12-08T15:54:37.163Z",
       "gone": false
     },
@@ -6945,7 +6949,8 @@
       "statusCode": "available",
       "statusLabel": null,
       "firstSeen": "2026-12-09T01:39:12.713Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-16T15:03:29.791Z"
     },
     "deb:175706": {
       "title": "AUDI 2021 · A3 SPORTBACK",
@@ -7191,16 +7196,16 @@
     "ikw:33b16d486a2471434478808b5579d28a": {
       "title": "Eengezinswoning Paul Desmondsingel 22",
       "price": 1649,
-      "statusCode": "available",
-      "statusLabel": "Te huur",
+      "statusCode": "gereserveerd",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-12-12T03:36:15.343Z",
       "gone": false
     },
     "ikw:1840c6e1b9ff78ee4c1d9b24e23f864c": {
       "title": "Appartement Laan Op Zuid 1523",
       "price": 1326,
-      "statusCode": "available",
-      "statusLabel": "Te huur",
+      "statusCode": "gereserveerd",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-12-12T03:36:15.343Z",
       "gone": false
     },
@@ -7284,7 +7289,8 @@
       "statusCode": "available",
       "statusLabel": null,
       "firstSeen": "2026-12-14T10:57:14.748Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-16T15:03:29.791Z"
     },
     "deb:175717": {
       "title": "RENAULT 2022 · CLIO",
@@ -7329,16 +7335,16 @@
     "ikw:f65ce4b69ba7cd422650a8fd82e52d0b": {
       "title": "Appartement Sicilieboulevard 670",
       "price": 1425,
-      "statusCode": "available",
-      "statusLabel": "Te huur",
+      "statusCode": "gereserveerd",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-12-15T08:23:01.412Z",
       "gone": false
     },
     "ikw:1bc7b4c58043d4fb330e264c22ada2ea": {
       "title": "Appartement Backershagen 416",
       "price": 1350,
-      "statusCode": "available",
-      "statusLabel": "Te huur",
+      "statusCode": "gereserveerd",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-12-15T08:23:01.412Z",
       "gone": false
     },
@@ -7654,7 +7660,8 @@
       "statusCode": "available",
       "statusLabel": null,
       "firstSeen": "2026-12-16T03:51:16.706Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-16T15:03:29.791Z"
     },
     "deb:175791": {
       "title": "CITROËN 2019 · C4 SPACETOURER PICASSO II SHINE",
@@ -7670,7 +7677,8 @@
       "statusCode": "available",
       "statusLabel": null,
       "firstSeen": "2026-12-16T03:51:16.706Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-16T15:03:29.791Z"
     },
     "deb:175774": {
       "title": "CITROËN 2022 · C3",
@@ -7678,7 +7686,8 @@
       "statusCode": "available",
       "statusLabel": null,
       "firstSeen": "2026-12-16T03:51:16.706Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-16T15:03:29.791Z"
     },
     "deb:175693": {
       "title": "CITROËN 2022 · C3",
@@ -7686,17 +7695,50 @@
       "statusCode": "available",
       "statusLabel": null,
       "firstSeen": "2026-12-16T03:51:16.706Z",
+      "gone": true,
+      "goneSince": "2026-12-16T15:03:29.791Z"
+    },
+    "ikw:66d456b0d95b8ebb1e5d96264b5cf363": {
+      "title": "Appartement Karl Weisbardstraat 161",
+      "price": 1488,
+      "statusCode": "available",
+      "statusLabel": "Te huur",
+      "firstSeen": "2026-12-16T15:03:29.791Z",
+      "gone": false
+    },
+    "corpo:73379": {
+      "title": "Plantagestraat 61",
+      "price": 375000,
+      "statusCode": "available",
+      "statusLabel": "Nieuw, Open huis",
+      "firstSeen": "2026-12-16T15:03:29.791Z",
+      "gone": false
+    },
+    "corpo:74388": {
+      "title": "Tonnekreek 72",
+      "price": 331500,
+      "statusCode": "available",
+      "statusLabel": "Nieuw, Koopgarant",
+      "firstSeen": "2026-12-16T15:03:29.791Z",
+      "gone": false
+    },
+    "deb:175790": {
+      "title": "FORD 2019 · FOCUS 1.5D COOL&CONNECT",
+      "price": 4356,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-16T15:03:29.791Z",
       "gone": false
     }
   },
-  "lastHeartbeat": "2026-12-15",
+  "lastHeartbeat": "2026-12-16",
   "sources": {
     "hefwonen": {
       "initialized": true,
       "failures": 0
     },
     "ikwilhuren": {
-      "lastFullScan": "2026-12-15",
+      "lastFullScan": "2026-12-16",
       "failures": 0,
       "initialized": true
     },
@@ -7709,8 +7751,9 @@
       "initialized": true
     },
     "ayvens-be": {
-      "failures": 0,
-      "initialized": true
+      "failures": 1,
+      "initialized": true,
+      "failingSince": "2026-12-16T15:03:29.791Z"
     },
     "ayvens-pl": {
       "failures": 0,
@@ -7971,7 +8014,6 @@
         "175291": "Car, Accident Car, Bodywork damage, Can't drive, Engine OK, transmission OK, 6 Airbags(2 Ok)",
         "175302": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(2 Ok)",
         "175317": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
-        "175318": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175320": "Car, Accident Car, Bodywork damage, Can't drive, Engine ???, transmission OK, 6 Airbags(Ok)",
         "175322": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175326": "Car, No bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
@@ -8015,7 +8057,6 @@
         "175503": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 4 Airbags(Ok)",
         "175508": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175509": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
-        "175510": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175511": "Car, No bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175513": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 4 Airbags(Ok)",
         "175520": "Truck, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 4 Airbags(Ok)",
@@ -8067,11 +8108,9 @@
         "175680": "Car, Accident Car, Bodywork damage, Can't drive, Engine ???",
         "175683": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175689": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
-        "175693": "Car, No bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175700": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(2 Ok)",
         "175706": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175708": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
-        "175711": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175712": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175717": "Car, No bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175721": "Car, Accident Car, Bodywork damage, Can't drive, Engine OK, transmission OK, 6 Airbags(2 Ok)",
@@ -8083,18 +8122,13 @@
         "175762": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175767": "Car, Accident Car, Bodywork damage, Can't drive, Engine ???, transmission OK, 4 Airbags(2 Ok)",
         "175768": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
-        "175772": "Car, No bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
-        "175774": "Car, No bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175775": "Car, No bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
-        "175781": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175782": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175786": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175790": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175791": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175795": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175796": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
-        "175797": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
-        "175798": "Car, Accident Car, Bodywork damage, Can't drive, Engine ???, transmission OK, 6 Airbags(2 Ok)",
-        "175799": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175800": "Car, Accident Car, Bodywork damage, Can't drive, Engine ???, transmission ???, 6 Airbags(2 Ok)"
       },
       "failures": 0,
@@ -8208,7 +8242,7 @@
   },
   "darija": {
     "introSent": true,
-    "lastDate": "2026-12-15",
+    "lastDate": "2026-12-16",
     "lowWarnedAt": 200
   }
 }
