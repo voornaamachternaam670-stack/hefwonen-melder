@@ -5086,7 +5086,7 @@
       "title": "Adrianastraat 92",
       "price": 350000,
       "statusCode": "available",
-      "statusLabel": "Nieuw, Open huis",
+      "statusLabel": "Nieuw",
       "firstSeen": "2026-12-03T20:15:31.172Z",
       "gone": false
     },
@@ -7075,7 +7075,7 @@
       "title": "Siondwarsstraat 64",
       "price": 395000,
       "statusCode": "available",
-      "statusLabel": "Nieuw, Open huis",
+      "statusLabel": "Nieuw",
       "firstSeen": "2026-12-10T20:11:03.658Z",
       "gone": false
     },
@@ -8021,7 +8021,7 @@
       "initialized": true
     },
     "ayvens-be": {
-      "failures": 6,
+      "failures": 7,
       "initialized": true,
       "failingSince": "2026-12-16T15:03:29.791Z",
       "alerted": true
@@ -8520,8 +8520,8 @@
     "3343DE": 14.1
   },
   "fx": {
-    "date": "2026-12-17",
-    "pln": 4.4683
+    "date": "2026-12-18",
+    "pln": 4.4565
   },
   "darija": {
     "introSent": true,
