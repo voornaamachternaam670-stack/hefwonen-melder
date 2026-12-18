@@ -232,7 +232,8 @@
       "statusCode": "verhuurd",
       "statusLabel": "Verhuurd",
       "firstSeen": "2026-10-20T17:59:06.397Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-18T08:45:28.087Z"
     },
     "ikw:b41fca8114f46439ef0005a312956154": {
       "title": "Appartement Louis Pregerkade 476",
@@ -240,7 +241,8 @@
       "statusCode": "verhuurd",
       "statusLabel": "Verhuurd",
       "firstSeen": "2026-10-20T17:59:06.397Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-18T08:45:28.087Z"
     },
     "ikw:faa6b525a99bda0e99c5c30892dc0028": {
       "title": "Appartement 's-gravelandseweg 661",
@@ -288,7 +290,8 @@
       "statusCode": "verhuurd",
       "statusLabel": "Verhuurd",
       "firstSeen": "2026-10-20T17:59:06.397Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-18T08:45:28.087Z"
     },
     "ikw:520fe40183026e7f80ee0de10a390e3c": {
       "title": "Appartement Laan Op Zuid 1497",
@@ -578,8 +581,8 @@
     "ikw:45c8c3163e0090d8536a0f365f78bdbd": {
       "title": "Appartement 's-gravelandseweg 677",
       "price": 1340,
-      "statusCode": "available",
-      "statusLabel": "Te huur",
+      "statusCode": "verhuurd-onder-voorbehoud",
+      "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-10-20T17:59:06.397Z",
       "gone": false
     },
@@ -1745,7 +1748,8 @@
       "statusCode": "vov",
       "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-10-21T14:20:38.656Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-18T08:45:28.087Z"
     },
     "corpo:65726": {
       "title": "Passerelstraat 105",
@@ -3538,8 +3542,8 @@
     "ikw:6e0b483539b54d7b2bb8f930c0c293eb": {
       "title": "Appartement Louis Pregerkade 318",
       "price": 1159,
-      "statusCode": "verhuurd-onder-voorbehoud",
-      "statusLabel": "Verhuurd onder voorbehoud",
+      "statusCode": "verhuurd",
+      "statusLabel": "Verhuurd",
       "firstSeen": "2026-10-27T14:10:31.482Z",
       "gone": false
     },
@@ -3823,8 +3827,8 @@
     "aypl:2700419-pl-bmw-series1": {
       "title": "BMW Series 1",
       "price": 69899,
-      "statusCode": "available",
-      "statusLabel": "Beschikbaar",
+      "statusCode": "Reserved",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-10-30T16:16:47.859Z",
       "gone": false
     },
@@ -4199,7 +4203,8 @@
       "statusCode": "verhuurd",
       "statusLabel": "Verhuurd",
       "firstSeen": "2026-11-06T15:38:57.074Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-18T08:45:28.087Z"
     },
     "ikw:1d0723cb4970c8646b7037f38baf64f4": {
       "title": "Appartement Karl Weisbardstraat 333",
@@ -4523,8 +4528,8 @@
     "ikw:123f5ffeb42d9773f4c6d9467919b6a1": {
       "title": "Appartement Laan op Zuid 1367",
       "price": 1525,
-      "statusCode": "gereserveerd",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "available",
+      "statusLabel": "Te huur",
       "firstSeen": "2026-11-12T16:06:47.520Z",
       "gone": false
     },
@@ -4645,8 +4650,8 @@
     "ikw:781517e5a7f82212eb80ed7fbbb3d834": {
       "title": "Appartement Van Oldenbarneveltplaats 28 F",
       "price": 1890,
-      "statusCode": "gereserveerd",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "available",
+      "statusLabel": "Te huur",
       "firstSeen": "2026-11-16T21:14:17.450Z",
       "gone": false
     },
@@ -4888,8 +4893,8 @@
     "ikw:199c29635a8fa38a0d0d45a0b465c51e": {
       "title": "Appartement 's-gravelandseweg 673",
       "price": 1290,
-      "statusCode": "verhuurd-onder-voorbehoud",
-      "statusLabel": "Verhuurd onder voorbehoud",
+      "statusCode": "available",
+      "statusLabel": "Te huur",
       "firstSeen": "2026-12-03T20:15:31.172Z",
       "gone": false
     },
@@ -5872,7 +5877,7 @@
     },
     "deb:175520": {
       "title": "FORD 2026 · TRANSIT 1.5D COURIER TREND",
-      "price": 13068,
+      "price": 12463,
       "statusCode": "available",
       "statusLabel": null,
       "firstSeen": "2026-12-04T09:54:51.742Z",
@@ -5880,7 +5885,7 @@
     },
     "deb:175539": {
       "title": "RENAULT 2020 · CLIO IV GRANDTOUR CO",
-      "price": 4800,
+      "price": 4500,
       "statusCode": "available",
       "statusLabel": null,
       "firstSeen": "2026-12-04T09:54:51.742Z",
@@ -5888,7 +5893,7 @@
     },
     "deb:175523": {
       "title": "OPEL 2026 · CORSA EDITION",
-      "price": 11495,
+      "price": 11132,
       "statusCode": "available",
       "statusLabel": null,
       "firstSeen": "2026-12-04T09:54:51.742Z",
@@ -7122,8 +7127,8 @@
     "ikw:d771eb2825f8b2d4e179b3a7b6670b1f": {
       "title": "Appartement Huidenclubplein 76",
       "price": 1237,
-      "statusCode": "gereserveerd",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "verhuurd-onder-voorbehoud",
+      "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-12-11T10:21:49.870Z",
       "gone": false
     },
@@ -7346,8 +7351,8 @@
     "ikw:f65ce4b69ba7cd422650a8fd82e52d0b": {
       "title": "Appartement Sicilieboulevard 670",
       "price": 1425,
-      "statusCode": "gereserveerd",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "verhuurd-onder-voorbehoud",
+      "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-12-15T08:23:01.412Z",
       "gone": false
     },
@@ -7362,8 +7367,8 @@
     "ikw:838d7df86d7beb3bd93a54233f1a1870": {
       "title": "Appartement 's-gravelandseweg 1021",
       "price": 1214,
-      "statusCode": "gereserveerd",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "verhuurd-onder-voorbehoud",
+      "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-12-15T08:23:01.412Z",
       "gone": false
     },
@@ -7982,7 +7987,8 @@
       "statusCode": "available",
       "statusLabel": null,
       "firstSeen": "2026-12-17T19:58:24.004Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-18T08:45:28.087Z"
     },
     "deb:175836": {
       "title": "PEUGEOT 2023 · 308 SW",
@@ -7990,7 +7996,8 @@
       "statusCode": "available",
       "statusLabel": null,
       "firstSeen": "2026-12-17T19:58:24.004Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-18T08:45:28.087Z"
     },
     "deb:175817": {
       "title": "JEEP 2020 · RENEGADE RENEGADE",
@@ -7999,16 +8006,40 @@
       "statusLabel": null,
       "firstSeen": "2026-12-17T19:58:24.004Z",
       "gone": false
+    },
+    "corpo:73297": {
+      "title": "Bramzeil 105",
+      "price": 380000,
+      "statusCode": "available",
+      "statusLabel": "Nieuw",
+      "firstSeen": "2026-12-18T08:45:28.087Z",
+      "gone": false
+    },
+    "corpo:66550": {
+      "title": "Haardstee 235",
+      "price": 379000,
+      "statusCode": "available",
+      "statusLabel": "Nieuw",
+      "firstSeen": "2026-12-18T08:45:28.087Z",
+      "gone": false
+    },
+    "corpo:73569": {
+      "title": "Veenoord 10",
+      "price": 270000,
+      "statusCode": "available",
+      "statusLabel": "Nieuw",
+      "firstSeen": "2026-12-18T08:45:28.087Z",
+      "gone": false
     }
   },
-  "lastHeartbeat": "2026-12-17",
+  "lastHeartbeat": "2026-12-18",
   "sources": {
     "hefwonen": {
       "initialized": true,
       "failures": 0
     },
     "ikwilhuren": {
-      "lastFullScan": "2026-12-17",
+      "lastFullScan": "2026-12-18",
       "failures": 0,
       "initialized": true
     },
@@ -8021,7 +8052,7 @@
       "initialized": true
     },
     "ayvens-be": {
-      "failures": 8,
+      "failures": 9,
       "initialized": true,
       "failingSince": "2026-12-16T15:03:29.791Z",
       "alerted": true
@@ -8401,18 +8432,14 @@
         "175796": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175800": "Car, Accident Car, Bodywork damage, Can't drive, Engine ???, transmission ???, 6 Airbags(2 Ok)",
         "175802": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine (radiator ???), 4 Airbags(Ok)",
-        "175807": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175809": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
-        "175811": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine (radiator ???)",
         "175813": "Car, Accident Car, Bodywork damage, Can't drive, Engine OK, transmission OK, 6 Airbags(Ok)",
         "175814": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175815": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175817": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175818": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175823": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
-        "175829": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 4 Airbags(Ok)",
-        "175835": "Car, No bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
-        "175836": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)"
+        "175829": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 4 Airbags(Ok)"
       },
       "failures": 0,
       "initialized": true
@@ -8525,7 +8552,7 @@
   },
   "darija": {
     "introSent": true,
-    "lastDate": "2026-12-17",
+    "lastDate": "2026-12-18",
     "lowWarnedAt": 200
   }
 }
