@@ -8172,7 +8172,7 @@
       "initialized": true
     },
     "ayvens-be": {
-      "failures": 11,
+      "failures": 12,
       "initialized": true,
       "failingSince": "2026-12-16T15:03:29.791Z",
       "alerted": true
@@ -8660,8 +8660,8 @@
     "3343DE": 14.1
   },
   "fx": {
-    "date": "2026-12-18",
-    "pln": 4.4565
+    "date": "2026-12-19",
+    "pln": 4.4383
   },
   "darija": {
     "introSent": true,
