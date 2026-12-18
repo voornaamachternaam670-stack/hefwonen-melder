@@ -1167,7 +1167,8 @@
       "statusCode": "vov",
       "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-10-21T14:20:38.656Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-18T15:24:14.653Z"
     },
     "corpo:72050": {
       "title": "Boutenburg 89",
@@ -1648,7 +1649,8 @@
       "statusCode": "vov",
       "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-10-21T14:20:38.656Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-18T15:24:14.653Z"
     },
     "corpo:72112": {
       "title": "Joostingstraat 19",
@@ -4365,8 +4367,8 @@
     "aypl:2668886-pl-volkswagen-arteon": {
       "title": "Volkswagen Arteon",
       "price": 107899,
-      "statusCode": "Coming soon",
-      "statusLabel": "Binnenkort beschikbaar",
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
       "firstSeen": "2026-11-09T20:10:48.102Z",
       "gone": false
     },
@@ -4410,7 +4412,8 @@
       "statusCode": "Reserved",
       "statusLabel": "Gereserveerd",
       "firstSeen": "2026-11-10T18:08:58.098Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-18T15:24:14.653Z"
     },
     "aypl:2453608-pl-bmw-3series": {
       "title": "BMW 3 Series",
@@ -5146,8 +5149,8 @@
     "corpo:73129": {
       "title": "Pleinweg 33-C",
       "price": 200000,
-      "statusCode": "available",
-      "statusLabel": "Nieuw",
+      "statusCode": "vov",
+      "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-12-03T20:15:31.172Z",
       "gone": false
     },
@@ -5336,7 +5339,8 @@
       "statusCode": "Reserved",
       "statusLabel": "Gereserveerd",
       "firstSeen": "2026-12-03T20:15:31.172Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-18T15:24:14.653Z"
     },
     "aypl:2582683-pl-volkswagen-passat": {
       "title": "Volkswagen Passat",
@@ -5424,7 +5428,8 @@
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-03T20:15:31.172Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-18T15:24:14.653Z"
     },
     "aypl:2835651-pl-volkswagen-arteon": {
       "title": "Volkswagen Arteon",
@@ -5841,7 +5846,8 @@
       "statusCode": "available",
       "statusLabel": null,
       "firstSeen": "2026-12-04T09:54:51.742Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-18T15:24:14.653Z"
     },
     "deb:175552": {
       "title": "PEUGEOT 2021 · 308 II SW ACTIVE PAC",
@@ -6742,8 +6748,8 @@
     "aypl:2407291-pl-audi-a3": {
       "title": "Audi A3",
       "price": 95899,
-      "statusCode": "Coming soon",
-      "statusLabel": "Binnenkort beschikbaar",
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-04T18:42:37.816Z",
       "gone": false
     },
@@ -6917,8 +6923,8 @@
     "aypl:2747456-pl-volkswagen-passat": {
       "title": "Volkswagen Passat",
       "price": 85899,
-      "statusCode": "available",
-      "statusLabel": "Beschikbaar",
+      "statusCode": "Reserved",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-12-09T01:39:12.713Z",
       "gone": false
     },
@@ -7752,7 +7758,8 @@
       "statusCode": "available",
       "statusLabel": null,
       "firstSeen": "2026-12-16T15:03:29.791Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-18T15:24:14.653Z"
     },
     "rent:13459567": {
       "title": "Schakerlo 3 B",
@@ -8030,6 +8037,14 @@
       "statusLabel": "Nieuw",
       "firstSeen": "2026-12-18T08:45:28.087Z",
       "gone": false
+    },
+    "ikw:211e7c0769c6cd598585707cb50d498b": {
+      "title": "Appartement Cypruslaan 147",
+      "price": 1550,
+      "statusCode": "available",
+      "statusLabel": "Te huur",
+      "firstSeen": "2026-12-18T15:24:14.653Z",
+      "gone": false
     }
   },
   "lastHeartbeat": "2026-12-18",
@@ -8052,7 +8067,7 @@
       "initialized": true
     },
     "ayvens-be": {
-      "failures": 9,
+      "failures": 10,
       "initialized": true,
       "failingSince": "2026-12-16T15:03:29.791Z",
       "alerted": true
@@ -8370,9 +8385,7 @@
         "175545": "Truck, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 4 Airbags(Ok)",
         "175547": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175552": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
-        "175557": "Car, No bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175563": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
-        "175570": "Car, Accident Car, Bodywork damage, Can't drive, Engine OK, transmission OK, 6 Airbags(4 Ok)",
         "175572": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175576": "Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 4 Airbags(Ok)",
         "175582": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
@@ -8426,7 +8439,6 @@
         "175782": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175784": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 4 Airbags(Ok)",
         "175786": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
-        "175790": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175791": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175795": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175796": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
