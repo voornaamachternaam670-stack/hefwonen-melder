@@ -1930,7 +1930,8 @@
       "statusCode": "vov",
       "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-10-21T14:20:38.656Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-19T08:21:36.853Z"
     },
     "corpo:67069": {
       "title": "Tijmweg 106",
@@ -4211,8 +4212,8 @@
     "ikw:1d0723cb4970c8646b7037f38baf64f4": {
       "title": "Appartement Karl Weisbardstraat 333",
       "price": 1607,
-      "statusCode": "verhuurd-onder-voorbehoud",
-      "statusLabel": "Verhuurd onder voorbehoud",
+      "statusCode": "verhuurd",
+      "statusLabel": "Verhuurd",
       "firstSeen": "2026-11-06T15:38:57.074Z",
       "gone": false
     },
@@ -4835,7 +4836,8 @@
       "statusCode": "verhuurd",
       "statusLabel": "Verhuurd",
       "firstSeen": "2026-12-03T20:15:31.172Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-19T08:21:36.853Z"
     },
     "ikw:415d7fe56a7db90364f01a6f5b9637c0": {
       "title": "Appartement Louis Pregerkade 256",
@@ -4976,8 +4978,8 @@
     "ikw:1999ceba49d48c55ad7dcc2eb65e777f": {
       "title": "Appartement Jufferstraat 13 T",
       "price": 1524,
-      "statusCode": "verhuurd-onder-voorbehoud",
-      "statusLabel": "Verhuurd onder voorbehoud",
+      "statusCode": "verhuurd",
+      "statusLabel": "Verhuurd",
       "firstSeen": "2026-12-03T20:15:31.172Z",
       "gone": false
     },
@@ -5340,8 +5342,7 @@
       "statusCode": "Reserved",
       "statusLabel": "Gereserveerd",
       "firstSeen": "2026-12-03T20:15:31.172Z",
-      "gone": true,
-      "goneSince": "2026-12-18T15:24:14.653Z"
+      "gone": false
     },
     "aypl:2582683-pl-volkswagen-passat": {
       "title": "Volkswagen Passat",
@@ -6860,8 +6861,8 @@
     "ikw:1c14286a485243f167d4977f8a19417e": {
       "title": "Appartement 's-gravelandseweg 715",
       "price": 1153,
-      "statusCode": "gereserveerd",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "verhuurd-onder-voorbehoud",
+      "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-12-08T04:37:00.152Z",
       "gone": false
     },
@@ -7220,16 +7221,16 @@
     "ikw:33b16d486a2471434478808b5579d28a": {
       "title": "Eengezinswoning Paul Desmondsingel 22",
       "price": 1649,
-      "statusCode": "gereserveerd",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "verhuurd-onder-voorbehoud",
+      "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-12-12T03:36:15.343Z",
       "gone": false
     },
     "ikw:1840c6e1b9ff78ee4c1d9b24e23f864c": {
       "title": "Appartement Laan Op Zuid 1523",
       "price": 1326,
-      "statusCode": "gereserveerd",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "verhuurd-onder-voorbehoud",
+      "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-12-12T03:36:15.343Z",
       "gone": false
     },
@@ -8150,16 +8151,56 @@
       "statusLabel": "Binnenkort beschikbaar",
       "firstSeen": "2026-12-18T19:56:05.973Z",
       "gone": false
+    },
+    "corpo:73854": {
+      "title": "Boutenburg 61",
+      "price": 325000,
+      "statusCode": "available",
+      "statusLabel": "Nieuw",
+      "firstSeen": "2026-12-19T08:21:36.853Z",
+      "gone": false
+    },
+    "corpo:71958": {
+      "title": "Aelbrechtskade 204-1",
+      "price": 20000,
+      "statusCode": "available",
+      "statusLabel": "Nieuw",
+      "firstSeen": "2026-12-19T08:21:36.853Z",
+      "gone": false
+    },
+    "corpo:71959": {
+      "title": "Aelbrechtskade 204-49",
+      "price": 25000,
+      "statusCode": "available",
+      "statusLabel": "Nieuw",
+      "firstSeen": "2026-12-19T08:21:36.853Z",
+      "gone": false
+    },
+    "corpo:74464": {
+      "title": "Jan Trooststraat 27",
+      "price": 275000,
+      "statusCode": "available",
+      "statusLabel": "Nieuw",
+      "firstSeen": "2026-12-19T08:21:36.853Z",
+      "gone": false
+    },
+    "corpo:73549": {
+      "title": "Van Hardenbroekstraat 14",
+      "price": 290000,
+      "statusCode": "available",
+      "statusLabel": "Nieuw",
+      "firstSeen": "2026-12-19T08:21:36.853Z",
+      "gone": false
     }
   },
-  "lastHeartbeat": "2026-12-18",
+  "lastHeartbeat": "2026-12-19",
   "sources": {
     "hefwonen": {
       "initialized": true,
       "failures": 0
     },
     "ikwilhuren": {
-      "lastFullScan": "2026-12-18",
+      "lastFullScan": "2026-12-19",
       "failures": 0,
       "initialized": true
     },
@@ -8172,7 +8213,7 @@
       "initialized": true
     },
     "ayvens-be": {
-      "failures": 13,
+      "failures": 14,
       "initialized": true,
       "failingSince": "2026-12-16T15:03:29.791Z",
       "alerted": true
@@ -8665,7 +8706,7 @@
   },
   "darija": {
     "introSent": true,
-    "lastDate": "2026-12-18",
+    "lastDate": "2026-12-19",
     "lowWarnedAt": 200
   }
 }
