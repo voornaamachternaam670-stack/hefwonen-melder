@@ -5683,12 +5683,11 @@
     },
     "deb:175571": {
       "title": "RENAULT 2025 · CLIO",
-      "price": 10500,
+      "price": 10000,
       "statusCode": "available",
       "statusLabel": null,
       "firstSeen": "2026-12-04T09:54:51.742Z",
-      "gone": true,
-      "goneSince": "2026-12-17T15:39:13.379Z"
+      "gone": false
     },
     "deb:175597": {
       "title": "V.W. 2020 · TRANSPORTER T6 BESTELWAGEN",
@@ -7818,7 +7817,8 @@
       "statusCode": "available",
       "statusLabel": "Te huur",
       "firstSeen": "2026-12-16T22:36:14.858Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-19T18:40:44.732Z"
     },
     "zww:91331": {
       "title": "Vredehoflaan 590",
@@ -7826,7 +7826,8 @@
       "statusCode": "available",
       "statusLabel": "Te huur",
       "firstSeen": "2026-12-16T22:36:14.858Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-19T18:40:44.732Z"
     },
     "ikw:7369f7544edd991450d78095f47e3367": {
       "title": "Appartement Laan op Zuid 1286",
@@ -8192,6 +8193,62 @@
       "statusLabel": "Nieuw",
       "firstSeen": "2026-12-19T08:21:36.853Z",
       "gone": false
+    },
+    "deb:175857": {
+      "title": "PEUGEOT 2019 · 208",
+      "price": 5500,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-19T18:40:44.732Z",
+      "gone": false
+    },
+    "deb:175848": {
+      "title": "PEUGEOT 2024 · PARTNER 1.5D PREMIUM",
+      "price": 7502,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-19T18:40:44.732Z",
+      "gone": false
+    },
+    "deb:175839": {
+      "title": "CITROËN 2020 · C4 CACTUS",
+      "price": 4100,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-19T18:40:44.732Z",
+      "gone": false
+    },
+    "deb:175826": {
+      "title": "BMW 2018 · 318 318I",
+      "price": 5800,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-19T18:40:44.732Z",
+      "gone": false
+    },
+    "deb:175822": {
+      "title": "RENAULT 2019 · CLIO IV GRANDTOUR",
+      "price": 3000,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-19T18:40:44.732Z",
+      "gone": false
+    },
+    "deb:175844": {
+      "title": "V.W. 2021 · T-ROC ACTIVE",
+      "price": 6300,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-19T18:40:44.732Z",
+      "gone": false
+    },
+    "deb:175834": {
+      "title": "MERCEDES 2017 · C 200 CDI AD BLUE PROBLEEM",
+      "price": 8800,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-19T18:40:44.732Z",
+      "gone": false
     }
   },
   "lastHeartbeat": "2026-12-19",
@@ -8214,7 +8271,7 @@
       "initialized": true
     },
     "ayvens-be": {
-      "failures": 15,
+      "failures": 16,
       "initialized": true,
       "failingSince": "2026-12-16T15:03:29.791Z",
       "alerted": true
@@ -8531,6 +8588,7 @@
         "175547": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175552": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175563": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175571": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175572": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175576": "Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 4 Airbags(Ok)",
         "175582": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
@@ -8594,8 +8652,17 @@
         "175815": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175817": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175818": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175822": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 4 Airbags(Ok)",
         "175823": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
-        "175829": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 4 Airbags(Ok)"
+        "175826": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175829": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 4 Airbags(Ok)",
+        "175834": "Car, No bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175839": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175841": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine (radiator ???), 6 Airbags(Ok)",
+        "175844": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175848": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 4 Airbags(Ok)",
+        "175850": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(3 Ok)",
+        "175857": "Car, No bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)"
       },
       "failures": 0,
       "initialized": true
