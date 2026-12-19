@@ -4360,8 +4360,8 @@
     "aypl:2642859-pl-audi-q2": {
       "title": "Audi Q2",
       "price": 71899,
-      "statusCode": "Reserved",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
       "firstSeen": "2026-11-09T20:10:48.102Z",
       "gone": false
     },
@@ -5342,7 +5342,8 @@
       "statusCode": "Reserved",
       "statusLabel": "Gereserveerd",
       "firstSeen": "2026-12-03T20:15:31.172Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-19T14:27:12.011Z"
     },
     "aypl:2582683-pl-volkswagen-passat": {
       "title": "Volkswagen Passat",
@@ -5411,8 +5412,8 @@
     "aypl:2783814-pl-bmw-x1": {
       "title": "BMW X1",
       "price": 104899,
-      "statusCode": "available",
-      "statusLabel": "Beschikbaar",
+      "statusCode": "Reserved",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-12-03T20:15:31.172Z",
       "gone": false
     },
@@ -6728,8 +6729,8 @@
     "aypl:2932198-pl-volkswagen-t-roc": {
       "title": "Volkswagen T-Roc",
       "price": 82899,
-      "statusCode": "available",
-      "statusLabel": "Beschikbaar",
+      "statusCode": "Reserved",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-12-04T18:42:37.816Z",
       "gone": false
     },
@@ -7977,8 +7978,8 @@
     "aypl:2858100-pl-bmw-3series": {
       "title": "BMW 3 Series",
       "price": 109899,
-      "statusCode": "available",
-      "statusLabel": "Beschikbaar",
+      "statusCode": "Reserved",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-12-17T19:58:24.004Z",
       "gone": false
     },
@@ -8213,7 +8214,7 @@
       "initialized": true
     },
     "ayvens-be": {
-      "failures": 14,
+      "failures": 15,
       "initialized": true,
       "failingSince": "2026-12-16T15:03:29.791Z",
       "alerted": true
@@ -8442,6 +8443,7 @@
         "174956": "Car, Accident Car, Bodywork damage, Can't drive, Engine (radiator ???), 6 Airbags(3 Ok)",
         "174961": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "174965": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "174991": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
         "174998": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine (radiator ???), 6 Airbags(Ok)",
         "175021": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine (radiator ???), 6 Airbags(Ok)",
         "175039": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
