@@ -8249,6 +8249,22 @@
       "statusLabel": null,
       "firstSeen": "2026-12-19T18:40:44.732Z",
       "gone": false
+    },
+    "zww:91285": {
+      "title": "Jan van de Capellelaan 40",
+      "price": 688.6,
+      "statusCode": "available",
+      "statusLabel": "Te huur",
+      "firstSeen": "2026-12-19T21:44:25.321Z",
+      "gone": false
+    },
+    "zww:91281": {
+      "title": "Breitnerlaan 26",
+      "price": 738.57,
+      "statusCode": "available",
+      "statusLabel": "Te huur",
+      "firstSeen": "2026-12-19T21:44:25.321Z",
+      "gone": false
     }
   },
   "lastHeartbeat": "2026-12-19",
@@ -8271,7 +8287,7 @@
       "initialized": true
     },
     "ayvens-be": {
-      "failures": 16,
+      "failures": 17,
       "initialized": true,
       "failingSince": "2026-12-16T15:03:29.791Z",
       "alerted": true
