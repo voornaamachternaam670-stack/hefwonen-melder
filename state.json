@@ -6911,8 +6911,8 @@
     "ikw:6ca86ef7c6e1b4b522ded4932c361a0c": {
       "title": "Appartement Wijnhaven 77 B",
       "price": 1900,
-      "statusCode": "gereserveerd",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "verhuurd-onder-voorbehoud",
+      "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-12-08T15:54:37.163Z",
       "gone": false
     },
@@ -8267,14 +8267,14 @@
       "gone": false
     }
   },
-  "lastHeartbeat": "2026-12-19",
+  "lastHeartbeat": "2026-12-20",
   "sources": {
     "hefwonen": {
       "initialized": true,
       "failures": 0
     },
     "ikwilhuren": {
-      "lastFullScan": "2026-12-19",
+      "lastFullScan": "2026-12-20",
       "failures": 0,
       "initialized": true
     },
@@ -8287,7 +8287,7 @@
       "initialized": true
     },
     "ayvens-be": {
-      "failures": 19,
+      "failures": 20,
       "initialized": true,
       "failingSince": "2026-12-16T15:03:29.791Z",
       "alerted": true
@@ -8791,7 +8791,7 @@
   },
   "darija": {
     "introSent": true,
-    "lastDate": "2026-12-19",
+    "lastDate": "2026-12-20",
     "lowWarnedAt": 200
   }
 }
