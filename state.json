@@ -4922,8 +4922,8 @@
     "ikw:9d261470c2f3aeb8b1cb9ca2714cc9f8": {
       "title": "Eengezinswoning Oosterscheldestraat 106",
       "price": 1600,
-      "statusCode": "gereserveerd",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "verhuurd-onder-voorbehoud",
+      "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-12-03T20:15:31.172Z",
       "gone": false
     },
@@ -8265,16 +8265,24 @@
       "statusLabel": "Te huur",
       "firstSeen": "2026-12-19T21:44:25.321Z",
       "gone": false
+    },
+    "deb:175847": {
+      "title": "AUDI 2017 · Q2",
+      "price": 6500,
+      "statusCode": "available",
+      "statusLabel": null,
+      "firstSeen": "2026-12-21T07:53:01.482Z",
+      "gone": false
     }
   },
-  "lastHeartbeat": "2026-12-20",
+  "lastHeartbeat": "2026-12-21",
   "sources": {
     "hefwonen": {
       "initialized": true,
       "failures": 0
     },
     "ikwilhuren": {
-      "lastFullScan": "2026-12-20",
+      "lastFullScan": "2026-12-21",
       "failures": 0,
       "initialized": true
     },
@@ -8287,7 +8295,7 @@
       "initialized": true
     },
     "ayvens-be": {
-      "failures": 24,
+      "failures": 25,
       "initialized": true,
       "failingSince": "2026-12-16T15:03:29.791Z",
       "alerted": true
@@ -8596,7 +8604,6 @@
         "175513": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 4 Airbags(Ok)",
         "175520": "Truck, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 4 Airbags(Ok)",
         "175523": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
-        "175533": "Car, Accident Car, Bodywork damage, Can't drive, Engine (radiator ???), 6 Airbags(2 Ok)",
         "175534": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175538": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine (radiator ???), 6 Airbags(Ok)",
         "175539": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 4 Airbags(Ok)",
@@ -8674,8 +8681,8 @@
         "175829": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 4 Airbags(Ok)",
         "175834": "Car, No bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175839": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
-        "175841": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine (radiator ???), 6 Airbags(Ok)",
         "175844": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "175847": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175848": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 4 Airbags(Ok)",
         "175850": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(3 Ok)",
         "175857": "Car, No bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)"
@@ -8791,7 +8798,7 @@
   },
   "darija": {
     "introSent": true,
-    "lastDate": "2026-12-20",
+    "lastDate": "2026-12-21",
     "lowWarnedAt": 200
   }
 }
