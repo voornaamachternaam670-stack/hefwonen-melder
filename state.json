@@ -1801,7 +1801,8 @@
       "statusCode": "vov",
       "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-10-21T14:20:38.656Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-22T18:51:00.309Z"
     },
     "corpo:27463": {
       "title": "Ruilstraat 4-A",
@@ -2620,12 +2621,11 @@
     },
     "aybe:385647-bmw-x1": {
       "title": "BMW X1",
-      "price": 24990,
+      "price": 23790,
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-10-24T18:27:43.554Z",
-      "gone": true,
-      "goneSince": "2026-12-21T17:34:08.037Z"
+      "gone": false
     },
     "aybe:386594-mercedes-benz-cla": {
       "title": "Mercedes-Benz CLA",
@@ -3839,7 +3839,8 @@
       "statusCode": "Reserved",
       "statusLabel": "Gereserveerd",
       "firstSeen": "2026-10-30T16:16:47.859Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-22T18:51:00.309Z"
     },
     "rent:13235101": {
       "title": "Bergselaan 310 C",
@@ -3874,7 +3875,8 @@
       "statusCode": "vov",
       "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-10-31T06:05:53.833Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-22T18:51:00.309Z"
     },
     "corpo:73037": {
       "title": "Nassauhaven 108",
@@ -5296,12 +5298,11 @@
     },
     "aybe:388295-mercedes-benz-clasb": {
       "title": "Mercedes-Benz CLA SB",
-      "price": 23490,
+      "price": 21890,
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-03T20:15:31.172Z",
-      "gone": true,
-      "goneSince": "2026-12-21T17:34:08.037Z"
+      "gone": false
     },
     "aybe:387127-mercedes-benz-cla": {
       "title": "Mercedes-Benz CLA",
@@ -5989,7 +5990,8 @@
       "statusCode": "available",
       "statusLabel": null,
       "firstSeen": "2026-12-04T09:54:51.742Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-22T18:51:00.309Z"
     },
     "deb:174742": {
       "title": "OPEL 2023 · CORSA GS",
@@ -6469,7 +6471,8 @@
       "statusCode": "available",
       "statusLabel": null,
       "firstSeen": "2026-12-04T09:54:51.742Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-22T18:51:00.309Z"
     },
     "deb:173582": {
       "title": "PEUGEOT 2021 · 308 II SW ACTIVE PAC",
@@ -7422,8 +7425,8 @@
     "aybe:391984-bmw-x1": {
       "title": "BMW X1",
       "price": 21890,
-      "statusCode": "Reserved",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-15T08:23:01.412Z",
       "gone": false
     },
@@ -7647,8 +7650,8 @@
     "aybe:393106-audi-a3sportback": {
       "title": "Audi A3 Sportback",
       "price": 22990,
-      "statusCode": "Coming soon",
-      "statusLabel": "Binnenkort beschikbaar",
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-16T03:51:16.706Z",
       "gone": false
     },
@@ -8287,7 +8290,8 @@
       "statusCode": "available",
       "statusLabel": "Te huur",
       "firstSeen": "2026-12-19T21:44:25.321Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-22T18:51:00.309Z"
     },
     "zww:91281": {
       "title": "Breitnerlaan 26",
@@ -8328,13 +8332,14 @@
       "statusCode": "Coming soon",
       "statusLabel": "Binnenkort beschikbaar",
       "firstSeen": "2026-12-21T17:34:08.037Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-22T18:51:00.309Z"
     },
     "aybe:392292-audi-q3sportback": {
       "title": "Audi Q3 Sportback",
       "price": 24190,
-      "statusCode": "Coming soon",
-      "statusLabel": "Binnenkort beschikbaar",
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-21T17:34:08.037Z",
       "gone": false
     },
@@ -8344,7 +8349,8 @@
       "statusCode": "Reserved",
       "statusLabel": "Gereserveerd",
       "firstSeen": "2026-12-21T17:34:08.037Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-22T18:51:00.309Z"
     },
     "deb:175854": {
       "title": "CITROËN 2023 · C3 III YOU!",
@@ -8418,6 +8424,38 @@
       "statusCode": "available",
       "statusLabel": "Nieuw, Koopgarant",
       "firstSeen": "2026-12-22T11:56:25.306Z",
+      "gone": false
+    },
+    "aybe:392882-mercedes-benz-asedan": {
+      "title": "Mercedes-Benz A Sedan",
+      "price": 20890,
+      "statusCode": "Coming soon",
+      "statusLabel": "Binnenkort beschikbaar",
+      "firstSeen": "2026-12-22T18:51:00.309Z",
+      "gone": false
+    },
+    "aybe:387327-mercedes-benz-clasb": {
+      "title": "Mercedes-Benz CLA SB",
+      "price": 24190,
+      "statusCode": "Coming soon",
+      "statusLabel": "Binnenkort beschikbaar",
+      "firstSeen": "2026-12-22T18:51:00.309Z",
+      "gone": false
+    },
+    "aybe:389544-mercedes-benz-cla": {
+      "title": "Mercedes-Benz CLA",
+      "price": 24990,
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
+      "firstSeen": "2026-12-22T18:51:00.309Z",
+      "gone": false
+    },
+    "aybe:388720-mercedes-benz-clasb": {
+      "title": "Mercedes-Benz CLA SB",
+      "price": 24790,
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
+      "firstSeen": "2026-12-22T18:51:00.309Z",
       "gone": false
     }
   },
@@ -8646,14 +8684,13 @@
         "174662": "Car, Accident Car, Bodywork damage, Can't drive, Engine ???, transmission ???, 4 Airbags(2 Ok)",
         "174674": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
         "174678": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
+        "174681": "Car, Accident Car, Bodywork damage, Can't drive, Engine (oil pan ???), 6 Airbags(5 Ok)",
         "174687": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "174696": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "174715": "Car, Accident Car, Bodywork damage, Can't drive, Engine OK, transmission OK, 6 Airbags(4 Ok)",
         "174742": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(4 Ok)",
         "174772": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(4 Ok)",
         "174821": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
-        "174824": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
-        "174826": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
         "174829": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(2 Ok)",
         "174832": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
         "174847": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
@@ -8744,7 +8781,6 @@
         "175508": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175509": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175511": "Car, No bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
-        "175513": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 4 Airbags(Ok)",
         "175520": "Truck, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 4 Airbags(Ok)",
         "175523": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175534": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
@@ -8799,7 +8835,6 @@
         "175733": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 4 Airbags(Ok)",
         "175734": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175739": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
-        "175742": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175762": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175767": "Car, Accident Car, Bodywork damage, Can't drive, Engine ???, transmission OK, 4 Airbags(2 Ok)",
         "175768": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
@@ -8817,7 +8852,6 @@
         "175815": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175818": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175823": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
-        "175829": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 4 Airbags(Ok)",
         "175839": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175844": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175845": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine (radiator ???), 6 Airbags(Ok)",
