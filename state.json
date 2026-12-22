@@ -8457,6 +8457,46 @@
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-22T18:51:00.309Z",
       "gone": false
+    },
+    "zww:91385": {
+      "title": "Fransen van de Putteplein 13",
+      "price": 770.37,
+      "statusCode": "available",
+      "statusLabel": "Te huur",
+      "firstSeen": "2026-12-22T23:39:28.491Z",
+      "gone": false
+    },
+    "zww:91386": {
+      "title": "Doctor Ottestraat 83",
+      "price": 689.87,
+      "statusCode": "available",
+      "statusLabel": "Te huur",
+      "firstSeen": "2026-12-22T23:39:28.491Z",
+      "gone": false
+    },
+    "zww:91289": {
+      "title": "Van Dishoeckstraat 356",
+      "price": 675.95,
+      "statusCode": "available",
+      "statusLabel": "Te huur",
+      "firstSeen": "2026-12-22T23:39:28.491Z",
+      "gone": false
+    },
+    "zww:91382": {
+      "title": "Vredehoflaan 198",
+      "price": 744.91,
+      "statusCode": "available",
+      "statusLabel": "Te huur",
+      "firstSeen": "2026-12-22T23:39:28.491Z",
+      "gone": false
+    },
+    "zww:91383": {
+      "title": "Vredehoflaan 740",
+      "price": 752.9,
+      "statusCode": "available",
+      "statusLabel": "Te huur",
+      "firstSeen": "2026-12-22T23:39:28.491Z",
+      "gone": false
     }
   },
   "lastHeartbeat": "2026-12-22",
@@ -8966,8 +9006,8 @@
     "3343DE": 14.1
   },
   "fx": {
-    "date": "2026-12-22",
-    "pln": 4.4253
+    "date": "2026-12-23",
+    "pln": 4.4338
   },
   "darija": {
     "introSent": true,
