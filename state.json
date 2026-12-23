@@ -7778,7 +7778,7 @@
       "title": "Plantagestraat 61",
       "price": 375000,
       "statusCode": "available",
-      "statusLabel": "Nieuw, Open huis",
+      "statusLabel": "Nieuw",
       "firstSeen": "2026-12-16T15:03:29.791Z",
       "gone": false
     },
@@ -8309,7 +8309,8 @@
       "statusCode": "available",
       "statusLabel": "Te huur",
       "firstSeen": "2026-12-19T21:44:25.321Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-23T22:16:36.411Z"
     },
     "deb:175847": {
       "title": "AUDI 2017 · Q2",
@@ -8474,7 +8475,8 @@
       "statusCode": "available",
       "statusLabel": "Te huur",
       "firstSeen": "2026-12-22T23:39:28.491Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-23T22:16:36.411Z"
     },
     "zww:91386": {
       "title": "Doctor Ottestraat 83",
@@ -8578,6 +8580,38 @@
       "statusCode": "available",
       "statusLabel": null,
       "firstSeen": "2026-12-23T17:43:47.254Z",
+      "gone": false
+    },
+    "rent:13490419": {
+      "title": "Spoorweghaven 247",
+      "price": 1338,
+      "statusCode": "unavailable",
+      "statusLabel": "Onder optie",
+      "firstSeen": "2026-12-23T22:16:36.411Z",
+      "gone": false
+    },
+    "zww:91392": {
+      "title": "Prins Bernhardstraat 25",
+      "price": 793.52,
+      "statusCode": "available",
+      "statusLabel": "Te huur",
+      "firstSeen": "2026-12-23T22:16:36.411Z",
+      "gone": false
+    },
+    "zww:91393": {
+      "title": "President Rooseveltlaan 125",
+      "price": 783.64,
+      "statusCode": "available",
+      "statusLabel": "Te huur",
+      "firstSeen": "2026-12-23T22:16:36.411Z",
+      "gone": false
+    },
+    "zww:91394": {
+      "title": "Vredehoflaan 380",
+      "price": 959.74,
+      "statusCode": "available",
+      "statusLabel": "Te huur",
+      "firstSeen": "2026-12-23T22:16:36.411Z",
       "gone": false
     }
   },
