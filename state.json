@@ -299,7 +299,8 @@
       "statusCode": "verhuurd",
       "statusLabel": "Verhuurd",
       "firstSeen": "2026-10-20T17:59:06.397Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-23T10:55:00.544Z"
     },
     "ikw:de1ecbea1fa7eed5bf7adcf77aa8aabd": {
       "title": "Eengezinswoning Hofnar 55",
@@ -352,7 +353,8 @@
       "statusCode": "verhuurd",
       "statusLabel": "Verhuurd",
       "firstSeen": "2026-10-20T17:59:06.397Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-23T10:55:00.544Z"
     },
     "ikw:014ec220053408f08bae934f059eea07": {
       "title": "Eengezinswoning Paul Desmondsingel 80",
@@ -453,7 +455,8 @@
       "statusCode": "verhuurd",
       "statusLabel": "Verhuurd",
       "firstSeen": "2026-10-20T17:59:06.397Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-23T10:55:00.544Z"
     },
     "ikw:e77acf671b29fef8ba0140e6f3a274ee": {
       "title": "Appartement Louis Pregerkade 162",
@@ -540,7 +543,8 @@
       "statusCode": "verhuurd",
       "statusLabel": "Verhuurd",
       "firstSeen": "2026-10-20T17:59:06.397Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-23T10:55:00.544Z"
     },
     "ikw:201ba7700a6077a04b4139e66f449eae": {
       "title": "Appartement Jean Monnetring 193",
@@ -841,7 +845,8 @@
       "statusCode": "verhuurd",
       "statusLabel": "Verhuurd",
       "firstSeen": "2026-10-20T17:59:06.397Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-23T10:55:00.544Z"
     },
     "ikw:e36cbce311f86963776a61fb5c328374": {
       "title": "Appartement Van Der Hoevenplein 297",
@@ -1827,7 +1832,8 @@
       "statusCode": "vov",
       "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-10-21T14:20:38.656Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-23T10:55:00.544Z"
     },
     "corpo:67223": {
       "title": "Sint-Maartensdijkstraat 41",
@@ -4721,8 +4727,8 @@
     "ikw:f68d721e998028db3b07ca0ad4a9645b": {
       "title": "Appartement Jufferstraat 11 W",
       "price": 1654,
-      "statusCode": "verhuurd-onder-voorbehoud",
-      "statusLabel": "Verhuurd onder voorbehoud",
+      "statusCode": "verhuurd",
+      "statusLabel": "Verhuurd",
       "firstSeen": "2026-11-17T12:57:22.698Z",
       "gone": false
     },
@@ -4882,8 +4888,8 @@
     "ikw:1e90c88779f80536c160232a90ab4ee9": {
       "title": "Appartement Van Oldenbarneveltplaats 28 K",
       "price": 2100,
-      "statusCode": "verhuurd-onder-voorbehoud",
-      "statusLabel": "Verhuurd onder voorbehoud",
+      "statusCode": "verhuurd",
+      "statusLabel": "Verhuurd",
       "firstSeen": "2026-12-03T20:15:31.172Z",
       "gone": false
     },
@@ -4914,8 +4920,8 @@
     "ikw:ae5552c2d3ade4f5efc5d791396a049a": {
       "title": "Appartement Wagnerstraat 39",
       "price": 1215,
-      "statusCode": "available",
-      "statusLabel": "Te huur",
+      "statusCode": "gereserveerd",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-12-03T20:15:31.172Z",
       "gone": false
     },
@@ -4978,8 +4984,8 @@
     "ikw:78531c5350856f3bbccb7cd08a84367b": {
       "title": "Appartement Mia Van Ijperenplein 137",
       "price": 1524,
-      "statusCode": "available",
-      "statusLabel": "Te huur",
+      "statusCode": "gereserveerd",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-12-03T20:15:31.172Z",
       "gone": false
     },
@@ -5006,7 +5012,8 @@
       "statusCode": "verhuurd",
       "statusLabel": "Verhuurd",
       "firstSeen": "2026-12-03T20:15:31.172Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-23T10:55:00.544Z"
     },
     "ikw:d05b898c9d740eb592a8315a15f5f71b": {
       "title": "Appartement Aristide Briandring 149",
@@ -5153,7 +5160,7 @@
       "title": "Nobelstraat 55-A01",
       "price": 390000,
       "statusCode": "available",
-      "statusLabel": "Nieuw",
+      "statusLabel": "Te koop",
       "firstSeen": "2026-12-03T20:15:31.172Z",
       "gone": false
     },
@@ -6589,7 +6596,7 @@
     },
     "deb:169336": {
       "title": "OPEL 2021 · CROSSLAND X 1.2",
-      "price": 5500,
+      "price": 5700,
       "statusCode": "available",
       "statusLabel": null,
       "firstSeen": "2026-12-04T09:54:51.742Z",
@@ -6597,7 +6604,7 @@
     },
     "deb:169471": {
       "title": "CITROËN 2017 · C3 1.2",
-      "price": 2800,
+      "price": 3200,
       "statusCode": "available",
       "statusLabel": null,
       "firstSeen": "2026-12-04T09:54:51.742Z",
@@ -6613,7 +6620,7 @@
     },
     "deb:168933": {
       "title": "MERCEDES 2021 · CITAN 1.5 D CDI",
-      "price": 5500,
+      "price": 7502,
       "statusCode": "available",
       "statusLabel": null,
       "firstSeen": "2026-12-04T09:54:51.742Z",
@@ -6629,7 +6636,7 @@
     },
     "deb:167687": {
       "title": "OPEL 2021 · VIVARO 1.5",
-      "price": 9000,
+      "price": 11737,
       "statusCode": "available",
       "statusLabel": null,
       "firstSeen": "2026-12-04T09:54:51.742Z",
@@ -6852,8 +6859,8 @@
     "ikw:33e63ba42b177f81dedca384a3725aee": {
       "title": "Appartement 's-gravelandseweg 669",
       "price": 1415,
-      "statusCode": "verhuurd-onder-voorbehoud",
-      "statusLabel": "Verhuurd onder voorbehoud",
+      "statusCode": "verhuurd",
+      "statusLabel": "Verhuurd",
       "firstSeen": "2026-12-07T15:37:13.812Z",
       "gone": false
     },
@@ -7121,8 +7128,8 @@
     "aybe:387518-mercedes-benz-a": {
       "title": "Mercedes-Benz A",
       "price": 23790,
-      "statusCode": "available",
-      "statusLabel": "Beschikbaar",
+      "statusCode": "Reserved",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-12-10T20:11:03.658Z",
       "gone": false
     },
@@ -7189,7 +7196,8 @@
       "statusCode": "available",
       "statusLabel": null,
       "firstSeen": "2026-12-11T10:21:49.870Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-23T10:55:00.544Z"
     },
     "deb:175740": {
       "title": "PEUGEOT 2023 · 308 1.5D III ACTIVE PACK",
@@ -7852,8 +7860,8 @@
     "ikw:7369f7544edd991450d78095f47e3367": {
       "title": "Appartement Laan op Zuid 1286",
       "price": 1800,
-      "statusCode": "gereserveerd",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "verhuurd-onder-voorbehoud",
+      "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-12-17T08:56:25.207Z",
       "gone": false
     },
@@ -8497,16 +8505,24 @@
       "statusLabel": "Te huur",
       "firstSeen": "2026-12-22T23:39:28.491Z",
       "gone": false
+    },
+    "aybe:389374-bmw-2activetourer": {
+      "title": "BMW 2 Active Tourer",
+      "price": 24490,
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
+      "firstSeen": "2026-12-23T10:55:00.544Z",
+      "gone": false
     }
   },
-  "lastHeartbeat": "2026-12-22",
+  "lastHeartbeat": "2026-12-23",
   "sources": {
     "hefwonen": {
       "initialized": true,
       "failures": 0
     },
     "ikwilhuren": {
-      "lastFullScan": "2026-12-22",
+      "lastFullScan": "2026-12-23",
       "failures": 0,
       "initialized": true
     },
@@ -8874,7 +8890,6 @@
         "175732": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175733": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 4 Airbags(Ok)",
         "175734": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
-        "175739": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175762": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175767": "Car, Accident Car, Bodywork damage, Can't drive, Engine ???, transmission OK, 4 Airbags(2 Ok)",
         "175768": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
@@ -9011,7 +9026,7 @@
   },
   "darija": {
     "introSent": true,
-    "lastDate": "2026-12-22",
+    "lastDate": "2026-12-23",
     "lowWarnedAt": 200
   }
 }
