@@ -375,8 +375,8 @@
     "ikw:759467208ab98827987bfbecb37842d1": {
       "title": "Appartement 's-gravelandseweg 927",
       "price": 1002,
-      "statusCode": "available",
-      "statusLabel": "Te huur",
+      "statusCode": "gereserveerd",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-10-20T17:59:06.397Z",
       "gone": false
     },
@@ -948,7 +948,8 @@
       "statusCode": "verhuurd",
       "statusLabel": "Verhuurd",
       "firstSeen": "2026-10-20T17:59:06.397Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-24T09:28:57.223Z"
     },
     "ikw:7f37cbba86c44811ab720e0c3200ff16": {
       "title": "Appartement Samuel Soesmanstraat 116",
@@ -4212,7 +4213,8 @@
       "statusCode": "verhuurd",
       "statusLabel": "Verhuurd",
       "firstSeen": "2026-11-06T15:38:57.074Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-24T09:28:57.223Z"
     },
     "ikw:b60154df93577a727c29de1a969dc73f": {
       "title": "Appartement Samuel Soesmanstraat 74",
@@ -4896,8 +4898,8 @@
     "ikw:c666d8d2367bb932a4ba7ab3c680b8b4": {
       "title": "Appartement Laan op Zuid 1284",
       "price": 1900,
-      "statusCode": "gereserveerd",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "available",
+      "statusLabel": "Te huur",
       "firstSeen": "2026-12-03T20:15:31.172Z",
       "gone": false
     },
@@ -5266,8 +5268,8 @@
     "aybe:388614-mercedes-benz-a": {
       "title": "Mercedes-Benz A",
       "price": 20790,
-      "statusCode": "Reserved",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-03T20:15:31.172Z",
       "gone": false
     },
@@ -7071,8 +7073,8 @@
     "ikw:6cf9adda54d0125b191e004dfb4eefa2": {
       "title": "Appartement Jufferstraat 15 M",
       "price": 1592,
-      "statusCode": "available",
-      "statusLabel": "Te huur",
+      "statusCode": "gereserveerd",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-12-10T04:37:10.282Z",
       "gone": false
     },
@@ -7402,8 +7404,8 @@
     "ikw:838d7df86d7beb3bd93a54233f1a1870": {
       "title": "Appartement 's-gravelandseweg 1021",
       "price": 1214,
-      "statusCode": "verhuurd-onder-voorbehoud",
-      "statusLabel": "Verhuurd onder voorbehoud",
+      "statusCode": "gereserveerd",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-12-15T08:23:01.412Z",
       "gone": false
     },
@@ -8613,16 +8615,48 @@
       "statusLabel": "Te huur",
       "firstSeen": "2026-12-23T22:16:36.411Z",
       "gone": false
+    },
+    "corpo:73098": {
+      "title": "Tijmweg 180",
+      "price": 265000,
+      "statusCode": "available",
+      "statusLabel": "Nieuw",
+      "firstSeen": "2026-12-24T09:28:57.223Z",
+      "gone": false
+    },
+    "corpo:73901": {
+      "title": "Baloeranstraat 201",
+      "price": 306000,
+      "statusCode": "available",
+      "statusLabel": "Nieuw, Koopgarant",
+      "firstSeen": "2026-12-24T09:28:57.223Z",
+      "gone": false
+    },
+    "corpo:73944": {
+      "title": "Baloeranstraat 59",
+      "price": 255000,
+      "statusCode": "available",
+      "statusLabel": "Nieuw, Koopgarant",
+      "firstSeen": "2026-12-24T09:28:57.223Z",
+      "gone": false
+    },
+    "corpo:73946": {
+      "title": "Korhaanstraat 98-C",
+      "price": 212500,
+      "statusCode": "available",
+      "statusLabel": "Nieuw, Koopgarant",
+      "firstSeen": "2026-12-24T09:28:57.223Z",
+      "gone": false
     }
   },
-  "lastHeartbeat": "2026-12-23",
+  "lastHeartbeat": "2026-12-24",
   "sources": {
     "hefwonen": {
       "initialized": true,
       "failures": 0
     },
     "ikwilhuren": {
-      "lastFullScan": "2026-12-23",
+      "lastFullScan": "2026-12-24",
       "failures": 0,
       "initialized": true
     },
@@ -8941,7 +8975,6 @@
         "175534": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175539": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 4 Airbags(Ok)",
         "175545": "Truck, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 4 Airbags(Ok)",
-        "175547": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175552": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175563": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175571": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
@@ -9019,7 +9052,6 @@
         "175896": "Car, Accident Car, Bodywork damage, Can't drive, Engine OK, transmission OK, 6 Airbags(Ok)",
         "175897": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175898": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine OK, transmission OK, 6 Airbags(Ok)",
-        "175899": "Car, Accident Car, Bodywork damage, Can drive (only loading), Engine (radiator ???), 4 Airbags(Ok)",
         "175900": "Car, Accident Car, Bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)",
         "175903": "Car, Secondhand, No bodywork damage, Can drive (by road), Engine OK, transmission OK, 6 Airbags(Ok)"
       },
@@ -9134,7 +9166,7 @@
   },
   "darija": {
     "introSent": true,
-    "lastDate": "2026-12-23",
+    "lastDate": "2026-12-24",
     "lowWarnedAt": 200
   }
 }
