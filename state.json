@@ -255,8 +255,8 @@
     "ikw:a45bd0b8a3c01a40761df93c6a6711b3": {
       "title": "Appartement 's-gravelandseweg 1047",
       "price": 1221,
-      "statusCode": "available",
-      "statusLabel": "Te huur",
+      "statusCode": "gereserveerd",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-10-20T17:59:06.397Z",
       "gone": false
     },
@@ -375,8 +375,8 @@
     "ikw:759467208ab98827987bfbecb37842d1": {
       "title": "Appartement 's-gravelandseweg 927",
       "price": 1002,
-      "statusCode": "gereserveerd",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "available",
+      "statusLabel": "Te huur",
       "firstSeen": "2026-10-20T17:59:06.397Z",
       "gone": false
     },
@@ -3561,7 +3561,8 @@
       "statusCode": "verhuurd",
       "statusLabel": "Verhuurd",
       "firstSeen": "2026-10-27T14:10:31.482Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-25T08:12:36.754Z"
     },
     "ikw:4ea0272aef14af47e520af4d93a22d9b": {
       "title": "Appartement Hoge Filterweg 234",
@@ -3783,8 +3784,8 @@
     "ikw:12d3659b4e599461823cef467f1f6bee": {
       "title": "Eengezinswoning Stokerstraat 11",
       "price": 2150,
-      "statusCode": "verhuurd-onder-voorbehoud",
-      "statusLabel": "Verhuurd onder voorbehoud",
+      "statusCode": "available",
+      "statusLabel": "Te huur",
       "firstSeen": "2026-10-30T09:44:47.036Z",
       "gone": false
     },
@@ -4740,7 +4741,8 @@
       "statusCode": "verhuurd",
       "statusLabel": "Verhuurd",
       "firstSeen": "2026-11-17T12:57:22.698Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-25T08:12:36.754Z"
     },
     "ikw:1907ae6fbbec0ee9059f15dd1c46be67": {
       "title": "Eengezinswoning Lester Youngstraat 12",
@@ -6708,7 +6710,8 @@
       "statusCode": "verhuurd",
       "statusLabel": "Verhuurd",
       "firstSeen": "2026-12-04T18:42:37.816Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-25T08:12:36.754Z"
     },
     "aybe:383976-bmw-2activetourer": {
       "title": "BMW 2 Active Tourer",
@@ -8676,16 +8679,24 @@
       "statusLabel": "Te huur",
       "firstSeen": "2026-12-24T21:38:45.892Z",
       "gone": false
+    },
+    "corpo:74617": {
+      "title": "Baloeranstraat 153",
+      "price": 280500,
+      "statusCode": "available",
+      "statusLabel": "Nieuw, Koopgarant",
+      "firstSeen": "2026-12-25T08:12:36.754Z",
+      "gone": false
     }
   },
-  "lastHeartbeat": "2026-12-24",
+  "lastHeartbeat": "2026-12-25",
   "sources": {
     "hefwonen": {
       "initialized": true,
       "failures": 0
     },
     "ikwilhuren": {
-      "lastFullScan": "2026-12-24",
+      "lastFullScan": "2026-12-25",
       "failures": 0,
       "initialized": true
     },
@@ -9188,7 +9199,8 @@
     "3075RS": 4.4,
     "2611DH": 12.8,
     "2652CP": 8.6,
-    "3343DE": 14.1
+    "3343DE": 14.1,
+    "2742MH": 16.3
   },
   "fx": {
     "date": "2026-12-25",
@@ -9196,7 +9208,7 @@
   },
   "darija": {
     "introSent": true,
-    "lastDate": "2026-12-24",
+    "lastDate": "2026-12-25",
     "lowWarnedAt": 200
   }
 }
