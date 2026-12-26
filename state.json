@@ -7185,8 +7185,8 @@
     "corpo:73806": {
       "title": "Gekroonde Haringpad 12",
       "price": 297500,
-      "statusCode": "available",
-      "statusLabel": "Nieuw, Koopgarant",
+      "statusCode": "vov",
+      "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-12-11T10:21:49.870Z",
       "gone": false
     },
