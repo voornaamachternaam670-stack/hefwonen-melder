@@ -4232,7 +4232,8 @@
       "statusCode": "verhuurd",
       "statusLabel": "Verhuurd",
       "firstSeen": "2026-11-06T15:38:57.074Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-26T07:00:13.976Z"
     },
     "ikw:3e54241493e0a980ba2b5421cddbff1c": {
       "title": "Appartement Louis Pregerkade 24",
@@ -4999,7 +5000,8 @@
       "statusCode": "verhuurd",
       "statusLabel": "Verhuurd",
       "firstSeen": "2026-12-03T20:15:31.172Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-26T07:00:13.976Z"
     },
     "ikw:cabf9205af14703eb3c0b0d401f94079": {
       "title": "Appartement 's-gravelandseweg 733",
@@ -8690,14 +8692,14 @@
       "gone": false
     }
   },
-  "lastHeartbeat": "2026-12-25",
+  "lastHeartbeat": "2026-12-26",
   "sources": {
     "hefwonen": {
       "initialized": true,
       "failures": 0
     },
     "ikwilhuren": {
-      "lastFullScan": "2026-12-25",
+      "lastFullScan": "2026-12-26",
       "failures": 0,
       "initialized": true
     },
@@ -9209,7 +9211,7 @@
   },
   "darija": {
     "introSent": true,
-    "lastDate": "2026-12-25",
+    "lastDate": "2026-12-26",
     "lowWarnedAt": 200
   }
 }
