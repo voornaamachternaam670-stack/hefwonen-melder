@@ -8504,7 +8504,8 @@
       "statusCode": "available",
       "statusLabel": "Te huur",
       "firstSeen": "2026-12-22T23:39:28.491Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-26T18:48:07.769Z"
     },
     "zww:91382": {
       "title": "Vredehoflaan 198",
