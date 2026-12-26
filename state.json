@@ -8691,6 +8691,14 @@
       "statusLabel": "Nieuw, Koopgarant",
       "firstSeen": "2026-12-25T08:12:36.754Z",
       "gone": false
+    },
+    "rent:13504987": {
+      "title": "Marrewijklaan 27",
+      "price": 1161,
+      "statusCode": "unavailable",
+      "statusLabel": "Onder optie",
+      "firstSeen": "2026-12-26T22:29:30.178Z",
+      "gone": false
     }
   },
   "lastHeartbeat": "2026-12-26",
