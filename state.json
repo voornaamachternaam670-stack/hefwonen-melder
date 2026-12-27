@@ -8513,7 +8513,8 @@
       "statusCode": "available",
       "statusLabel": "Te huur",
       "firstSeen": "2026-12-22T23:39:28.491Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-27T19:39:59.373Z"
     },
     "zww:91383": {
       "title": "Vredehoflaan 740",
@@ -8521,7 +8522,8 @@
       "statusCode": "available",
       "statusLabel": "Te huur",
       "firstSeen": "2026-12-22T23:39:28.491Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-27T19:39:59.373Z"
     },
     "aybe:389374-bmw-2activetourer": {
       "title": "BMW 2 Active Tourer",
@@ -8610,7 +8612,8 @@
       "statusCode": "available",
       "statusLabel": "Te huur",
       "firstSeen": "2026-12-23T22:16:36.411Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-27T19:39:59.373Z"
     },
     "zww:91393": {
       "title": "President Rooseveltlaan 125",
@@ -8618,7 +8621,8 @@
       "statusCode": "available",
       "statusLabel": "Te huur",
       "firstSeen": "2026-12-23T22:16:36.411Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-27T19:39:59.373Z"
     },
     "zww:91394": {
       "title": "Vredehoflaan 380",
@@ -8626,7 +8630,8 @@
       "statusCode": "available",
       "statusLabel": "Te huur",
       "firstSeen": "2026-12-23T22:16:36.411Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-27T19:39:59.373Z"
     },
     "corpo:73098": {
       "title": "Tijmweg 180",
@@ -8682,7 +8687,8 @@
       "statusCode": "available",
       "statusLabel": "Te huur",
       "firstSeen": "2026-12-24T21:38:45.892Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-27T19:39:59.373Z"
     },
     "corpo:74617": {
       "title": "Baloeranstraat 153",
