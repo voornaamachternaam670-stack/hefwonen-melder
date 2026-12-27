@@ -8701,14 +8701,14 @@
       "gone": false
     }
   },
-  "lastHeartbeat": "2026-12-26",
+  "lastHeartbeat": "2026-12-27",
   "sources": {
     "hefwonen": {
       "initialized": true,
       "failures": 0
     },
     "ikwilhuren": {
-      "lastFullScan": "2026-12-26",
+      "lastFullScan": "2026-12-27",
       "failures": 0,
       "initialized": true
     },
@@ -9220,7 +9220,7 @@
   },
   "darija": {
     "introSent": true,
-    "lastDate": "2026-12-26",
+    "lastDate": "2026-12-27",
     "lowWarnedAt": 200
   }
 }
