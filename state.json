@@ -692,8 +692,8 @@
     "ikw:9fee49e04f9a7fbf9c75fab995d50b9f": {
       "title": "Appartement Laan op Zuid 1218",
       "price": 1900,
-      "statusCode": "verhuurd-onder-voorbehoud",
-      "statusLabel": "Verhuurd onder voorbehoud",
+      "statusCode": "verhuurd",
+      "statusLabel": "Verhuurd",
       "firstSeen": "2026-10-20T17:59:06.397Z",
       "gone": false
     },
@@ -2629,8 +2629,8 @@
     "aybe:385647-bmw-x1": {
       "title": "BMW X1",
       "price": 23790,
-      "statusCode": "available",
-      "statusLabel": "Beschikbaar",
+      "statusCode": "Reserved",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-10-24T18:27:43.554Z",
       "gone": false
     },
@@ -5280,8 +5280,8 @@
     "aybe:368201-mercedes-benz-glb": {
       "title": "Mercedes-Benz GLB",
       "price": 22790,
-      "statusCode": "available",
-      "statusLabel": "Beschikbaar",
+      "statusCode": "Reserved",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-12-03T20:15:31.172Z",
       "gone": false
     },
@@ -6959,8 +6959,8 @@
     "aypl:2747456-pl-volkswagen-passat": {
       "title": "Volkswagen Passat",
       "price": 85899,
-      "statusCode": "Reserved",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-09T01:39:12.713Z",
       "gone": false
     },
@@ -7078,8 +7078,8 @@
     "ikw:6cf9adda54d0125b191e004dfb4eefa2": {
       "title": "Appartement Jufferstraat 15 M",
       "price": 1592,
-      "statusCode": "gereserveerd",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "verhuurd-onder-voorbehoud",
+      "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-12-10T04:37:10.282Z",
       "gone": false
     },
@@ -7668,8 +7668,8 @@
     "aybe:393106-audi-a3sportback": {
       "title": "Audi A3 Sportback",
       "price": 22990,
-      "statusCode": "Reserved",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-16T03:51:16.706Z",
       "gone": false
     },
@@ -8707,14 +8707,14 @@
       "gone": false
     }
   },
-  "lastHeartbeat": "2026-12-27",
+  "lastHeartbeat": "2026-12-28",
   "sources": {
     "hefwonen": {
       "initialized": true,
       "failures": 0
     },
     "ikwilhuren": {
-      "lastFullScan": "2026-12-27",
+      "lastFullScan": "2026-12-28",
       "failures": 0,
       "initialized": true
     },
@@ -9226,7 +9226,7 @@
   },
   "darija": {
     "introSent": true,
-    "lastDate": "2026-12-27",
+    "lastDate": "2026-12-28",
     "lowWarnedAt": 200
   }
 }
