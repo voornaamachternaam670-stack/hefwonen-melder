@@ -1099,7 +1099,8 @@
       "statusCode": "available",
       "statusLabel": "Nieuw in verkoop",
       "firstSeen": "2026-10-20T17:59:06.397Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-28T21:21:09.714Z"
     },
     "zww:90492": {
       "title": "Sterkenburg 4",
@@ -1525,8 +1526,8 @@
     "corpo:66739": {
       "title": "Drinkwaterweg 162",
       "price": 315000,
-      "statusCode": "available",
-      "statusLabel": "Te koop",
+      "statusCode": "vov",
+      "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-10-21T14:20:38.656Z",
       "gone": false
     },
@@ -2632,7 +2633,8 @@
       "statusCode": "Reserved",
       "statusLabel": "Gereserveerd",
       "firstSeen": "2026-10-24T18:27:43.554Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-28T21:21:09.714Z"
     },
     "aybe:386594-mercedes-benz-cla": {
       "title": "Mercedes-Benz CLA",
@@ -4811,7 +4813,8 @@
       "statusCode": "unavailable",
       "statusLabel": "Onder optie",
       "firstSeen": "2026-12-03T20:15:31.172Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-28T21:21:09.714Z"
     },
     "rent:13383820": {
       "title": "Borgesiusstraat 12",
@@ -5101,8 +5104,8 @@
     "corpo:74265": {
       "title": "Renkumhof 54",
       "price": 320000,
-      "statusCode": "available",
-      "statusLabel": "Te koop",
+      "statusCode": "vov",
+      "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-12-03T20:15:31.172Z",
       "gone": false
     },
@@ -5283,7 +5286,8 @@
       "statusCode": "Reserved",
       "statusLabel": "Gereserveerd",
       "firstSeen": "2026-12-03T20:15:31.172Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-28T21:21:09.714Z"
     },
     "aybe:389353-volkswagen-golf": {
       "title": "Volkswagen Golf",
@@ -6837,7 +6841,8 @@
       "statusCode": "available",
       "statusLabel": "Nieuw in verkoop",
       "firstSeen": "2026-12-05T01:24:56.880Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-28T21:21:09.714Z"
     },
     "aypl:2881556-pl-mercedes-benz-clacoupe": {
       "title": "Mercedes-Benz Cla Coupe",
@@ -7140,7 +7145,8 @@
       "statusCode": "Reserved",
       "statusLabel": "Gereserveerd",
       "firstSeen": "2026-12-10T20:11:03.658Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-28T21:21:09.714Z"
     },
     "aybe:391186-audi-a3sportback": {
       "title": "Audi A3 Sportback",
@@ -8451,16 +8457,16 @@
     "aybe:392882-mercedes-benz-asedan": {
       "title": "Mercedes-Benz A Sedan",
       "price": 20890,
-      "statusCode": "Coming soon",
-      "statusLabel": "Binnenkort beschikbaar",
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-22T18:51:00.309Z",
       "gone": false
     },
     "aybe:387327-mercedes-benz-clasb": {
       "title": "Mercedes-Benz CLA SB",
       "price": 24190,
-      "statusCode": "Coming soon",
-      "statusLabel": "Binnenkort beschikbaar",
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-22T18:51:00.309Z",
       "gone": false
     },
@@ -8544,8 +8550,8 @@
     "aybe:393163-volkswagen-arteon": {
       "title": "Volkswagen Arteon",
       "price": 24990,
-      "statusCode": "Coming soon",
-      "statusLabel": "Binnenkort beschikbaar",
+      "statusCode": "Reserved",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-12-23T17:43:47.254Z",
       "gone": false
     },
@@ -8704,6 +8710,54 @@
       "statusCode": "unavailable",
       "statusLabel": "Onder optie",
       "firstSeen": "2026-12-26T22:29:30.178Z",
+      "gone": false
+    },
+    "rent:13514053": {
+      "title": "Jan Evertsenplaats 69",
+      "price": 1354,
+      "statusCode": "unavailable",
+      "statusLabel": "Onder optie",
+      "firstSeen": "2026-12-28T21:21:09.714Z",
+      "gone": false
+    },
+    "ikw:bd0fb033a9f8fb692d27a79d862dc5e7": {
+      "title": "Appartement Laan Op Zuid 1485",
+      "price": 1294,
+      "statusCode": "available",
+      "statusLabel": "Te huur",
+      "firstSeen": "2026-12-28T21:21:09.714Z",
+      "gone": false
+    },
+    "ikw:a02be49cb565b86c369c4b2587180e47": {
+      "title": "Appartement Mia Van Ijperenplein 241",
+      "price": 2120,
+      "statusCode": "available",
+      "statusLabel": "Te huur",
+      "firstSeen": "2026-12-28T21:21:09.714Z",
+      "gone": false
+    },
+    "zww:91415": {
+      "title": "Van Dishoeckstraat 224",
+      "price": 664.46,
+      "statusCode": "available",
+      "statusLabel": "Te huur",
+      "firstSeen": "2026-12-28T21:21:09.714Z",
+      "gone": false
+    },
+    "aybe:392220-bmw-1": {
+      "title": "BMW 1",
+      "price": 17590,
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
+      "firstSeen": "2026-12-28T21:21:09.714Z",
+      "gone": false
+    },
+    "aybe:388700-bmw-2grancoupe": {
+      "title": "BMW 2 Gran Coup&eacute;",
+      "price": 19690,
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
+      "firstSeen": "2026-12-28T21:21:09.714Z",
       "gone": false
     }
   },
