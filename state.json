@@ -1091,7 +1091,8 @@
       "statusCode": "available",
       "statusLabel": "In koopprijs verlaagd",
       "firstSeen": "2026-10-20T17:59:06.397Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-29T19:50:50.330Z"
     },
     "zww:90213": {
       "title": "Van Hogendorpweg 64",
@@ -1736,7 +1737,8 @@
       "statusCode": "vov",
       "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-10-21T14:20:38.656Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-29T19:50:50.330Z"
     },
     "corpo:72118": {
       "title": "Nachtegaalplein 20-B",
@@ -2649,8 +2651,8 @@
     "aybe:386697-audi-a3sedan": {
       "title": "Audi A3 Sedan",
       "price": 20890,
-      "statusCode": "Reserved",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
       "firstSeen": "2026-10-24T18:27:43.554Z",
       "gone": false
     },
@@ -4373,9 +4375,9 @@
     },
     "aypl:2777075-pl-audi-a4": {
       "title": "Audi A4",
-      "price": 77899,
-      "statusCode": "available",
-      "statusLabel": "Beschikbaar",
+      "price": 75899,
+      "statusCode": "Reserved",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-11-09T20:10:48.102Z",
       "gone": false
     },
@@ -4389,7 +4391,7 @@
     },
     "aypl:2668886-pl-volkswagen-arteon": {
       "title": "Volkswagen Arteon",
-      "price": 107899,
+      "price": 104899,
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-11-09T20:10:48.102Z",
@@ -4614,7 +4616,7 @@
     },
     "aypl:2574030-pl-volkswagen-tiguan": {
       "title": "Volkswagen Tiguan",
-      "price": 88899,
+      "price": 84899,
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-11-13T17:37:54.489Z",
@@ -4727,7 +4729,7 @@
     },
     "aypl:2881710-pl-audi-a4": {
       "title": "Audi A4",
-      "price": 95899,
+      "price": 89899,
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-11-16T21:14:17.450Z",
@@ -4799,7 +4801,8 @@
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-03T20:15:31.172Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-29T19:50:50.330Z"
     },
     "rent:13362455": {
       "title": "Briggemandreef 238",
@@ -5296,8 +5299,8 @@
     "aybe:389353-volkswagen-golf": {
       "title": "Volkswagen Golf",
       "price": 17990,
-      "statusCode": "available",
-      "statusLabel": "Beschikbaar",
+      "statusCode": "Reserved",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-12-03T20:15:31.172Z",
       "gone": false
     },
@@ -5328,8 +5331,8 @@
     "aybe:387127-mercedes-benz-cla": {
       "title": "Mercedes-Benz CLA",
       "price": 23890,
-      "statusCode": "Reserved",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-03T20:15:31.172Z",
       "gone": false
     },
@@ -5344,7 +5347,7 @@
     },
     "aypl:2896545-pl-audi-a3": {
       "title": "Audi A3",
-      "price": 104899,
+      "price": 98899,
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-03T20:15:31.172Z",
@@ -5352,7 +5355,7 @@
     },
     "aypl:2800001-pl-volkswagen-t-roc": {
       "title": "Volkswagen T-Roc",
-      "price": 74899,
+      "price": 69899,
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-03T20:15:31.172Z",
@@ -5385,7 +5388,7 @@
     },
     "aypl:2542183-pl-volkswagen-passat": {
       "title": "Volkswagen Passat",
-      "price": 72899,
+      "price": 69899,
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-03T20:15:31.172Z",
@@ -5394,14 +5397,14 @@
     "aypl:3142652-pl-volkswagen-touran": {
       "title": "Volkswagen Touran",
       "price": 89899,
-      "statusCode": "Reserved",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-03T20:15:31.172Z",
       "gone": false
     },
     "aypl:3090056-pl-audi-q3": {
       "title": "Audi Q3",
-      "price": 85899,
+      "price": 82899,
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-03T20:15:31.172Z",
@@ -5409,7 +5412,7 @@
     },
     "aypl:2514555-pl-bmw-3series": {
       "title": "BMW 3 Series",
-      "price": 95899,
+      "price": 89899,
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-03T20:15:31.172Z",
@@ -5425,7 +5428,7 @@
     },
     "aypl:2592799-pl-audi-a3": {
       "title": "Audi A3 Sportback",
-      "price": 77899,
+      "price": 73899,
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-03T20:15:31.172Z",
@@ -5460,7 +5463,7 @@
     },
     "aypl:2731422-pl-volkswagen-tiguan": {
       "title": "Volkswagen Tiguan",
-      "price": 100899,
+      "price": 96899,
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-03T20:15:31.172Z",
@@ -6733,7 +6736,7 @@
     },
     "aypl:3170705-pl-audi-q3": {
       "title": "Audi Q3",
-      "price": 89899,
+      "price": 84899,
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-04T18:42:37.816Z",
@@ -6774,7 +6777,7 @@
     },
     "aypl:2450927-pl-audi-q3": {
       "title": "Audi Q3",
-      "price": 99899,
+      "price": 94899,
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-04T18:42:37.816Z",
@@ -6790,9 +6793,9 @@
     },
     "aypl:2407291-pl-audi-a3": {
       "title": "Audi A3",
-      "price": 95899,
-      "statusCode": "available",
-      "statusLabel": "Beschikbaar",
+      "price": 91899,
+      "statusCode": "Reserved",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-12-04T18:42:37.816Z",
       "gone": false
     },
@@ -6967,7 +6970,7 @@
     },
     "aypl:2747456-pl-volkswagen-passat": {
       "title": "Volkswagen Passat",
-      "price": 85899,
+      "price": 81899,
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-09T01:39:12.713Z",
@@ -7055,7 +7058,7 @@
       "title": "Spiegelnisserkade 13",
       "price": 350000,
       "statusCode": "available",
-      "statusLabel": "Nieuw",
+      "statusLabel": "Te koop",
       "firstSeen": "2026-12-09T13:39:19.439Z",
       "gone": false
     },
@@ -7138,8 +7141,8 @@
     "aybe:392001-audi-a3sportback": {
       "title": "Audi A3 Sportback",
       "price": 24290,
-      "statusCode": "Reserved",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-10T20:11:03.658Z",
       "gone": false
     },
@@ -7174,7 +7177,8 @@
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-10T20:11:03.658Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-29T19:50:50.330Z"
     },
     "ikw:d771eb2825f8b2d4e179b3a7b6670b1f": {
       "title": "Appartement Huidenclubplein 76",
@@ -7312,7 +7316,7 @@
     },
     "aypl:3137422-pl-volkswagen-passat": {
       "title": "Volkswagen Passat",
-      "price": 83899,
+      "price": 79899,
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-12T03:36:15.343Z",
@@ -7439,7 +7443,8 @@
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-15T08:23:01.412Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-29T19:50:50.330Z"
     },
     "aybe:385641-volkswagen-passatvariant": {
       "title": "Volkswagen Passat Variant",
@@ -7461,8 +7466,8 @@
     "aybe:385055-volkswagen-golf": {
       "title": "Volkswagen Golf",
       "price": 24990,
-      "statusCode": "Reserved",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-15T08:23:01.412Z",
       "gone": false
     },
@@ -7726,7 +7731,7 @@
     },
     "aypl:2832993-pl-audi-a4": {
       "title": "Audi A4",
-      "price": 82899,
+      "price": 77899,
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-16T03:51:16.706Z",
@@ -7734,7 +7739,7 @@
     },
     "aypl:3002139-pl-bmw-x1": {
       "title": "BMW X1",
-      "price": 109899,
+      "price": 105899,
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-16T03:51:16.706Z",
@@ -7971,14 +7976,14 @@
     "aypl:3002002-pl-bmw-x1": {
       "title": "BMW X1",
       "price": 104899,
-      "statusCode": "Coming soon",
-      "statusLabel": "Binnenkort beschikbaar",
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-17T15:39:13.379Z",
       "gone": false
     },
     "aypl:3002115-pl-bmw-x1": {
       "title": "BMW X1",
-      "price": 109899,
+      "price": 105899,
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-17T15:39:13.379Z",
@@ -8011,8 +8016,8 @@
     "aypl:2919976-pl-bmw-3series": {
       "title": "BMW 3 Series",
       "price": 108899,
-      "statusCode": "available",
-      "statusLabel": "Beschikbaar",
+      "statusCode": "Reserved",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-12-17T19:58:24.004Z",
       "gone": false
     },
@@ -8546,8 +8551,8 @@
     "aybe:372633-bmw-x1": {
       "title": "BMW X1",
       "price": 23990,
-      "statusCode": "Coming soon",
-      "statusLabel": "Binnenkort beschikbaar",
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-23T17:43:47.254Z",
       "gone": false
     },
@@ -8557,7 +8562,8 @@
       "statusCode": "Reserved",
       "statusLabel": "Gereserveerd",
       "firstSeen": "2026-12-23T17:43:47.254Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-29T19:50:50.330Z"
     },
     "deb:175903": {
       "title": "SEAT 2024 · IBIZA 1.0",
@@ -8746,7 +8752,8 @@
       "statusCode": "available",
       "statusLabel": "Te huur",
       "firstSeen": "2026-12-28T21:21:09.714Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-29T19:50:50.330Z"
     },
     "aybe:392220-bmw-1": {
       "title": "BMW 1",
@@ -8754,7 +8761,8 @@
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-28T21:21:09.714Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-29T19:50:50.330Z"
     },
     "aybe:388700-bmw-2grancoupe": {
       "title": "BMW 2 Gran Coup&eacute;",
@@ -8770,6 +8778,94 @@
       "statusCode": "available",
       "statusLabel": "Nieuw",
       "firstSeen": "2026-12-29T11:59:31.174Z",
+      "gone": false
+    },
+    "rent:13517407": {
+      "title": "Putselaan 164 B",
+      "price": 985,
+      "statusCode": "unavailable",
+      "statusLabel": "Onder optie",
+      "firstSeen": "2026-12-29T19:50:50.330Z",
+      "gone": false
+    },
+    "rent:13518617": {
+      "title": "Viskaarweg 132",
+      "price": 1102,
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
+      "firstSeen": "2026-12-29T19:50:50.330Z",
+      "gone": false
+    },
+    "rent:13518618": {
+      "title": "Viskaarweg 125",
+      "price": 1285,
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
+      "firstSeen": "2026-12-29T19:50:50.330Z",
+      "gone": false
+    },
+    "zww:91418": {
+      "title": "Vincent van Goghlaan 255",
+      "price": 618.51,
+      "statusCode": "available",
+      "statusLabel": "Te huur",
+      "firstSeen": "2026-12-29T19:50:50.330Z",
+      "gone": false
+    },
+    "aybe:393405-mercedes-benz-a": {
+      "title": "Mercedes-Benz A",
+      "price": 21990,
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
+      "firstSeen": "2026-12-29T19:50:50.330Z",
+      "gone": false
+    },
+    "aypl:2840828-pl-audi-a3": {
+      "title": "Audi A3",
+      "price": 79899,
+      "statusCode": "Coming soon",
+      "statusLabel": "Binnenkort beschikbaar",
+      "firstSeen": "2026-12-29T19:50:50.330Z",
+      "gone": false
+    },
+    "aypl:2769374-pl-volkswagen-sharan": {
+      "title": "Volkswagen Sharan",
+      "price": 108899,
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
+      "firstSeen": "2026-12-29T19:50:50.330Z",
+      "gone": false
+    },
+    "aypl:2991910-pl-mercedes-benz-c-class": {
+      "title": "Mercedes-Benz C-Class",
+      "price": 109899,
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
+      "firstSeen": "2026-12-29T19:50:50.330Z",
+      "gone": false
+    },
+    "aypl:3002040-pl-bmw-x1": {
+      "title": "BMW X1",
+      "price": 104899,
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
+      "firstSeen": "2026-12-29T19:50:50.330Z",
+      "gone": false
+    },
+    "aypl:3024546-pl-bmw-x1": {
+      "title": "BMW X1",
+      "price": 105899,
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
+      "firstSeen": "2026-12-29T19:50:50.330Z",
+      "gone": false
+    },
+    "aypl:2644965-pl-volkswagen-tiguan": {
+      "title": "Volkswagen Tiguan",
+      "price": 108899,
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
+      "firstSeen": "2026-12-29T19:50:50.330Z",
       "gone": false
     }
   },
@@ -9284,7 +9380,8 @@
     "2611DH": 12.8,
     "2652CP": 8.6,
     "3343DE": 14.1,
-    "2742MH": 16.3
+    "2742MH": 16.3,
+    "2743JB": 16.2
   },
   "fx": {
     "date": "2026-12-29",
