@@ -255,8 +255,8 @@
     "ikw:a45bd0b8a3c01a40761df93c6a6711b3": {
       "title": "Appartement 's-gravelandseweg 1047",
       "price": 1221,
-      "statusCode": "gereserveerd",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "verhuurd-onder-voorbehoud",
+      "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-10-20T17:59:06.397Z",
       "gone": false
     },
@@ -375,8 +375,8 @@
     "ikw:759467208ab98827987bfbecb37842d1": {
       "title": "Appartement 's-gravelandseweg 927",
       "price": 1002,
-      "statusCode": "available",
-      "statusLabel": "Te huur",
+      "statusCode": "verhuurd-onder-voorbehoud",
+      "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-10-20T17:59:06.397Z",
       "gone": false
     },
@@ -798,8 +798,8 @@
     "ikw:29d6b38133f8e88a9d8aa2c1060cdc68": {
       "title": "Appartement Samuel Soesmanstraat 102",
       "price": 1564,
-      "statusCode": "verhuurd-onder-voorbehoud",
-      "statusLabel": "Verhuurd onder voorbehoud",
+      "statusCode": "verhuurd",
+      "statusLabel": "Verhuurd",
       "firstSeen": "2026-10-20T17:59:06.397Z",
       "gone": false
     },
@@ -1217,7 +1217,8 @@
       "statusCode": "vov",
       "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-10-21T14:20:38.656Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-29T11:59:31.174Z"
     },
     "corpo:72425": {
       "title": "Millingenhof 292",
@@ -1676,7 +1677,8 @@
       "statusCode": "vov",
       "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-10-21T14:20:38.656Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-29T11:59:31.174Z"
     },
     "corpo:66426": {
       "title": "Kopenhagenstraat 83",
@@ -3657,7 +3659,8 @@
       "statusCode": "verhuurd",
       "statusLabel": "Verhuurd",
       "firstSeen": "2026-10-28T16:45:20.882Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-29T11:59:31.174Z"
     },
     "aybe:388611-mercedes-benz-glb": {
       "title": "Mercedes-Benz GLB",
@@ -3786,8 +3789,8 @@
     "ikw:12d3659b4e599461823cef467f1f6bee": {
       "title": "Eengezinswoning Stokerstraat 11",
       "price": 2150,
-      "statusCode": "available",
-      "statusLabel": "Te huur",
+      "statusCode": "verhuurd-onder-voorbehoud",
+      "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-10-30T09:44:47.036Z",
       "gone": false
     },
@@ -4013,8 +4016,8 @@
     "ikw:04c0d0cb53cd61878f4b849865509e63": {
       "title": "Appartement Nico Koomanskade 639",
       "price": 1350,
-      "statusCode": "gereserveerd",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "verhuurd-onder-voorbehoud",
+      "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-11-04T11:05:59.474Z",
       "gone": false
     },
@@ -4302,8 +4305,8 @@
     "aypl:2807183-pl-audi-a3": {
       "title": "Audi A3 Sportback",
       "price": 78899,
-      "statusCode": "Reserved",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
       "firstSeen": "2026-11-06T21:04:16.360Z",
       "gone": false
     },
@@ -4665,8 +4668,8 @@
     "ikw:eebe20fe3af782869efa6d2410c4f7f8": {
       "title": "Appartement Sicilieboulevard 680",
       "price": 1575,
-      "statusCode": "verhuurd-onder-voorbehoud",
-      "statusLabel": "Verhuurd onder voorbehoud",
+      "statusCode": "verhuurd",
+      "statusLabel": "Verhuurd",
       "firstSeen": "2026-11-16T21:14:17.450Z",
       "gone": false
     },
@@ -4872,16 +4875,16 @@
     "ikw:8497b15001f83a0da62d2ebfdd964b32": {
       "title": "Appartement Laan Op Zuid 1463",
       "price": 1690,
-      "statusCode": "gereserveerd",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "available",
+      "statusLabel": "Te huur",
       "firstSeen": "2026-12-03T20:15:31.172Z",
       "gone": false
     },
     "ikw:1282babb69ada9e15308db8a6dce239e": {
       "title": "Appartement Huidenclubplein 4 B",
       "price": 1326,
-      "statusCode": "verhuurd-onder-voorbehoud",
-      "statusLabel": "Verhuurd onder voorbehoud",
+      "statusCode": "verhuurd",
+      "statusLabel": "Verhuurd",
       "firstSeen": "2026-12-03T20:15:31.172Z",
       "gone": false
     },
@@ -4955,7 +4958,8 @@
       "statusCode": "verhuurd",
       "statusLabel": "Verhuurd",
       "firstSeen": "2026-12-03T20:15:31.172Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-29T11:59:31.174Z"
     },
     "ikw:6e62a6244ff15a2d04611908d347e7f6": {
       "title": "Appartement Baanweg 13 E",
@@ -4984,16 +4988,16 @@
     "ikw:ea0e69d375c611337892108558e83b00": {
       "title": "Appartement Van Oldenbarneveltplaats 26 G",
       "price": 1890,
-      "statusCode": "gereserveerd",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "available",
+      "statusLabel": "Te huur",
       "firstSeen": "2026-12-03T20:15:31.172Z",
       "gone": false
     },
     "ikw:78531c5350856f3bbccb7cd08a84367b": {
       "title": "Appartement Mia Van Ijperenplein 137",
       "price": 1524,
-      "statusCode": "gereserveerd",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "verhuurd-onder-voorbehoud",
+      "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-12-03T20:15:31.172Z",
       "gone": false
     },
@@ -5324,8 +5328,8 @@
     "aybe:387127-mercedes-benz-cla": {
       "title": "Mercedes-Benz CLA",
       "price": 23890,
-      "statusCode": "available",
-      "statusLabel": "Beschikbaar",
+      "statusCode": "Reserved",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-12-03T20:15:31.172Z",
       "gone": false
     },
@@ -7043,7 +7047,7 @@
       "title": "Beeningerstraat 28-C",
       "price": 277500,
       "statusCode": "available",
-      "statusLabel": "Nieuw",
+      "statusLabel": "Te koop",
       "firstSeen": "2026-12-09T13:39:19.439Z",
       "gone": false
     },
@@ -7083,8 +7087,8 @@
     "ikw:6cf9adda54d0125b191e004dfb4eefa2": {
       "title": "Appartement Jufferstraat 15 M",
       "price": 1592,
-      "statusCode": "verhuurd-onder-voorbehoud",
-      "statusLabel": "Verhuurd onder voorbehoud",
+      "statusCode": "gereserveerd",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-12-10T04:37:10.282Z",
       "gone": false
     },
@@ -8465,8 +8469,8 @@
     "aybe:387327-mercedes-benz-clasb": {
       "title": "Mercedes-Benz CLA SB",
       "price": 24190,
-      "statusCode": "available",
-      "statusLabel": "Beschikbaar",
+      "statusCode": "Reserved",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-12-22T18:51:00.309Z",
       "gone": false
     },
@@ -8759,16 +8763,24 @@
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-28T21:21:09.714Z",
       "gone": false
+    },
+    "corpo:74641": {
+      "title": "Hockeystraat 10",
+      "price": 280000,
+      "statusCode": "available",
+      "statusLabel": "Nieuw",
+      "firstSeen": "2026-12-29T11:59:31.174Z",
+      "gone": false
     }
   },
-  "lastHeartbeat": "2026-12-28",
+  "lastHeartbeat": "2026-12-29",
   "sources": {
     "hefwonen": {
       "initialized": true,
       "failures": 0
     },
     "ikwilhuren": {
-      "lastFullScan": "2026-12-28",
+      "lastFullScan": "2026-12-29",
       "failures": 0,
       "initialized": true
     },
@@ -9280,7 +9292,7 @@
   },
   "darija": {
     "introSent": true,
-    "lastDate": "2026-12-28",
+    "lastDate": "2026-12-29",
     "lowWarnedAt": 200
   }
 }
