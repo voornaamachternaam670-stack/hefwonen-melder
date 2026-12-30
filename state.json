@@ -8791,8 +8791,8 @@
     "rent:13518617": {
       "title": "Viskaarweg 132",
       "price": 1102,
-      "statusCode": "available",
-      "statusLabel": "Beschikbaar",
+      "statusCode": "unavailable",
+      "statusLabel": "Onder optie",
       "firstSeen": "2026-12-29T19:50:50.330Z",
       "gone": false
     },
@@ -9384,8 +9384,8 @@
     "2743JB": 16.2
   },
   "fx": {
-    "date": "2026-12-29",
-    "pln": 4.443
+    "date": "2026-12-30",
+    "pln": 4.435
   },
   "darija": {
     "introSent": true,
