@@ -375,8 +375,8 @@
     "ikw:759467208ab98827987bfbecb37842d1": {
       "title": "Appartement 's-gravelandseweg 927",
       "price": 1002,
-      "statusCode": "verhuurd-onder-voorbehoud",
-      "statusLabel": "Verhuurd onder voorbehoud",
+      "statusCode": "available",
+      "statusLabel": "Te huur",
       "firstSeen": "2026-10-20T17:59:06.397Z",
       "gone": false
     },
@@ -532,8 +532,8 @@
     "ikw:08404de4bd656348347581e28436c1a9": {
       "title": "Eengezinswoning Oosterscheldestraat 138",
       "price": 1600,
-      "statusCode": "verhuurd-onder-voorbehoud",
-      "statusLabel": "Verhuurd onder voorbehoud",
+      "statusCode": "gereserveerd",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-10-20T17:59:06.397Z",
       "gone": false
     },
@@ -3720,8 +3720,8 @@
     "ikw:870060a4ab747c782ef35eea47562a23": {
       "title": "Appartement Van Oldenbarneveltplaats 28 G",
       "price": 1890,
-      "statusCode": "available",
-      "statusLabel": "Te huur",
+      "statusCode": "gereserveerd",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-10-29T14:12:05.350Z",
       "gone": false
     },
@@ -4556,8 +4556,8 @@
     "ikw:123f5ffeb42d9773f4c6d9467919b6a1": {
       "title": "Appartement Laan op Zuid 1367",
       "price": 1525,
-      "statusCode": "available",
-      "statusLabel": "Te huur",
+      "statusCode": "gereserveerd",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-11-12T16:06:47.520Z",
       "gone": false
     },
@@ -4678,8 +4678,8 @@
     "ikw:781517e5a7f82212eb80ed7fbbb3d834": {
       "title": "Appartement Van Oldenbarneveltplaats 28 F",
       "price": 1890,
-      "statusCode": "available",
-      "statusLabel": "Te huur",
+      "statusCode": "gereserveerd",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-11-16T21:14:17.450Z",
       "gone": false
     },
@@ -4910,8 +4910,8 @@
     "ikw:c666d8d2367bb932a4ba7ab3c680b8b4": {
       "title": "Appartement Laan op Zuid 1284",
       "price": 1900,
-      "statusCode": "available",
-      "statusLabel": "Te huur",
+      "statusCode": "gereserveerd",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-12-03T20:15:31.172Z",
       "gone": false
     },
@@ -4950,8 +4950,8 @@
     "ikw:9d261470c2f3aeb8b1cb9ca2714cc9f8": {
       "title": "Eengezinswoning Oosterscheldestraat 106",
       "price": 1600,
-      "statusCode": "verhuurd-onder-voorbehoud",
-      "statusLabel": "Verhuurd onder voorbehoud",
+      "statusCode": "gereserveerd",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-12-03T20:15:31.172Z",
       "gone": false
     },
@@ -7833,16 +7833,16 @@
     "ikw:fa27c546342dd721561eefdfb13a12e2": {
       "title": "Appartement Oostplein 511",
       "price": 1742,
-      "statusCode": "available",
-      "statusLabel": "Te huur",
+      "statusCode": "gereserveerd",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-12-16T22:36:14.858Z",
       "gone": false
     },
     "ikw:3adf2afcbba177330491555e68c34856": {
       "title": "Appartement Van Oldenbarneveltplaats 24 E",
       "price": 2045,
-      "statusCode": "gereserveerd",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "verhuurd-onder-voorbehoud",
+      "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-12-16T22:36:14.858Z",
       "gone": false
     },
@@ -8867,16 +8867,32 @@
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-29T19:50:50.330Z",
       "gone": false
+    },
+    "corpo:73819": {
+      "title": "Oranje-Nassaustraat 30",
+      "price": 280000,
+      "statusCode": "available",
+      "statusLabel": "Nieuw",
+      "firstSeen": "2026-12-30T07:59:31.002Z",
+      "gone": false
+    },
+    "corpo:73567": {
+      "title": "Veenoord 194",
+      "price": 270000,
+      "statusCode": "available",
+      "statusLabel": "Nieuw",
+      "firstSeen": "2026-12-30T07:59:31.002Z",
+      "gone": false
     }
   },
-  "lastHeartbeat": "2026-12-29",
+  "lastHeartbeat": "2026-12-30",
   "sources": {
     "hefwonen": {
       "initialized": true,
       "failures": 0
     },
     "ikwilhuren": {
-      "lastFullScan": "2026-12-29",
+      "lastFullScan": "2026-12-30",
       "failures": 0,
       "initialized": true
     },
@@ -9389,7 +9405,7 @@
   },
   "darija": {
     "introSent": true,
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-30",
     "lowWarnedAt": 200
   }
 }
