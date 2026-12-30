@@ -1186,7 +1186,8 @@
       "statusCode": "vov",
       "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-10-21T14:20:38.656Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-30T15:57:31.143Z"
     },
     "corpo:72960": {
       "title": "Boutenburg 9",
@@ -1560,8 +1561,8 @@
     "corpo:66124": {
       "title": "Fontenellestraat 7",
       "price": 360000,
-      "statusCode": "available",
-      "statusLabel": "Te koop",
+      "statusCode": "vov",
+      "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-10-21T14:20:38.656Z",
       "gone": false
     },
@@ -1587,7 +1588,8 @@
       "statusCode": "vov",
       "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-10-21T14:20:38.656Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-30T15:57:31.143Z"
     },
     "corpo:72450": {
       "title": "Gordelweg 101-C",
@@ -1726,8 +1728,8 @@
     "corpo:72581": {
       "title": "Moerkerkestraat 4-B",
       "price": 265000,
-      "statusCode": "available",
-      "statusLabel": "Te koop",
+      "statusCode": "vov",
+      "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-10-21T14:20:38.656Z",
       "gone": false
     },
@@ -1863,7 +1865,8 @@
       "statusCode": "vov",
       "statusLabel": "Bijna verkocht",
       "firstSeen": "2026-10-21T14:20:38.656Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-30T15:57:31.143Z"
     },
     "corpo:66024": {
       "title": "Van Harmelenstraat 101",
@@ -2651,8 +2654,8 @@
     "aybe:386697-audi-a3sedan": {
       "title": "Audi A3 Sedan",
       "price": 20890,
-      "statusCode": "available",
-      "statusLabel": "Beschikbaar",
+      "statusCode": "Reserved",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-10-24T18:27:43.554Z",
       "gone": false
     },
@@ -4376,8 +4379,8 @@
     "aypl:2777075-pl-audi-a4": {
       "title": "Audi A4",
       "price": 75899,
-      "statusCode": "Reserved",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
       "firstSeen": "2026-11-09T20:10:48.102Z",
       "gone": false
     },
@@ -7134,7 +7137,7 @@
       "title": "Siondwarsstraat 64",
       "price": 395000,
       "statusCode": "available",
-      "statusLabel": "Nieuw",
+      "statusLabel": "Te koop",
       "firstSeen": "2026-12-10T20:11:03.658Z",
       "gone": false
     },
@@ -8019,7 +8022,8 @@
       "statusCode": "Reserved",
       "statusLabel": "Gereserveerd",
       "firstSeen": "2026-12-17T19:58:24.004Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-30T15:57:31.143Z"
     },
     "aypl:2804261-pl-bmw-3series": {
       "title": "BMW 3 Series",
@@ -8799,8 +8803,8 @@
     "rent:13518618": {
       "title": "Viskaarweg 125",
       "price": 1285,
-      "statusCode": "available",
-      "statusLabel": "Beschikbaar",
+      "statusCode": "unavailable",
+      "statusLabel": "Onder optie",
       "firstSeen": "2026-12-29T19:50:50.330Z",
       "gone": false
     },
@@ -8855,16 +8859,16 @@
     "aypl:3024546-pl-bmw-x1": {
       "title": "BMW X1",
       "price": 105899,
-      "statusCode": "available",
-      "statusLabel": "Beschikbaar",
+      "statusCode": "Reserved",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-12-29T19:50:50.330Z",
       "gone": false
     },
     "aypl:2644965-pl-volkswagen-tiguan": {
       "title": "Volkswagen Tiguan",
       "price": 108899,
-      "statusCode": "available",
-      "statusLabel": "Beschikbaar",
+      "statusCode": "Reserved",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-12-29T19:50:50.330Z",
       "gone": false
     },
@@ -8882,6 +8886,62 @@
       "statusCode": "available",
       "statusLabel": "Nieuw",
       "firstSeen": "2026-12-30T07:59:31.002Z",
+      "gone": false
+    },
+    "ikw:da6ee1bc199652e6c701fa0d5db112d4": {
+      "title": "Eengezinswoning Hofnar 26",
+      "price": 1475,
+      "statusCode": "available",
+      "statusLabel": "Te huur",
+      "firstSeen": "2026-12-30T15:57:31.143Z",
+      "gone": false
+    },
+    "ikw:0724eeb0ad8d84fd61dc49fbe20cc8f0": {
+      "title": "Appartement Ton Lutzstraat 19",
+      "price": 933,
+      "statusCode": "available",
+      "statusLabel": "Te huur",
+      "firstSeen": "2026-12-30T15:57:31.143Z",
+      "gone": false
+    },
+    "ikw:638167995d44e67d4b883bd100d658c6": {
+      "title": "Appartement Westpolderstraat 62",
+      "price": 1380,
+      "statusCode": "available",
+      "statusLabel": "Te huur",
+      "firstSeen": "2026-12-30T15:57:31.143Z",
+      "gone": false
+    },
+    "aybe:387431-bmw-3touring": {
+      "title": "BMW 3 Touring",
+      "price": 24290,
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
+      "firstSeen": "2026-12-30T15:57:31.143Z",
+      "gone": false
+    },
+    "aybe:392821-mercedes-benz-clasb": {
+      "title": "Mercedes-Benz CLA SB",
+      "price": 24690,
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
+      "firstSeen": "2026-12-30T15:57:31.143Z",
+      "gone": false
+    },
+    "aybe:385144-mercedes-benz-clasb": {
+      "title": "Mercedes-Benz CLA SB",
+      "price": 24990,
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
+      "firstSeen": "2026-12-30T15:57:31.143Z",
+      "gone": false
+    },
+    "aybe:392237-bmw-3": {
+      "title": "BMW 3",
+      "price": 24390,
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
+      "firstSeen": "2026-12-30T15:57:31.143Z",
       "gone": false
     }
   },
@@ -9397,7 +9457,9 @@
     "2652CP": 8.6,
     "3343DE": 14.1,
     "2742MH": 16.3,
-    "2743JB": 16.2
+    "2743JB": 16.2,
+    "2611DR": 12.8,
+    "2652KW": 7.9
   },
   "fx": {
     "date": "2026-12-30",
