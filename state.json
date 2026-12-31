@@ -515,8 +515,8 @@
     "ikw:292e6711f6013a84d0502b9679a2fab0": {
       "title": "Appartement Laan op Zuid 1204",
       "price": 1850,
-      "statusCode": "available",
-      "statusLabel": "Te huur",
+      "statusCode": "verhuurd-onder-voorbehoud",
+      "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-10-20T17:59:06.397Z",
       "gone": false
     },
@@ -2592,8 +2592,8 @@
     "aybe:385636-volkswagen-golf": {
       "title": "Volkswagen Golf",
       "price": 17990,
-      "statusCode": "available",
-      "statusLabel": "Beschikbaar",
+      "statusCode": "Reserved",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-10-24T18:27:43.554Z",
       "gone": false
     },
@@ -4743,7 +4743,8 @@
       "statusCode": "verhuurd",
       "statusLabel": "Verhuurd",
       "firstSeen": "2026-11-17T12:57:22.698Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-31T09:20:09.676Z"
     },
     "ikw:4d9c7509838f453c8342cbd7ddfebeee": {
       "title": "Appartement Louis Pregerkade 198",
@@ -4907,7 +4908,8 @@
       "statusCode": "verhuurd",
       "statusLabel": "Verhuurd",
       "firstSeen": "2026-12-03T20:15:31.172Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-31T09:20:09.676Z"
     },
     "ikw:c666d8d2367bb932a4ba7ab3c680b8b4": {
       "title": "Appartement Laan op Zuid 1284",
@@ -4952,8 +4954,8 @@
     "ikw:9d261470c2f3aeb8b1cb9ca2714cc9f8": {
       "title": "Eengezinswoning Oosterscheldestraat 106",
       "price": 1600,
-      "statusCode": "gereserveerd",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "verhuurd-onder-voorbehoud",
+      "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-12-03T20:15:31.172Z",
       "gone": false
     },
@@ -4985,8 +4987,8 @@
     "ikw:5449fefb73ba2a22f0f00854f5d5c839": {
       "title": "Eengezinswoning Stokerstraat 21",
       "price": 1920,
-      "statusCode": "verhuurd-onder-voorbehoud",
-      "statusLabel": "Verhuurd onder voorbehoud",
+      "statusCode": "verhuurd",
+      "statusLabel": "Verhuurd",
       "firstSeen": "2026-12-03T20:15:31.172Z",
       "gone": false
     },
@@ -6885,7 +6887,8 @@
       "statusCode": "verhuurd",
       "statusLabel": "Verhuurd",
       "firstSeen": "2026-12-07T15:37:13.812Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-31T09:20:09.676Z"
     },
     "rent:13416149": {
       "title": "Peur 13",
@@ -7092,8 +7095,8 @@
     "ikw:6cf9adda54d0125b191e004dfb4eefa2": {
       "title": "Appartement Jufferstraat 15 M",
       "price": 1592,
-      "statusCode": "gereserveerd",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "verhuurd-onder-voorbehoud",
+      "statusLabel": "Verhuurd onder voorbehoud",
       "firstSeen": "2026-12-10T04:37:10.282Z",
       "gone": false
     },
@@ -7887,8 +7890,8 @@
     "ikw:7369f7544edd991450d78095f47e3367": {
       "title": "Appartement Laan op Zuid 1286",
       "price": 1800,
-      "statusCode": "verhuurd-onder-voorbehoud",
-      "statusLabel": "Verhuurd onder voorbehoud",
+      "statusCode": "gereserveerd",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-12-17T08:56:25.207Z",
       "gone": false
     },
@@ -8947,8 +8950,8 @@
     "rent:13522892": {
       "title": "Jan Evertsenplaats 227",
       "price": 1465,
-      "statusCode": "available",
-      "statusLabel": "Beschikbaar",
+      "statusCode": "unavailable",
+      "statusLabel": "Onder optie",
       "firstSeen": "2026-12-30T21:54:27.757Z",
       "gone": false
     },
@@ -9017,14 +9020,14 @@
       "gone": false
     }
   },
-  "lastHeartbeat": "2026-12-30",
+  "lastHeartbeat": "2026-12-31",
   "sources": {
     "hefwonen": {
       "initialized": true,
       "failures": 0
     },
     "ikwilhuren": {
-      "lastFullScan": "2026-12-30",
+      "lastFullScan": "2026-12-31",
       "failures": 0,
       "initialized": true
     },
@@ -9539,7 +9542,7 @@
   },
   "darija": {
     "introSent": true,
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "lowWarnedAt": 200
   }
 }
