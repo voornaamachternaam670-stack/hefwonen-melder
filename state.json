@@ -2653,8 +2653,8 @@
     "aybe:386697-audi-a3sedan": {
       "title": "Audi A3 Sedan",
       "price": 20890,
-      "statusCode": "Reserved",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
       "firstSeen": "2026-10-24T18:27:43.554Z",
       "gone": false
     },
@@ -4386,8 +4386,8 @@
     "aypl:2642859-pl-audi-q2": {
       "title": "Audi Q2",
       "price": 71899,
-      "statusCode": "available",
-      "statusLabel": "Beschikbaar",
+      "statusCode": "Reserved",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-11-09T20:10:48.102Z",
       "gone": false
     },
@@ -5303,8 +5303,8 @@
     "aybe:389353-volkswagen-golf": {
       "title": "Volkswagen Golf",
       "price": 17990,
-      "statusCode": "Reserved",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-03T20:15:31.172Z",
       "gone": false
     },
@@ -5363,7 +5363,8 @@
       "statusCode": "available",
       "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-03T20:15:31.172Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2026-12-31T17:23:44.808Z"
     },
     "aypl:2714868-pl-volkswagen-t-roc": {
       "title": "Volkswagen T-Roc",
@@ -7197,7 +7198,7 @@
       "title": "Alcorplein 18",
       "price": 395000,
       "statusCode": "available",
-      "statusLabel": "Nieuw",
+      "statusLabel": "Te koop",
       "firstSeen": "2026-12-11T10:21:49.870Z",
       "gone": false
     },
@@ -8862,8 +8863,8 @@
     "aypl:3024546-pl-bmw-x1": {
       "title": "BMW X1",
       "price": 105899,
-      "statusCode": "Reserved",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "available",
+      "statusLabel": "Beschikbaar",
       "firstSeen": "2026-12-29T19:50:50.330Z",
       "gone": false
     },
@@ -9017,6 +9018,14 @@
       "statusCode": "Coming soon",
       "statusLabel": "Binnenkort beschikbaar",
       "firstSeen": "2026-12-30T21:54:27.757Z",
+      "gone": false
+    },
+    "corpo:66528": {
+      "title": "Paap Dirckstraat 37",
+      "price": 400000,
+      "statusCode": "available",
+      "statusLabel": "Te koop",
+      "firstSeen": "2026-12-31T17:23:44.808Z",
       "gone": false
     }
   },
@@ -9534,7 +9543,8 @@
     "2742MH": 16.3,
     "2743JB": 16.2,
     "2611DR": 12.8,
-    "2652KW": 7.9
+    "2652KW": 7.9,
+    "2635MC": 14
   },
   "fx": {
     "date": "2026-12-31",
