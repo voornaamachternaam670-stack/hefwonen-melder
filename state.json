@@ -3722,8 +3722,8 @@
     "ikw:870060a4ab747c782ef35eea47562a23": {
       "title": "Appartement Van Oldenbarneveltplaats 28 G",
       "price": 1890,
-      "statusCode": "gereserveerd",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "available",
+      "statusLabel": "Te huur",
       "firstSeen": "2026-10-29T14:12:05.350Z",
       "gone": false
     },
@@ -3845,8 +3845,8 @@
     "ikw:14c6f4dc07cb7f415787d7ddccc57865": {
       "title": "Appartement Van Der Hoevenplein 272",
       "price": 1520,
-      "statusCode": "verhuurd-onder-voorbehoud",
-      "statusLabel": "Verhuurd onder voorbehoud",
+      "statusCode": "verhuurd",
+      "statusLabel": "Verhuurd",
       "firstSeen": "2026-10-30T16:16:47.859Z",
       "gone": false
     },
@@ -4558,8 +4558,8 @@
     "ikw:123f5ffeb42d9773f4c6d9467919b6a1": {
       "title": "Appartement Laan op Zuid 1367",
       "price": 1525,
-      "statusCode": "gereserveerd",
-      "statusLabel": "Gereserveerd",
+      "statusCode": "available",
+      "statusLabel": "Te huur",
       "firstSeen": "2026-11-12T16:06:47.520Z",
       "gone": false
     },
@@ -8911,8 +8911,8 @@
     "ikw:638167995d44e67d4b883bd100d658c6": {
       "title": "Appartement Westpolderstraat 62",
       "price": 1380,
-      "statusCode": "available",
-      "statusLabel": "Te huur",
+      "statusCode": "gereserveerd",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-12-30T15:57:31.143Z",
       "gone": false
     },
@@ -9029,14 +9029,14 @@
       "gone": false
     }
   },
-  "lastHeartbeat": "2026-12-31",
+  "lastHeartbeat": "2027-01-01",
   "sources": {
     "hefwonen": {
       "initialized": true,
       "failures": 0
     },
     "ikwilhuren": {
-      "lastFullScan": "2026-12-31",
+      "lastFullScan": "2027-01-01",
       "failures": 0,
       "initialized": true
     },
@@ -9552,7 +9552,7 @@
   },
   "darija": {
     "introSent": true,
-    "lastDate": "2026-12-31",
+    "lastDate": "2027-01-01",
     "lowWarnedAt": 200
   }
 }
