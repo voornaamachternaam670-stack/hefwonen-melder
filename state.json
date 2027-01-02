@@ -5303,8 +5303,8 @@
     "aybe:389353-volkswagen-golf": {
       "title": "Volkswagen Golf",
       "price": 17990,
-      "statusCode": "available",
-      "statusLabel": "Beschikbaar",
+      "statusCode": "Reserved",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-12-03T20:15:31.172Z",
       "gone": false
     },
@@ -7455,8 +7455,8 @@
     "aybe:385641-volkswagen-passatvariant": {
       "title": "Volkswagen Passat Variant",
       "price": 19490,
-      "statusCode": "available",
-      "statusLabel": "Beschikbaar",
+      "statusCode": "Reserved",
+      "statusLabel": "Gereserveerd",
       "firstSeen": "2026-12-15T08:23:01.412Z",
       "gone": false
     },
