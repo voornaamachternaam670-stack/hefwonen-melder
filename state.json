@@ -8962,7 +8962,8 @@
       "statusCode": "available",
       "statusLabel": "Te huur",
       "firstSeen": "2026-12-30T21:54:27.757Z",
-      "gone": false
+      "gone": true,
+      "goneSince": "2027-01-02T19:35:07.607Z"
     },
     "zww:91426": {
       "title": "J.D.P. de Smitstraat 47",
@@ -9026,6 +9027,22 @@
       "statusCode": "available",
       "statusLabel": "Te koop",
       "firstSeen": "2026-12-31T17:23:44.808Z",
+      "gone": false
+    },
+    "zww:91427": {
+      "title": "Van Hoorn van Burghstraat 13",
+      "price": 962.97,
+      "statusCode": "available",
+      "statusLabel": "Te huur",
+      "firstSeen": "2027-01-02T19:35:07.607Z",
+      "gone": false
+    },
+    "zww:91434": {
+      "title": "Verkuijl Quakkelaarstraat 295",
+      "price": 962.97,
+      "statusCode": "available",
+      "statusLabel": "Te huur",
+      "firstSeen": "2027-01-02T19:35:07.607Z",
       "gone": false
     }
   },
